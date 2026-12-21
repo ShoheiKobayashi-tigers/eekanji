@@ -107,3 +107,11 @@
 | D-101 | 2026-12-22 | 採用 | スキップは出題前のみ。スキップした問題は出題せず、得点を付けない。最後の問題をスキップしたときは終了ボタンを表示する | 開発者の言葉。Q-40 は Q-41 により省略、とされた | `docs/06-requirements/release-1-requirements.md` |
 | D-102 | 2026-12-22 | 採用 | メール送信に失敗したときは会場作成を失敗とし、やり直してもらう。Release 1 では画面表示や再送は扱わない | 開発者の言葉。Release 2 ではアカウントと URL を紐づける | `docs/06-requirements/release-1-requirements.md` |
 | D-103 | 2026-12-22 | 更新 | 最後の問題の出題完了は、締切まで含む。終了ボタンは、最後の問題を締め切ってから表示する | 開発者の言葉。D-094 の出題完了を更新した | `docs/06-requirements/release-1-requirements.md` |
+| D-104 | 2026-12-22 | 仮置き | 要件定義の5次レビューを行い、承認不可とした。確認事項 Q-44〜Q-49 を開発者へ戻す。これらの回答を反映したあと、6次レビューは不要と判断する | 開発者が、回答後に6次が不要かを精査したうえで5次レビューを出すよう依頼した。開始後の編集、入口、ミニゲームの締切、出題中の次問操作、発表前の終了、0問開始が残っていた | `docs/06-requirements/release-1-requirements-review-5.md` |
+| D-105 | 2026-12-22 | 採用 | 本番開始後は、問題文・選択肢・正解を編集できない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-106 | 2026-12-22 | 採用 | 参加者と主催者の入口は分ける。主催者 URL は参加者に渡さない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-107 | 2026-12-22 | 採用 | ミニゲームの予想入力は、対面の対決前に締め切る | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-108 | 2026-12-22 | 採用 | 出題中は、締め切る前に次の問題の出題もスキップもできない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-109 | 2026-12-22 | 採用 | 最終結果発表の前は、終了ボタンを押せない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-110 | 2026-12-22 | 採用 | 登録した問題が0問のとき、クイズを開始できない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-111 | 2026-12-22 | 採用 | 各問題の終了ごとに、その問題の正解者ランキングを司会者画面に表示する。表示人数と表示方法は基本設計で扱う | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
