@@ -43,6 +43,7 @@
 | 2026-12-22 | 要件定義の4次レビューをコミットし、5次レビューする | [2026-12-22-commit-requirements-review-4.md](./2026-12-22-commit-requirements-review-4.md) |
 | 2026-12-22 | 5次レビュー確認事項への回答 | [2026-12-22-review-5-answers.md](./2026-12-22-review-5-answers.md) |
 | 2026-12-22 | 要件定義の5次レビューをコミットし、6次レビューする | [2026-12-22-commit-requirements-review-5.md](./2026-12-22-commit-requirements-review-5.md) |
+| 2026-12-22 | 要件定義の承認とコミット | [2026-12-22-requirements-approval.md](./2026-12-22-requirements-approval.md) |
 
 ## 書き方
 

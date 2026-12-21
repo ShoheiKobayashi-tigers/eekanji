@@ -115,3 +115,5 @@
 | D-109 | 2026-12-22 | 採用 | 最終結果発表の前は、終了ボタンを押せない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
 | D-110 | 2026-12-22 | 採用 | 登録した問題が0問のとき、クイズを開始できない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
 | D-111 | 2026-12-22 | 採用 | 各問題の終了ごとに、その問題の正解者ランキングを司会者画面に表示する。表示人数と表示方法は基本設計で扱う | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-112 | 2026-12-22 | 仮置き | 要件定義の6次レビュー（最終レビュー）を行い、承認可とした。確認事項は無い。承認は開発者が行う | 開発者が5次レビューのコミット後に、最終レビューとして6次レビューを依頼した | `docs/06-requirements/release-1-requirements-review-6.md` |
+| D-113 | 2026-12-22 | 採用 | Release 1 要件定義書、ユースケース、配点を承認する | 開発者の言葉「承認します。」 | `docs/06-requirements/release-1-requirements.md` |

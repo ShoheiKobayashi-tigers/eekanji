@@ -3,17 +3,17 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | REQ-001 |
-| 版 | 0.20 |
-| 状態 | レビュー中 |
+| 版 | 1.0 |
+| 状態 | 承認 |
 | 作成日 | 2026-12-22 |
 | 更新日 | 2026-12-22 |
 | 親文書 | `docs/03-release/release-1-quiz.md` |
 | 対象 | Release 1 クイズアプリ本リリース |
 | MVP | 2027/1/14 に利用者へ公開 |
-| レビュー | `docs/06-requirements/release-1-requirements-review-1.md`、`docs/06-requirements/release-1-requirements-review-2.md`、`docs/06-requirements/release-1-requirements-review-3.md`、`docs/06-requirements/release-1-requirements-review-4.md`、`docs/06-requirements/release-1-requirements-review-5.md` |
+| レビュー | `docs/06-requirements/release-1-requirements-review-1.md`、`docs/06-requirements/release-1-requirements-review-2.md`、`docs/06-requirements/release-1-requirements-review-3.md`、`docs/06-requirements/release-1-requirements-review-4.md`、`docs/06-requirements/release-1-requirements-review-5.md`、`docs/06-requirements/release-1-requirements-review-6.md` |
 | ユースケース | `docs/06-requirements/release-1-use-cases.md` |
 
-本資料は要件定義のレビュー中である。開発者が承認するまで、基本設計と実装の入力にはしない。
+本資料は要件定義の承認済みベースラインである。基本設計の入力とする。実装は、基本設計と詳細設計の承認後に行う。
 
 ## 1. 目的
 
@@ -37,6 +37,8 @@
 - 4次レビュー確認事項への回答（2026-12-22）
 - 5次レビュー記録（2026-12-22）
 - 5次レビュー確認事項への回答（2026-12-22）
+- 6次レビュー記録（最終レビュー、2026-12-22）
+- 要件定義の承認（2026-12-22）
 
 ## 3. 最低限叶えたいこと
 
@@ -211,7 +213,7 @@ MVP から入れる。詳細は `docs/06-requirements/offline-and-disconnect-pro
 | Q-48 | （解消）最終結果発表の前は、終了ボタンを押せない |
 | Q-49 | （解消）登録した問題が0問のとき、クイズを開始できない |
 
-## 9. 受入条件（草案）
+## 9. 受入条件
 
 ### 9.1 MVP
 
@@ -263,6 +265,6 @@ MVP から入れる。詳細は `docs/06-requirements/offline-and-disconnect-pro
 
 ## 10. 次の作業
 
-1. 開発者が本要件定義書を承認する
+1. 基本設計に進む
 
-要件定義書が承認されるまで、基本設計と実装には進まない。
+基本設計は、開発者が着手を指示してから始める。
