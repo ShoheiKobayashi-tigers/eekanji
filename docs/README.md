@@ -4,11 +4,12 @@
 
 ## 現在地
 
-- 工程: プロジェクト発足、リリース計画（草案）
+- 工程: プロジェクト発足、リリース計画（草案作成済み。確認・承認待ち）
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
 - 次工程: 発足資料の確認後、Release 1 要件定義
+- 追跡: [GitHub マイルストーン](https://github.com/ShoheiKobayashi-tigers/eekanji/milestones) と [Issue](https://github.com/ShoheiKobayashi-tigers/eekanji/issues)
 
 ## 読む順
 
@@ -31,6 +32,8 @@
 17. [Release 1 の完了定義と期限（プロンプト原文）](./04-ai-log/2026-12-21-release-1-definition.md)
 18. [MVP 中間マイルストーン（プロンプト原文）](./04-ai-log/2026-12-21-mvp-milestone.md)
 19. [MVP の利用者公開（プロンプト原文）](./04-ai-log/2026-12-21-mvp-public.md)
+20. [GitHub のマイルストーンと Issue（プロンプト原文）](./04-ai-log/2026-12-21-github-milestones-issues.md)
+21. [発足・計画の完了分類（プロンプト原文）](./04-ai-log/2026-12-21-kickoff-classification.md)
 
 ## ディレクトリ
 

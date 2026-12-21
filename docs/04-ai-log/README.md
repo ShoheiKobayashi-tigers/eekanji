@@ -15,6 +15,8 @@
 | 2026-12-21 | Release 1 の完了定義と期限 | [2026-12-21-release-1-definition.md](./2026-12-21-release-1-definition.md) |
 | 2026-12-21 | MVP 中間マイルストーン | [2026-12-21-mvp-milestone.md](./2026-12-21-mvp-milestone.md) |
 | 2026-12-21 | MVP の利用者公開 | [2026-12-21-mvp-public.md](./2026-12-21-mvp-public.md) |
+| 2026-12-21 | GitHub のマイルストーンと Issue | [2026-12-21-github-milestones-issues.md](./2026-12-21-github-milestones-issues.md) |
+| 2026-12-21 | 発足・計画の完了分類 | [2026-12-21-kickoff-classification.md](./2026-12-21-kickoff-classification.md) |
 
 ## 書き方
 
