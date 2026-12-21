@@ -96,3 +96,10 @@
 | D-090 | 2026-12-22 | 更新 | 会場終了後、サーバ上のデータは1週間残す | 開発者の言葉。推奨の1週間を採用した | `docs/06-requirements/release-1-requirements.md` |
 | D-091 | 2026-12-22 | 採用 | 1会場あたりの同時参加は最大200人。画面の言語は日本語 | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
 | D-092 | 2026-12-22 | 仮置き | フロントの実装言語について、開発者は React と TypeScript、MVP は HTML と CSS でもよい、と言及した。確定は基本設計で行う | 技術スタックは基本設計で扱う | `docs/02-kickoff/kickoff.md` |
+| D-093 | 2026-12-22 | 仮置き | 要件定義の3次レビューを行い、承認不可とした。確認事項 Q-36〜Q-38 を開発者へ戻す | 開発者が3次レビューを依頼した。会場終了の定義と、4択の登録項目が残っていた | `docs/06-requirements/release-1-requirements-review-3.md` |
+| D-094 | 2026-12-22 | 採用 | 会場終了は、司会者が終了ボタンを押したときとする。終了ボタンは、最後の問題の出題が完了してからのみ表示する | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-095 | 2026-12-22 | 採用 | 司会者が問題をスキップできる機能は Release 1 に入れる。MVP には入れない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-096 | 2026-12-22 | 更新 | URL は入力されたメールアドレスへ自動送信する。メールアドレスは保存しない | 開発者の言葉。D-086 の URL 受け渡しを更新した | `docs/06-requirements/release-1-requirements.md` |
+| D-097 | 2026-12-22 | 更新 | 201人目以降も参加できる。性能の担保対象は、同会場 200 人の通信速度のシミュレーションとする | 開発者の言葉。D-091 の最大200人を更新した | `docs/06-requirements/release-1-requirements.md` |
+| D-098 | 2026-12-22 | 仮置き | 原文「雄島気を考慮」の意味は未確定 | 文言から意味を確定できなかった | `docs/04-ai-log/2026-12-22-review-3-answers.md` |
+| D-099 | 2026-12-22 | 更新 | 原文「雄島気を考慮」は「時間の押し巻きを考慮」の誤変換。スキップは時間の押し巻きを考慮する | 開発者の言葉。D-098 を更新した | `docs/06-requirements/release-1-requirements.md` |
