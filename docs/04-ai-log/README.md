@@ -28,6 +28,10 @@
 | 2026-12-22 | MVP の機能振り分け | [2026-12-22-mvp-scope.md](./2026-12-22-mvp-scope.md) |
 | 2026-12-22 | 合言葉の単位と満足度の判断 | [2026-12-22-passphrase-and-satisfaction.md](./2026-12-22-passphrase-and-satisfaction.md) |
 | 2026-12-22 | 要件定義の草案をコミットする | [2026-12-22-commit-requirements-draft.md](./2026-12-22-commit-requirements-draft.md) |
+| 2026-12-22 | 要件定義書の1次レビュー | [2026-12-22-requirements-review-1.md](./2026-12-22-requirements-review-1.md) |
+| 2026-12-22 | 1次レビュー確認事項への回答 | [2026-12-22-review-1-answers.md](./2026-12-22-review-1-answers.md) |
+| 2026-12-22 | 会場投影、中間発表、結果出力、通信不良 | [2026-12-22-projection-and-scope-fix.md](./2026-12-22-projection-and-scope-fix.md) |
+| 2026-12-22 | 要件定義の1次レビューをコミットする | [2026-12-22-commit-requirements-review-1.md](./2026-12-22-commit-requirements-review-1.md) |
 
 ## 書き方
 

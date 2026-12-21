@@ -72,3 +72,18 @@
 | D-066 | 2026-12-22 | 更新 | MVP には 4択、得点配分、画像クイズを入れる。ミニゲーム、例の閲覧、テンプレート、チュートリアルは入れない | 開発者の言葉。D-050 の振り分けを確定した | `docs/06-requirements/release-1-requirements.md` |
 | D-067 | 2026-12-22 | 採用 | 合言葉は会場ごとに発行する | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
 | D-068 | 2026-12-22 | 採用 | 本リリースの満足度最大化は、開発者と開発者の妻が判断する | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-069 | 2026-12-22 | 仮置き | 要件定義書の1次レビューを行い、承認不可とした。確認事項 Q-17〜Q-27 を開発者へ戻す | 開発者が1次レビューを依頼した。未決を解消したとする記載は現状と一致しなかった | `docs/06-requirements/release-1-requirements-review-1.md` |
+| D-070 | 2026-12-22 | 採用 | 進行中の現在順位は表示しない。集計は結果発表のときに行う | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-071 | 2026-12-22 | 採用 | 表示名は個人情報として扱う。合言葉は個人情報ではない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-072 | 2026-12-22 | 採用 | ミニゲーム予想は、1位になる人を予想する。4択クイズの一環とする | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-073 | 2026-12-22 | 採用 | Release 1 では主催者アカウントを持たない。主催者アカウントは Release 2 で足す | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-074 | 2026-12-22 | 採用 | LP は Release 1 に含めない | 開発者の言葉。D-057 の「LP に書く」は、Release 1 の成果物にはしない | `docs/06-requirements/release-1-requirements.md` |
+| D-075 | 2026-12-22 | 採用 | 回答は一度きりとする | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-076 | 2026-12-22 | 採用 | 再入室後、それまでの回答と得点は残る | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-077 | 2026-12-22 | 採用 | 合計点は、各問の四捨五入前の値を足す | 開発者の言葉 | `docs/06-requirements/scoring-options.md` |
+| D-078 | 2026-12-22 | 仮置き | 中間発表と結果出力は、同一回答内で食い違うため未決に戻す | xlsx 出力を付ける、中間発表時に集計する、という回答のあと、結果出力と中間発表は含めない、とあった | `docs/04-ai-log/2026-12-22-review-1-answers.md` |
+| D-079 | 2026-12-22 | 更新 | 中間発表は Release 1 に入れる。MVP には入れない。集計は最終結果発表と中間発表のときに行う | 開発者の言葉。D-054 と D-078 を更新した | `docs/06-requirements/release-1-requirements.md` |
+| D-080 | 2026-12-22 | 採用 | 結果の xlsx 出力は Release 1 に入れる。MVP には入れない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-081 | 2026-12-22 | 採用 | 通信不良時の提案 P-01〜P-06 をすべて採用する | 開発者の言葉 | `docs/06-requirements/offline-and-disconnect-proposals.md` |
+| D-082 | 2026-12-22 | 採用 | 会場投影は MVP から必須とする | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-083 | 2026-12-22 | 採用 | 問題の提示と順位発表は司会者画面で行う。回答者画面は 1234 の4ボタンと第N問の表示に留める | 開発者の言葉。通信負担を軽くするため | `docs/06-requirements/release-1-requirements.md` |

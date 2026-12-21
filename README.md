@@ -12,6 +12,6 @@
 
 ## 現在地
 
-Release 1 の要件定義中です。要件定義書は草案です。
+Release 1 の要件定義中です。要件定義書はレビュー中です。
 
 文書の入口は [docs/README.md](./docs/README.md) です。

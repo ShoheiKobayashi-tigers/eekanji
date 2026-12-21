@@ -4,7 +4,7 @@
 
 ## 現在地
 
-- 工程: Release 1 要件定義（草案）
+- 工程: Release 1 要件定義（レビュー中）
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
@@ -24,29 +24,36 @@
 9. [Release 2: 出欠管理・受付機能の位置づけ](./03-release/release-2-attendance-reception.md)
 10. [Release 1 要件定義書](./06-requirements/release-1-requirements.md)
 11. [ポイント制度の検討](./06-requirements/scoring-options.md)
-12. [決定ログ](./05-decisions/decision-log.md)
-13. [AI やり取り記録](./04-ai-log/README.md)
-14. [発足のきっかけ（プロンプト原文）](./04-ai-log/2026-12-21-kickoff-motivation.md)
-15. [最終像と収益の方針（プロンプト原文）](./04-ai-log/2026-12-21-product-vision.md)
-16. [期限と後続リリース（プロンプト原文）](./04-ai-log/2026-12-21-schedule.md)
-17. [結婚式の日付確定（プロンプト原文）](./04-ai-log/2026-12-21-wedding-date.md)
-18. [二次会の日付とリリース日の確定（プロンプト原文）](./04-ai-log/2026-12-21-release-dates.md)
-19. [Release 1 の完了定義と期限（プロンプト原文）](./04-ai-log/2026-12-21-release-1-definition.md)
-20. [MVP 中間マイルストーン（プロンプト原文）](./04-ai-log/2026-12-21-mvp-milestone.md)
-21. [MVP の利用者公開（プロンプト原文）](./04-ai-log/2026-12-21-mvp-public.md)
-22. [GitHub のマイルストーンと Issue（プロンプト原文）](./04-ai-log/2026-12-21-github-milestones-issues.md)
-23. [発足・計画の完了分類（プロンプト原文）](./04-ai-log/2026-12-21-kickoff-classification.md)
-24. [発足・計画の完遂に必要な決定項目（プロンプト原文）](./04-ai-log/2026-12-22-kickoff-decision-items.md)
-25. [発足・計画の承認回答（プロンプト原文）](./04-ai-log/2026-12-22-kickoff-approval.md)
-26. [計画の承認をコミットする（プロンプト原文）](./04-ai-log/2026-12-22-commit-plan-approval.md)
-27. [Release 1 要件定義の着手（プロンプト原文）](./04-ai-log/2026-12-22-release-1-requirements.md)
-28. [配点案と進行の回答（プロンプト原文）](./04-ai-log/2026-12-22-scoring-and-progress.md)
-29. [配点の小数、同着、締切（プロンプト原文）](./04-ai-log/2026-12-22-scoring-details.md)
-30. [四捨五入と同着の次順位（プロンプト原文）](./04-ai-log/2026-12-22-rounding-and-tie-rank.md)
-31. [要件定義の残項目への回答（プロンプト原文）](./04-ai-log/2026-12-22-requirements-answers.md)
-32. [MVP の機能振り分け（プロンプト原文）](./04-ai-log/2026-12-22-mvp-scope.md)
-33. [合言葉の単位と満足度の判断（プロンプト原文）](./04-ai-log/2026-12-22-passphrase-and-satisfaction.md)
-34. [要件定義の草案をコミットする（プロンプト原文）](./04-ai-log/2026-12-22-commit-requirements-draft.md)
+12. [要件定義書 1次レビュー](./06-requirements/release-1-requirements-review-1.md)
+13. [Release 1 ユースケース](./06-requirements/release-1-use-cases.md)
+14. [通信不良・一時切断時の提案](./06-requirements/offline-and-disconnect-proposals.md)
+15. [決定ログ](./05-decisions/decision-log.md)
+16. [AI やり取り記録](./04-ai-log/README.md)
+17. [発足のきっかけ（プロンプト原文）](./04-ai-log/2026-12-21-kickoff-motivation.md)
+18. [最終像と収益の方針（プロンプト原文）](./04-ai-log/2026-12-21-product-vision.md)
+19. [期限と後続リリース（プロンプト原文）](./04-ai-log/2026-12-21-schedule.md)
+20. [結婚式の日付確定（プロンプト原文）](./04-ai-log/2026-12-21-wedding-date.md)
+21. [二次会の日付とリリース日の確定（プロンプト原文）](./04-ai-log/2026-12-21-release-dates.md)
+22. [Release 1 の完了定義と期限（プロンプト原文）](./04-ai-log/2026-12-21-release-1-definition.md)
+23. [MVP 中間マイルストーン（プロンプト原文）](./04-ai-log/2026-12-21-mvp-milestone.md)
+24. [MVP の利用者公開（プロンプト原文）](./04-ai-log/2026-12-21-mvp-public.md)
+25. [GitHub のマイルストーンと Issue（プロンプト原文）](./04-ai-log/2026-12-21-github-milestones-issues.md)
+26. [発足・計画の完了分類（プロンプト原文）](./04-ai-log/2026-12-21-kickoff-classification.md)
+27. [発足・計画の完遂に必要な決定項目（プロンプト原文）](./04-ai-log/2026-12-22-kickoff-decision-items.md)
+28. [発足・計画の承認回答（プロンプト原文）](./04-ai-log/2026-12-22-kickoff-approval.md)
+29. [計画の承認をコミットする（プロンプト原文）](./04-ai-log/2026-12-22-commit-plan-approval.md)
+30. [Release 1 要件定義の着手（プロンプト原文）](./04-ai-log/2026-12-22-release-1-requirements.md)
+31. [配点案と進行の回答（プロンプト原文）](./04-ai-log/2026-12-22-scoring-and-progress.md)
+32. [配点の小数、同着、締切（プロンプト原文）](./04-ai-log/2026-12-22-scoring-details.md)
+33. [四捨五入と同着の次順位（プロンプト原文）](./04-ai-log/2026-12-22-rounding-and-tie-rank.md)
+34. [要件定義の残項目への回答（プロンプト原文）](./04-ai-log/2026-12-22-requirements-answers.md)
+35. [MVP の機能振り分け（プロンプト原文）](./04-ai-log/2026-12-22-mvp-scope.md)
+36. [合言葉の単位と満足度の判断（プロンプト原文）](./04-ai-log/2026-12-22-passphrase-and-satisfaction.md)
+37. [要件定義の草案をコミットする（プロンプト原文）](./04-ai-log/2026-12-22-commit-requirements-draft.md)
+38. [要件定義書の1次レビュー（プロンプト原文）](./04-ai-log/2026-12-22-requirements-review-1.md)
+39. [1次レビュー確認事項への回答（プロンプト原文）](./04-ai-log/2026-12-22-review-1-answers.md)
+40. [会場投影、中間発表、結果出力、通信不良（プロンプト原文）](./04-ai-log/2026-12-22-projection-and-scope-fix.md)
+41. [要件定義の1次レビューをコミットする（プロンプト原文）](./04-ai-log/2026-12-22-commit-requirements-review-1.md)
 
 ## ディレクトリ
 
