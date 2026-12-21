@@ -87,3 +87,12 @@
 | D-081 | 2026-12-22 | 採用 | 通信不良時の提案 P-01〜P-06 をすべて採用する | 開発者の言葉 | `docs/06-requirements/offline-and-disconnect-proposals.md` |
 | D-082 | 2026-12-22 | 採用 | 会場投影は MVP から必須とする | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
 | D-083 | 2026-12-22 | 採用 | 問題の提示と順位発表は司会者画面で行う。回答者画面は 1234 の4ボタンと第N問の表示に留める | 開発者の言葉。通信負担を軽くするため | `docs/06-requirements/release-1-requirements.md` |
+| D-084 | 2026-12-22 | 仮置き | 要件定義の2次レビューを行い、承認不可とした。確認事項 Q-29〜Q-35 を開発者へ戻す | 開発者が2次レビューを依頼した。確認事項を解消したとする記載は現状と一致しなかった | `docs/06-requirements/release-1-requirements-review-2.md` |
+| D-085 | 2026-12-22 | 採用 | ミニゲームは4人を前提とする運用とする | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-086 | 2026-12-22 | 採用 | 主催者は合言葉を先に決め、URL が発行される。Release 1 ではその URL をブックマークして開き直す | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-087 | 2026-12-22 | 採用 | 回答が届く前に切断し、再入室後に押し直したときは、あとから押し直した時刻で速さを決める | 開発者の言葉 | `docs/06-requirements/scoring-options.md` |
+| D-088 | 2026-12-22 | 採用 | 本リリースでは、中間発表を出すかどうかを主催者が選べる | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-089 | 2026-12-22 | 採用 | xlsx には全体の集計結果と各問題の結果を含め、表示名を含める | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-090 | 2026-12-22 | 更新 | 会場終了後、サーバ上のデータは1週間残す | 開発者の言葉。推奨の1週間を採用した | `docs/06-requirements/release-1-requirements.md` |
+| D-091 | 2026-12-22 | 採用 | 1会場あたりの同時参加は最大200人。画面の言語は日本語 | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-092 | 2026-12-22 | 仮置き | フロントの実装言語について、開発者は React と TypeScript、MVP は HTML と CSS でもよい、と言及した。確定は基本設計で行う | 技術スタックは基本設計で扱う | `docs/02-kickoff/kickoff.md` |

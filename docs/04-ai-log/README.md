@@ -32,6 +32,9 @@
 | 2026-12-22 | 1次レビュー確認事項への回答 | [2026-12-22-review-1-answers.md](./2026-12-22-review-1-answers.md) |
 | 2026-12-22 | 会場投影、中間発表、結果出力、通信不良 | [2026-12-22-projection-and-scope-fix.md](./2026-12-22-projection-and-scope-fix.md) |
 | 2026-12-22 | 要件定義の1次レビューをコミットする | [2026-12-22-commit-requirements-review-1.md](./2026-12-22-commit-requirements-review-1.md) |
+| 2026-12-22 | 要件定義の2次レビュー | [2026-12-22-requirements-review-2.md](./2026-12-22-requirements-review-2.md) |
+| 2026-12-22 | 2次レビュー確認事項への回答 | [2026-12-22-review-2-answers.md](./2026-12-22-review-2-answers.md) |
+| 2026-12-22 | 保存期間の確定と2次レビューのコミット | [2026-12-22-retention-and-commit-review-2.md](./2026-12-22-retention-and-commit-review-2.md) |
 
 ## 書き方
 
