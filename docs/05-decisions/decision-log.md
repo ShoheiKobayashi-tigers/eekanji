@@ -51,3 +51,24 @@
 | D-045 | 2026-12-22 | 採用 | 最終リリース時までは自分で運用する。最終リリース時に今後の方針を検討する | 開発者の言葉 | `docs/02-kickoff/project-charter.md` |
 | D-046 | 2026-12-22 | 採用 | 後続リリースの未決事項（O-05、O-12、O-13、O-14、O-15、O-18）は発足時は送る | 開発者の言葉 | `docs/02-kickoff/kickoff.md` |
 | D-047 | 2026-12-22 | 仮置き | 品質として譲れない点は未記入のまま残す | 承認回答で項目 11 は見出しのみだった | `docs/01-philosophy/developer-philosophy.md` |
+| D-048 | 2026-12-22 | 採用 | Release 1 の要件定義に着手する。最低要件は開発者が示した 1〜6 とする | 開発者の依頼 | `docs/06-requirements/release-1-requirements.md` |
+| D-049 | 2026-12-22 | 仮置き | 開発者が示した配点の例は採用せず、比較して決める | 開発者が妥当性と盛り上がりを一緒に考えたいと述べたため | `docs/06-requirements/scoring-options.md` |
+| D-050 | 2026-12-22 | 更新 | MVP には得点配分を入れる。ミニゲームは入れない。他機能の振り分けは未提示 | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-051 | 2026-12-22 | 採用 | 配点は、正解 10 点、ボーナス `5 / 正解順`、正解者全員にボーナス。表示は小数第2位まで。小数第2位で四捨五入する | 開発者の言葉 | `docs/06-requirements/scoring-options.md` |
+| D-052 | 2026-12-22 | 採用 | 制限時間は設けない | サーバー不可で答えられなかった場合を心配しているため | `docs/06-requirements/release-1-requirements.md` |
+| D-053 | 2026-12-22 | 採用 | 各問の１位インタビューは強制しない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-054 | 2026-12-22 | 採用 | 中間発表は主催者が任意で選べる | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-055 | 2026-12-22 | 採用 | 速さは回答ボタンが押されたタイミングで決める。本当に同着なら同じ順位とし、同着1位がいてもよい | 開発者の言葉 | `docs/06-requirements/scoring-options.md` |
+| D-056 | 2026-12-22 | 採用 | 待てないときは司会者が締め切って未回答扱いにする。司会者には未回答数が見える | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-057 | 2026-12-22 | 採用 | １位インタビューは LP に書く | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-058 | 2026-12-22 | 採用 | 小数第2位は四捨五入する | 開発者の言葉 | `docs/06-requirements/scoring-options.md` |
+| D-059 | 2026-12-22 | 採用 | 同着1位が2人いたとき、次の人は2位とする | 開発者の言葉 | `docs/06-requirements/scoring-options.md` |
+| D-060 | 2026-12-22 | 採用 | 回答は参加者の端末で行う | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-061 | 2026-12-22 | 採用 | ミニゲーム予想は、対面の結果を司会者が入力する | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-062 | 2026-12-22 | 採用 | 対象プラットフォームは Web とする | 開発者の委任により選択。参加者端末と MVP の Web 操作に合う | `docs/06-requirements/release-1-requirements.md` |
+| D-063 | 2026-12-22 | 採用 | 会場表示名は重複不可。再入室は合言葉と表示名でできる | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-064 | 2026-12-22 | 採用 | 公開先は Cloudflare の無料枠。運用は開発者自身 | 開発者の委任により、無料でできるものから選択 | `docs/06-requirements/release-1-requirements.md` |
+| D-065 | 2026-12-22 | 採用 | MVP の見た目は Web で操作できること。本リリースはユーザーの満足度を最大化する | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-066 | 2026-12-22 | 更新 | MVP には 4択、得点配分、画像クイズを入れる。ミニゲーム、例の閲覧、テンプレート、チュートリアルは入れない | 開発者の言葉。D-050 の振り分けを確定した | `docs/06-requirements/release-1-requirements.md` |
+| D-067 | 2026-12-22 | 採用 | 合言葉は会場ごとに発行する | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
+| D-068 | 2026-12-22 | 採用 | 本リリースの満足度最大化は、開発者と開発者の妻が判断する | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |

@@ -20,6 +20,14 @@
 | 2026-12-22 | 発足・計画の完遂に必要な決定項目 | [2026-12-22-kickoff-decision-items.md](./2026-12-22-kickoff-decision-items.md) |
 | 2026-12-22 | 発足・計画の承認回答 | [2026-12-22-kickoff-approval.md](./2026-12-22-kickoff-approval.md) |
 | 2026-12-22 | 計画の承認をコミットする | [2026-12-22-commit-plan-approval.md](./2026-12-22-commit-plan-approval.md) |
+| 2026-12-22 | Release 1 要件定義の着手 | [2026-12-22-release-1-requirements.md](./2026-12-22-release-1-requirements.md) |
+| 2026-12-22 | 配点案と進行の回答 | [2026-12-22-scoring-and-progress.md](./2026-12-22-scoring-and-progress.md) |
+| 2026-12-22 | 配点の小数、同着、締切 | [2026-12-22-scoring-details.md](./2026-12-22-scoring-details.md) |
+| 2026-12-22 | 四捨五入と同着の次順位 | [2026-12-22-rounding-and-tie-rank.md](./2026-12-22-rounding-and-tie-rank.md) |
+| 2026-12-22 | 要件定義の残項目への回答 | [2026-12-22-requirements-answers.md](./2026-12-22-requirements-answers.md) |
+| 2026-12-22 | MVP の機能振り分け | [2026-12-22-mvp-scope.md](./2026-12-22-mvp-scope.md) |
+| 2026-12-22 | 合言葉の単位と満足度の判断 | [2026-12-22-passphrase-and-satisfaction.md](./2026-12-22-passphrase-and-satisfaction.md) |
+| 2026-12-22 | 要件定義の草案をコミットする | [2026-12-22-commit-requirements-draft.md](./2026-12-22-commit-requirements-draft.md) |
 
 ## 書き方
 

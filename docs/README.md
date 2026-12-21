@@ -4,11 +4,11 @@
 
 ## 現在地
 
-- 工程: 発足・計画は承認済み。次は Release 1 要件定義
+- 工程: Release 1 要件定義（草案）
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
-- 次工程: Release 1 要件定義
+- 次工程: 要件定義書を承認する
 - 追跡: [GitHub マイルストーン](https://github.com/ShoheiKobayashi-tigers/eekanji/milestones) と [Issue](https://github.com/ShoheiKobayashi-tigers/eekanji/issues)
 
 ## 読む順
@@ -22,21 +22,31 @@
 7. [多段階リリース計画](./03-release/release-plan.md)
 8. [Release 1: クイズアプリの位置づけ](./03-release/release-1-quiz.md)
 9. [Release 2: 出欠管理・受付機能の位置づけ](./03-release/release-2-attendance-reception.md)
-10. [決定ログ](./05-decisions/decision-log.md)
-11. [AI やり取り記録](./04-ai-log/README.md)
-12. [発足のきっかけ（プロンプト原文）](./04-ai-log/2026-12-21-kickoff-motivation.md)
-13. [最終像と収益の方針（プロンプト原文）](./04-ai-log/2026-12-21-product-vision.md)
-14. [期限と後続リリース（プロンプト原文）](./04-ai-log/2026-12-21-schedule.md)
-15. [結婚式の日付確定（プロンプト原文）](./04-ai-log/2026-12-21-wedding-date.md)
-16. [二次会の日付とリリース日の確定（プロンプト原文）](./04-ai-log/2026-12-21-release-dates.md)
-17. [Release 1 の完了定義と期限（プロンプト原文）](./04-ai-log/2026-12-21-release-1-definition.md)
-18. [MVP 中間マイルストーン（プロンプト原文）](./04-ai-log/2026-12-21-mvp-milestone.md)
-19. [MVP の利用者公開（プロンプト原文）](./04-ai-log/2026-12-21-mvp-public.md)
-20. [GitHub のマイルストーンと Issue（プロンプト原文）](./04-ai-log/2026-12-21-github-milestones-issues.md)
-21. [発足・計画の完了分類（プロンプト原文）](./04-ai-log/2026-12-21-kickoff-classification.md)
-22. [発足・計画の完遂に必要な決定項目（プロンプト原文）](./04-ai-log/2026-12-22-kickoff-decision-items.md)
-23. [発足・計画の承認回答（プロンプト原文）](./04-ai-log/2026-12-22-kickoff-approval.md)
-24. [計画の承認をコミットする（プロンプト原文）](./04-ai-log/2026-12-22-commit-plan-approval.md)
+10. [Release 1 要件定義書](./06-requirements/release-1-requirements.md)
+11. [ポイント制度の検討](./06-requirements/scoring-options.md)
+12. [決定ログ](./05-decisions/decision-log.md)
+13. [AI やり取り記録](./04-ai-log/README.md)
+14. [発足のきっかけ（プロンプト原文）](./04-ai-log/2026-12-21-kickoff-motivation.md)
+15. [最終像と収益の方針（プロンプト原文）](./04-ai-log/2026-12-21-product-vision.md)
+16. [期限と後続リリース（プロンプト原文）](./04-ai-log/2026-12-21-schedule.md)
+17. [結婚式の日付確定（プロンプト原文）](./04-ai-log/2026-12-21-wedding-date.md)
+18. [二次会の日付とリリース日の確定（プロンプト原文）](./04-ai-log/2026-12-21-release-dates.md)
+19. [Release 1 の完了定義と期限（プロンプト原文）](./04-ai-log/2026-12-21-release-1-definition.md)
+20. [MVP 中間マイルストーン（プロンプト原文）](./04-ai-log/2026-12-21-mvp-milestone.md)
+21. [MVP の利用者公開（プロンプト原文）](./04-ai-log/2026-12-21-mvp-public.md)
+22. [GitHub のマイルストーンと Issue（プロンプト原文）](./04-ai-log/2026-12-21-github-milestones-issues.md)
+23. [発足・計画の完了分類（プロンプト原文）](./04-ai-log/2026-12-21-kickoff-classification.md)
+24. [発足・計画の完遂に必要な決定項目（プロンプト原文）](./04-ai-log/2026-12-22-kickoff-decision-items.md)
+25. [発足・計画の承認回答（プロンプト原文）](./04-ai-log/2026-12-22-kickoff-approval.md)
+26. [計画の承認をコミットする（プロンプト原文）](./04-ai-log/2026-12-22-commit-plan-approval.md)
+27. [Release 1 要件定義の着手（プロンプト原文）](./04-ai-log/2026-12-22-release-1-requirements.md)
+28. [配点案と進行の回答（プロンプト原文）](./04-ai-log/2026-12-22-scoring-and-progress.md)
+29. [配点の小数、同着、締切（プロンプト原文）](./04-ai-log/2026-12-22-scoring-details.md)
+30. [四捨五入と同着の次順位（プロンプト原文）](./04-ai-log/2026-12-22-rounding-and-tie-rank.md)
+31. [要件定義の残項目への回答（プロンプト原文）](./04-ai-log/2026-12-22-requirements-answers.md)
+32. [MVP の機能振り分け（プロンプト原文）](./04-ai-log/2026-12-22-mvp-scope.md)
+33. [合言葉の単位と満足度の判断（プロンプト原文）](./04-ai-log/2026-12-22-passphrase-and-satisfaction.md)
+34. [要件定義の草案をコミットする（プロンプト原文）](./04-ai-log/2026-12-22-commit-requirements-draft.md)
 
 ## ディレクトリ
 
@@ -48,5 +58,6 @@
 | `03-release/` | 多段階リリース計画 |
 | `04-ai-log/` | AI とのやり取り、プロンプト原文 |
 | `05-decisions/` | 決定ログ |
+| `06-requirements/` | Release 1 要件定義 |
 
-要件定義以降の工程文書は、当該工程に入った時点でディレクトリを追加する。
+基本設計以降の工程文書は、当該工程に入った時点でディレクトリを追加する。
