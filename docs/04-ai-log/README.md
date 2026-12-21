@@ -17,6 +17,9 @@
 | 2026-12-21 | MVP の利用者公開 | [2026-12-21-mvp-public.md](./2026-12-21-mvp-public.md) |
 | 2026-12-21 | GitHub のマイルストーンと Issue | [2026-12-21-github-milestones-issues.md](./2026-12-21-github-milestones-issues.md) |
 | 2026-12-21 | 発足・計画の完了分類 | [2026-12-21-kickoff-classification.md](./2026-12-21-kickoff-classification.md) |
+| 2026-12-22 | 発足・計画の完遂に必要な決定項目 | [2026-12-22-kickoff-decision-items.md](./2026-12-22-kickoff-decision-items.md) |
+| 2026-12-22 | 発足・計画の承認回答 | [2026-12-22-kickoff-approval.md](./2026-12-22-kickoff-approval.md) |
+| 2026-12-22 | 計画の承認をコミットする | [2026-12-22-commit-plan-approval.md](./2026-12-22-commit-plan-approval.md) |
 
 ## 書き方
 
