@@ -74,6 +74,7 @@
 | 2026-12-22 | 工程内自立と develop ブランチの進め方確認 | [2026-12-22-autonomy-plan-develop-branch.md](./2026-12-22-autonomy-plan-develop-branch.md) |
 | 2026-12-22 | おすすめルールの採用と文書化 | [2026-12-22-adopt-autonomy-rules.md](./2026-12-22-adopt-autonomy-rules.md) |
 | 2026-12-22 | AI駆動開発加速の方針決定をコミットする | [2026-12-22-commit-autonomy-policy.md](./2026-12-22-commit-autonomy-policy.md) |
+| 2026-12-22 | 自立モード開始と画面設計の草案 | [2026-12-22-autonomy-start-screen-design.md](./2026-12-22-autonomy-start-screen-design.md) |
 
 ## 書き方
 
