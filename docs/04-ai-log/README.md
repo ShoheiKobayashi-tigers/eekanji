@@ -67,6 +67,9 @@
 | 2026-12-22 | MVP 振り分けの回答 | [2026-12-22-mvp-split-answers.md](./2026-12-22-mvp-split-answers.md) |
 | 2026-12-22 | 技術選定資料の作成と要件・計画の更新 | [2026-12-22-tech-docs-and-baseline-update.md](./2026-12-22-tech-docs-and-baseline-update.md) |
 | 2026-12-22 | 技術選定の過程と決定事項反映をコミットする | [2026-12-22-commit-tech-selection.md](./2026-12-22-commit-tech-selection.md) |
+| 2026-12-22 | 版 2.0 の承認と技術選定の備忘録 | [2026-12-22-v2-approval-and-tech-memo.md](./2026-12-22-v2-approval-and-tech-memo.md) |
+| 2026-12-22 | 技術選定を基本設計の公式文書に戻す | [2026-12-22-tech-selection-as-basic-design.md](./2026-12-22-tech-selection-as-basic-design.md) |
+| 2026-12-22 | 技術選定の文書承認をコミットする | [2026-12-22-commit-tech-selection-approval.md](./2026-12-22-commit-tech-selection-approval.md) |
 
 ## 書き方
 

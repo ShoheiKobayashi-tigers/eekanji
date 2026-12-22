@@ -8,10 +8,13 @@
 
 本ディレクトリは、Release 1 の基本設計文書を置く。実装は、基本設計と詳細設計の承認後に行う。
 
+技術選定は基本設計の成果物である。決定事項と過程を、このディレクトリの公式文書として残す。当時の比較 canvas は、本線とは別の `docs/memo/tech-selection/canvases/` に置く。
+
 ## 文書
 
 | 文書 | パス | 状態 |
 | --- | --- | --- |
-| Release 1 技術選定書 | [release-1-tech-selection.md](./release-1-tech-selection.md) | 草案 0.1 |
+| Release 1 技術選定書 | [release-1-tech-selection.md](./release-1-tech-selection.md) | 承認 1.0 |
+| Release 1 技術選定の過程 | [release-1-tech-selection-process.md](./release-1-tech-selection-process.md) | 承認 1.0 |
 
-画面、データ、構成、外部IFの文書は、技術選定の確認後に書く。
+画面、データ、構成、外部IFの文書は、このあと書く。

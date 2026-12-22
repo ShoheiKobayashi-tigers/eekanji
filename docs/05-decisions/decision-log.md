@@ -155,3 +155,7 @@
 | D-149 | 2026-12-22 | 更新 | 各問ランキングは、正解者全員を投影のみに出し、スクロールして最終的にトップ 5〜10 を表示する。D-111 を更新する | 開発者の言葉。細部は画面設計へ送る | `docs/06-requirements/scoring-options.md` |
 | D-150 | 2026-12-22 | 仮置き | 技術選定書を作成し、要件定義と計画の親番を 1 つ上げて版 2.0 の草案とした。再承認は開発者が行う | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-tech-docs-and-baseline-update.md` | `docs/07-basic-design/release-1-tech-selection.md` |
 | D-151 | 2026-12-22 | 採用 | 技術選定の記録を「技術選定　過程」と「技術選定　決定事項反映」の2コミットに分け、その後プッシュする | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-commit-tech-selection.md` | `docs/04-ai-log/2026-12-22-commit-tech-selection.md` |
+| D-152 | 2026-12-22 | 採用 | 要件定義、計画、憲章、思想の版 2.0 を承認する | 開発者の言葉「ver2.0は承認。」 | `docs/06-requirements/release-1-requirements.md` |
+| D-153 | 2026-12-22 | 採用 | 技術選定資料は本線の工程成果物にしない。AI ログと canvas から試行錯誤を説明する備忘録として残す。canvas は `docs/memo/` に置く | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-v2-approval-and-tech-memo.md` | `docs/memo/tech-selection/README.md` |
+| D-154 | 2026-12-22 | 更新 | 技術選定は基本設計の工程成果物とする。公式文書として決定事項と過程を残す。canvas は本線とは別の `docs/memo/` に残す。D-153 を更新する | 開発者の言葉「技術選定って工程としては基本設計だよね？公式文書として決定事項と過程が見えていたほうがいいと思う。」 | `docs/07-basic-design/release-1-tech-selection.md` |
+| D-155 | 2026-12-22 | 採用 | 技術選定書と技術選定の過程を承認する。記録は「技術選定　文書承認」でコミットし、プッシュする | 開発者の言葉「「技術選定　文書承認」コミット＆プッシュ」 | `docs/07-basic-design/release-1-tech-selection.md` |

@@ -4,7 +4,7 @@
 | --- | --- |
 | 文書ID | REQ-001 |
 | 版 | 2.0 |
-| 状態 | 草案 |
+| 状態 | 承認 |
 | 作成日 | 2026-12-22 |
 | 更新日 | 2026-12-22 |
 | 親文書 | `docs/03-release/release-1-quiz.md` |
@@ -14,7 +14,7 @@
 | レビュー | 版 1.0 のレビュー記録は `docs/06-requirements/release-1-requirements-review-1.md` から `release-1-requirements-review-6.md` |
 | ユースケース | `docs/06-requirements/release-1-use-cases.md` |
 
-本資料は要件定義の更新草案である。版 1.0 は承認済みだった。基本設計で範囲が変わったため、親番を上げた。開発者が再承認するまで、版 2.0 はベースラインにしない。実装は、基本設計と詳細設計の承認後に行う。
+本資料は要件定義の版 2.0 である。版 1.0 は承認済みだった。基本設計で範囲が変わったため、親番を上げた。2026-12-22、開発者が版 2.0 を承認した。実装は、基本設計と詳細設計の承認後に行う。
 
 ## 1. 目的
 
@@ -205,7 +205,7 @@ MVP から入れる。詳細は `docs/06-requirements/offline-and-disconnect-pro
 | 本リリースの見た目 | ユーザーの満足度を最大化する |
 | 満足度の判断 | 開発者と開発者の妻が判断する |
 
-技術スタックの詳細は `docs/07-basic-design/release-1-tech-selection.md` を正とする。
+技術スタックの決定事項は `docs/07-basic-design/release-1-tech-selection.md`、過程は `docs/07-basic-design/release-1-tech-selection-process.md` に残す。canvas は `docs/memo/tech-selection/canvases/` に置く。
 
 ## 7. Release 1 に含めないもの
 
@@ -219,7 +219,7 @@ MVP から入れる。詳細は `docs/06-requirements/offline-and-disconnect-pro
 
 ## 8. 未決事項
 
-版 1.0 の確認事項は解消済みである。版 2.0 の再承認は開発者が行う。画面の細部は基本設計と画面設計で扱う。
+版 1.0 の確認事項は解消済みである。版 2.0 は承認済みである。画面の細部は基本設計と画面設計で扱う。
 
 ## 9. 受入条件
 
@@ -282,6 +282,4 @@ MVP から入れる。詳細は `docs/06-requirements/offline-and-disconnect-pro
 
 ## 10. 次の作業
 
-1. 開発者が版 2.0 を確認し、再承認する
-2. 技術選定書を確認する
-3. 基本設計の残りの文書を書く
+1. 基本設計の残りの文書を書く
