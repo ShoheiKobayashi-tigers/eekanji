@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | Release 1 技術選定書 | [release-1-tech-selection.md](./release-1-tech-selection.md) | 承認 1.0 |
 | Release 1 技術選定の過程 | [release-1-tech-selection-process.md](./release-1-tech-selection-process.md) | 承認 1.0 |
-| Release 1 画面設計書 | [release-1-screen-design.md](./release-1-screen-design.md) | 草案 0.1 |
+| Release 1 画面設計書 | [release-1-screen-design.md](./release-1-screen-design.md) | 草案 0.2 |
+| 画面設計 セルフレビュー 1 | [release-1-screen-design-review-1.md](./release-1-screen-design-review-1.md) | 記録 |
 
 データ、構成、外部IFの文書は、画面設計の承認後に書く。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
