@@ -117,3 +117,35 @@
 | D-111 | 2026-12-22 | 採用 | 各問題の終了ごとに、その問題の正解者ランキングを司会者画面に表示する。表示人数と表示方法は基本設計で扱う | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
 | D-112 | 2026-12-22 | 仮置き | 要件定義の6次レビュー（最終レビュー）を行い、承認可とした。確認事項は無い。承認は開発者が行う | 開発者が5次レビューのコミット後に、最終レビューとして6次レビューを依頼した | `docs/06-requirements/release-1-requirements-review-6.md` |
 | D-113 | 2026-12-22 | 採用 | Release 1 要件定義書、ユースケース、配点を承認する | 開発者の言葉「承認します。」 | `docs/06-requirements/release-1-requirements.md` |
+| D-114 | 2026-12-22 | 仮置き | 基本設計の技術選定に着手する。公式文書の前に提案を出し、採否は開発者が行う | 開発者の言葉「基本設計　技術選定に進みます。ドキュメントを作成する前に、こちら側に提案資料を作ってください。」 | `docs/04-ai-log/2026-12-22-basic-design-tech-proposal.md` |
+| D-115 | 2026-12-22 | 仮置き | 技術選定の提案を見直す。同時到着データ、SQL と NoSQL、画面の枠組み、バックエンド言語を論点に加える。採否は未決 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-tech-proposal-nosql-and-language.md` | `docs/04-ai-log/2026-12-22-tech-proposal-nosql-and-language.md` |
+| D-116 | 2026-12-22 | 採用 | Release 1 のフロントは React でよい | 開発者の言葉「フロントはReactでよい。」 | `docs/04-ai-log/2026-12-22-database-placement-comparison.md` |
+| D-117 | 2026-12-22 | 採用 | メールの自動送信は Resend 無料枠を使う | 開発者の言葉「Resend 無料枠を使う。」 | `docs/04-ai-log/2026-12-22-database-placement-comparison.md` |
+| D-118 | 2026-12-22 | 仮置き | 送信用アドレスは未所持。データベース配置は比較資料を見てから決める | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-database-placement-comparison.md` | `docs/04-ai-log/2026-12-22-database-placement-comparison.md` |
+| D-119 | 2026-12-22 | 仮置き | 別アプリで Neon 無料枠を利用している。親和性と、知らない間の完全停止回避を確認する。採否は未決 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-neon-affinity-and-silent-stop.md` | `docs/04-ai-log/2026-12-22-neon-affinity-and-silent-stop.md` |
+| D-120 | 2026-12-22 | 仮置き | 無料枠上限の見立ては、1日1会場を前提にしない。公開後は同じ日に複数会場がありうる | 開発者の言葉「1日1会場とは限らない。」 | `docs/04-ai-log/2026-12-22-multi-venue-not-assumed.md` |
+| D-121 | 2026-12-22 | 仮置き | 主催者アカウントを Release 1 に前倒しするかは未決。リスク低減が総合か局所かを確認する | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-host-account-risk-scope.md` | `docs/04-ai-log/2026-12-22-host-account-risk-scope.md` |
+| D-122 | 2026-12-22 | 仮置き | 有料枠の内容を事前確認する。上限接近を検知できれば、その月だけ課金する方針もありうる。採否は未決 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-paid-plan-briefing.md` | `docs/04-ai-log/2026-12-22-paid-plan-briefing.md` |
+| D-123 | 2026-12-22 | 仮置き | アカウント作成、イベント作成、予定日、予定参加人数から事前アラートを出せるか確認する。採否は未決 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-prealert-from-booking.md` | `docs/04-ai-log/2026-12-22-prealert-from-booking.md` |
+| D-124 | 2026-12-22 | 仮置き | 主催者アカウント作成を Release 1 に入れる意向。承認済み要件の改訂は未実施 | 開発者の言葉「やっぱり主催者アカウント作成はrelease1にいれて」 | `docs/04-ai-log/2026-12-22-host-account-and-mail.md` |
+| D-125 | 2026-12-22 | 仮置き | イベント管理画面で URL を常時見せれば会場 URL の自動送信は不要になりうる。アカウント作成時のメールは残る。1日 100 通超過時は 2〜3 日以内送信を画面に残す案。採否は未決 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-host-account-and-mail.md` | `docs/04-ai-log/2026-12-22-host-account-and-mail.md` |
+| D-126 | 2026-12-22 | 仮置き | いま考えている運用でリスクを見直す。無料枠上限とアラート見落としは、対策が決まるまで受容しない。採否は未決 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-current-ops-risk.md` | `docs/04-ai-log/2026-12-22-current-ops-risk.md` |
+| D-127 | 2026-12-22 | 採用 | 送信用ドメインは開発者が別で確保する。GitHub Issue #28 に残す。取得費用の扱いは未決 | 開発者の言葉「送信用ドメインは別で確保しておくということで私のタスクとして残す」 | `docs/04-ai-log/2026-12-22-current-ops-risk.md` |
+| D-128 | 2026-12-22 | 採用 | 有料化は開発者の限定的な有料化に留める。利用者は無料 | 開発者の言葉「開発者の限定的な有料化に留めます。」 | `docs/04-ai-log/2026-12-22-four-risks-and-ops.md` |
+| D-129 | 2026-12-22 | 採用 | 上限接近アラートの見落としを避けるため、開発者へメールを自動送信する。Resend は利用者向けを 95 通で止める | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-four-risks-and-ops.md` | `docs/04-ai-log/2026-12-22-four-risks-and-ops.md` |
+| D-130 | 2026-12-22 | 採用 | 出先でも有料化できるよう、事前の仕組みを用意する。GitHub Issue #29 に残す | 開発者の言葉「出先でも有料化が手軽にできるような事前の仕組みづくりをしておきます。」 | `docs/04-ai-log/2026-12-22-four-risks-and-ops.md` |
+| D-131 | 2026-12-22 | 仮置き | 得点のずれ、問い合わせ方式、重い回答処理、名簿と会場係の片方だけ更新について、原因と回避・低減・受容を整理する。画像の別置き場も視野に入れる。採否は未決 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-four-risks-and-ops.md` | `docs/04-ai-log/2026-12-22-four-risks-and-ops.md` |
+| D-132 | 2026-12-22 | 採用 | 得点のずれ、問い合わせ方式、重い回答処理、名簿と会場係の片方だけ更新について、提案した回避・低減の対応を採用する。得点の誤り自体は受容しない | 開発者の言葉「提案していただいたリスクへの対応は採用します。」 | `docs/04-ai-log/2026-12-22-adopt-four-risk-responses.md` |
+| D-133 | 2026-12-22 | 採用 | 画像クイズの画像は、出題者の投影画面にのみ表示する。回答者の端末には表示しない | 開発者の言葉。承認済み要件の司会者画面表示、参加者画面は4ボタンと第N問、と一致する | `docs/04-ai-log/2026-12-22-adopt-four-risk-responses.md` |
+| D-134 | 2026-12-22 | 採用 | 画像クイズの画像は R2 に保管する。会場係は画像の場所だけを持つ。会場終了後1週間で R2 の画像も消す | 開発者の言葉「R2導入」 | `docs/04-ai-log/2026-12-22-r2-for-images.md` |
+| D-135 | 2026-12-22 | 仮置き | ここまでの内容では、技術スタックの決定としてまだ足りない。データベース配置とバックエンド言語が残る | 開発者の言葉「ここまでくくれた技術スタックの決定としては十分ですか？」への確認 | `docs/04-ai-log/2026-12-22-stack-sufficiency.md` |
+| D-136 | 2026-12-22 | 採用 | データベース配置は案Cとする。合言葉索引は D1、会場の正は Durable Object | 開発者の言葉「1.2ともに第1候補を採用。」 | `docs/04-ai-log/2026-12-22-adopt-stack-and-mvp-undecided.md` |
+| D-137 | 2026-12-22 | 採用 | バックエンド言語は TypeScript とする | 開発者の言葉「1.2ともに第1候補を採用。」 | `docs/04-ai-log/2026-12-22-adopt-stack-and-mvp-undecided.md` |
+| D-138 | 2026-12-22 | 仮置き | 承認済み要件のあとで増えた要素について、MVP に含めるかは未決 | 開発者が、MVP に含めるかが未決な要素を出すよう依頼した | `docs/04-ai-log/2026-12-22-adopt-stack-and-mvp-undecided.md` |
+| D-139 | 2026-12-22 | 採用 | MVP に含めない要素も、必ず Release 1 本リリースには含める | 開発者の言葉「MVPには含めなくても必ずrelease1には含める。」 | `docs/04-ai-log/2026-12-22-mvp-split-answers.md` |
+| D-140 | 2026-12-22 | 採用 | M-01〜M-03 を MVP に含める。主催者アカウント、イベント管理画面での URL 常時表示、会場 URL の毎回メール送信停止 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22-mvp-split-answers.md` |
+| D-141 | 2026-12-22 | 採用 | アカウント確認が終わるまで使えない | 開発者の言葉「M-04 使えない」 | `docs/04-ai-log/2026-12-22-mvp-split-answers.md` |
+| D-142 | 2026-12-22 | 採用 | M-05 と M-06 は MVP に含めない。Release 1 本リリースには含める。Resend の利用者向け 95 通制限と、パスワード再設定の残枠優先 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22-mvp-split-answers.md` |
+| D-143 | 2026-12-22 | 採用 | M-07〜M-09 を MVP に含める。予定日、おおよそ予定参加人数、開始時刻の入力 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22-mvp-split-answers.md` |
+| D-144 | 2026-12-22 | 採用 | M-10 と M-11 は MVP に含めない。Release 1 本リリースには含める。開発者への上限接近メールと、アラート後の有料化 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22-mvp-split-answers.md` |
+| D-145 | 2026-12-22 | 採用 | M-12 を MVP に含める。各問の正解者全員を投影のみに出し、スクロールして最終的にトップ 5〜10 を表示する。細部は画面設計へ送る | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22-mvp-split-answers.md` |

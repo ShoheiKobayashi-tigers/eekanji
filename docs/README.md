@@ -4,11 +4,11 @@
 
 ## 現在地
 
-- 工程: Release 1 要件定義（承認済み）
+- 工程: Release 1 基本設計（技術選定の過程）
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
-- 次工程: 基本設計（着手待ち）
+- 次工程: 決定事項を公式文書へ反映する
 - 追跡: [GitHub マイルストーン](https://github.com/ShoheiKobayashi-tigers/eekanji/milestones) と [Issue](https://github.com/ShoheiKobayashi-tigers/eekanji/issues)
 
 ## 読む順
@@ -71,6 +71,27 @@
 56. [5次レビュー確認事項への回答（プロンプト原文）](./04-ai-log/2026-12-22-review-5-answers.md)
 57. [要件定義の5次レビューをコミットし、6次レビューする（プロンプト原文）](./04-ai-log/2026-12-22-commit-requirements-review-5.md)
 58. [要件定義の承認とコミット（プロンプト原文）](./04-ai-log/2026-12-22-requirements-approval.md)
+59. [基本設計の技術選定提案（プロンプト原文）](./04-ai-log/2026-12-22-basic-design-tech-proposal.md)
+60. [技術選定提案への指摘（データ配置と言語）（プロンプト原文）](./04-ai-log/2026-12-22-tech-proposal-nosql-and-language.md)
+61. [データベース配置の比較依頼（プロンプト原文）](./04-ai-log/2026-12-22-database-placement-comparison.md)
+62. [保存先の用語説明の依頼（プロンプト原文）](./04-ai-log/2026-12-22-storage-terms-for-beginners.md)
+63. [後続リリースを見据えた保存先の確認（プロンプト原文）](./04-ai-log/2026-12-22-storage-future-expansion.md)
+64. [保存セットの今後リスク確認（プロンプト原文）](./04-ai-log/2026-12-22-storage-future-risks.md)
+65. [Neon 無料枠の親和性と停止回避（プロンプト原文）](./04-ai-log/2026-12-22-neon-affinity-and-silent-stop.md)
+66. [無料枠上限の起きやすさ（プロンプト原文）](./04-ai-log/2026-12-22-free-tier-limit-likelihood.md)
+67. [推奨セットのリスク受容判断（プロンプト原文）](./04-ai-log/2026-12-22-recommended-set-risk-acceptance.md)
+68. [1日1会場前提の訂正（プロンプト原文）](./04-ai-log/2026-12-22-multi-venue-not-assumed.md)
+69. [主催者アカウント前倒しのリスク範囲（プロンプト原文）](./04-ai-log/2026-12-22-host-account-risk-scope.md)
+70. [有料枠の事前確認（プロンプト原文）](./04-ai-log/2026-12-22-paid-plan-briefing.md)
+71. [予約情報からの事前アラート（プロンプト原文）](./04-ai-log/2026-12-22-prealert-from-booking.md)
+72. [主催者アカウントとメール運用（プロンプト原文）](./04-ai-log/2026-12-22-host-account-and-mail.md)
+73. [いまの運用でのリスク整理（プロンプト原文）](./04-ai-log/2026-12-22-current-ops-risk.md)
+74. [運用方針と4つのリスク（プロンプト原文）](./04-ai-log/2026-12-22-four-risks-and-ops.md)
+75. [4リスク対応の採用と画像の出し先（プロンプト原文）](./04-ai-log/2026-12-22-adopt-four-risk-responses.md)
+76. [画像保管への R2 導入（プロンプト原文）](./04-ai-log/2026-12-22-r2-for-images.md)
+77. [技術スタック決定の充足確認（プロンプト原文）](./04-ai-log/2026-12-22-stack-sufficiency.md)
+78. [スタック第一候補の採用と MVP 未決（プロンプト原文）](./04-ai-log/2026-12-22-adopt-stack-and-mvp-undecided.md)
+79. [MVP 振り分けの回答（プロンプト原文）](./04-ai-log/2026-12-22-mvp-split-answers.md)
 
 ## ディレクトリ
 

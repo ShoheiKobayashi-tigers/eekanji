@@ -44,6 +44,27 @@
 | 2026-12-22 | 5次レビュー確認事項への回答 | [2026-12-22-review-5-answers.md](./2026-12-22-review-5-answers.md) |
 | 2026-12-22 | 要件定義の5次レビューをコミットし、6次レビューする | [2026-12-22-commit-requirements-review-5.md](./2026-12-22-commit-requirements-review-5.md) |
 | 2026-12-22 | 要件定義の承認とコミット | [2026-12-22-requirements-approval.md](./2026-12-22-requirements-approval.md) |
+| 2026-12-22 | 基本設計の技術選定提案 | [2026-12-22-basic-design-tech-proposal.md](./2026-12-22-basic-design-tech-proposal.md) |
+| 2026-12-22 | 技術選定提案への指摘（データ配置と言語） | [2026-12-22-tech-proposal-nosql-and-language.md](./2026-12-22-tech-proposal-nosql-and-language.md) |
+| 2026-12-22 | データベース配置の比較依頼 | [2026-12-22-database-placement-comparison.md](./2026-12-22-database-placement-comparison.md) |
+| 2026-12-22 | 保存先の用語説明の依頼 | [2026-12-22-storage-terms-for-beginners.md](./2026-12-22-storage-terms-for-beginners.md) |
+| 2026-12-22 | 後続リリースを見据えた保存先の確認 | [2026-12-22-storage-future-expansion.md](./2026-12-22-storage-future-expansion.md) |
+| 2026-12-22 | 保存セットの今後リスク確認 | [2026-12-22-storage-future-risks.md](./2026-12-22-storage-future-risks.md) |
+| 2026-12-22 | Neon 無料枠の親和性と停止回避 | [2026-12-22-neon-affinity-and-silent-stop.md](./2026-12-22-neon-affinity-and-silent-stop.md) |
+| 2026-12-22 | 無料枠上限の起きやすさ | [2026-12-22-free-tier-limit-likelihood.md](./2026-12-22-free-tier-limit-likelihood.md) |
+| 2026-12-22 | 推奨セットのリスク受容判断 | [2026-12-22-recommended-set-risk-acceptance.md](./2026-12-22-recommended-set-risk-acceptance.md) |
+| 2026-12-22 | 1日1会場前提の訂正 | [2026-12-22-multi-venue-not-assumed.md](./2026-12-22-multi-venue-not-assumed.md) |
+| 2026-12-22 | 主催者アカウント前倒しのリスク範囲 | [2026-12-22-host-account-risk-scope.md](./2026-12-22-host-account-risk-scope.md) |
+| 2026-12-22 | 有料枠の事前確認 | [2026-12-22-paid-plan-briefing.md](./2026-12-22-paid-plan-briefing.md) |
+| 2026-12-22 | 予約情報からの事前アラート | [2026-12-22-prealert-from-booking.md](./2026-12-22-prealert-from-booking.md) |
+| 2026-12-22 | 主催者アカウントとメール運用 | [2026-12-22-host-account-and-mail.md](./2026-12-22-host-account-and-mail.md) |
+| 2026-12-22 | いまの運用でのリスク整理 | [2026-12-22-current-ops-risk.md](./2026-12-22-current-ops-risk.md) |
+| 2026-12-22 | 運用方針と4つのリスク | [2026-12-22-four-risks-and-ops.md](./2026-12-22-four-risks-and-ops.md) |
+| 2026-12-22 | 4リスク対応の採用と画像の出し先 | [2026-12-22-adopt-four-risk-responses.md](./2026-12-22-adopt-four-risk-responses.md) |
+| 2026-12-22 | 画像保管への R2 導入 | [2026-12-22-r2-for-images.md](./2026-12-22-r2-for-images.md) |
+| 2026-12-22 | 技術スタック決定の充足確認 | [2026-12-22-stack-sufficiency.md](./2026-12-22-stack-sufficiency.md) |
+| 2026-12-22 | スタック第一候補の採用と MVP 未決 | [2026-12-22-adopt-stack-and-mvp-undecided.md](./2026-12-22-adopt-stack-and-mvp-undecided.md) |
+| 2026-12-22 | MVP 振り分けの回答 | [2026-12-22-mvp-split-answers.md](./2026-12-22-mvp-split-answers.md) |
 
 ## 書き方
 
