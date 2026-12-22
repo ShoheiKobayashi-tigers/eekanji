@@ -65,6 +65,8 @@
 | 2026-12-22 | 技術スタック決定の充足確認 | [2026-12-22-stack-sufficiency.md](./2026-12-22-stack-sufficiency.md) |
 | 2026-12-22 | スタック第一候補の採用と MVP 未決 | [2026-12-22-adopt-stack-and-mvp-undecided.md](./2026-12-22-adopt-stack-and-mvp-undecided.md) |
 | 2026-12-22 | MVP 振り分けの回答 | [2026-12-22-mvp-split-answers.md](./2026-12-22-mvp-split-answers.md) |
+| 2026-12-22 | 技術選定資料の作成と要件・計画の更新 | [2026-12-22-tech-docs-and-baseline-update.md](./2026-12-22-tech-docs-and-baseline-update.md) |
+| 2026-12-22 | 技術選定の過程と決定事項反映をコミットする | [2026-12-22-commit-tech-selection.md](./2026-12-22-commit-tech-selection.md) |
 
 ## 書き方
 

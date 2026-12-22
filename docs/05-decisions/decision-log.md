@@ -149,3 +149,9 @@
 | D-143 | 2026-12-22 | 採用 | M-07〜M-09 を MVP に含める。予定日、おおよそ予定参加人数、開始時刻の入力 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22-mvp-split-answers.md` |
 | D-144 | 2026-12-22 | 採用 | M-10 と M-11 は MVP に含めない。Release 1 本リリースには含める。開発者への上限接近メールと、アラート後の有料化 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22-mvp-split-answers.md` |
 | D-145 | 2026-12-22 | 採用 | M-12 を MVP に含める。各問の正解者全員を投影のみに出し、スクロールして最終的にトップ 5〜10 を表示する。細部は画面設計へ送る | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22-mvp-split-answers.md` |
+| D-146 | 2026-12-22 | 更新 | Release 1 では主催者アカウントを持つ。D-073 を更新する | 開発者の言葉「やっぱり主催者アカウント作成はrelease1にいれて」。要件と計画の版 2.0 草案へ反映した | `docs/06-requirements/release-1-requirements.md` |
+| D-147 | 2026-12-22 | 更新 | 会場 URL はイベント作成のたびにメール送信しない。主催者のメールアドレスは保存する。D-096 と D-102 を更新する | 開発者の言葉。管理画面で URL を常時見せる | `docs/06-requirements/release-1-requirements.md` |
+| D-148 | 2026-12-22 | 更新 | 公開先は Cloudflare。利用者は無料。有料化は開発者の限定的な有料化に留める。D-064 を更新する | 開発者の言葉「開発者の限定的な有料化に留めます。」 | `docs/03-release/release-plan.md` |
+| D-149 | 2026-12-22 | 更新 | 各問ランキングは、正解者全員を投影のみに出し、スクロールして最終的にトップ 5〜10 を表示する。D-111 を更新する | 開発者の言葉。細部は画面設計へ送る | `docs/06-requirements/scoring-options.md` |
+| D-150 | 2026-12-22 | 仮置き | 技術選定書を作成し、要件定義と計画の親番を 1 つ上げて版 2.0 の草案とした。再承認は開発者が行う | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-tech-docs-and-baseline-update.md` | `docs/07-basic-design/release-1-tech-selection.md` |
+| D-151 | 2026-12-22 | 採用 | 技術選定の記録を「技術選定　過程」と「技術選定　決定事項反映」の2コミットに分け、その後プッシュする | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-commit-tech-selection.md` | `docs/04-ai-log/2026-12-22-commit-tech-selection.md` |
