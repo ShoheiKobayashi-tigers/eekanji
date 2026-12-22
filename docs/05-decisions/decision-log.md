@@ -159,3 +159,5 @@
 | D-153 | 2026-12-22 | 採用 | 技術選定資料は本線の工程成果物にしない。AI ログと canvas から試行錯誤を説明する備忘録として残す。canvas は `docs/memo/` に置く | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-v2-approval-and-tech-memo.md` | `docs/memo/tech-selection/README.md` |
 | D-154 | 2026-12-22 | 更新 | 技術選定は基本設計の工程成果物とする。公式文書として決定事項と過程を残す。canvas は本線とは別の `docs/memo/` に残す。D-153 を更新する | 開発者の言葉「技術選定って工程としては基本設計だよね？公式文書として決定事項と過程が見えていたほうがいいと思う。」 | `docs/07-basic-design/release-1-tech-selection.md` |
 | D-155 | 2026-12-22 | 採用 | 技術選定書と技術選定の過程を承認する。記録は「技術選定　文書承認」でコミットし、プッシュする | 開発者の言葉「「技術選定　文書承認」コミット＆プッシュ」 | `docs/07-basic-design/release-1-tech-selection.md` |
+| D-156 | 2026-12-22 | 採用 | 工程の中は Cursor が自立する。作業は `develop`。承認は基本設計の sub-issue ごと。画面、データ、構成、外部IFの順 | 開発者の言葉「おすすめルールで進める。」 | `docs/00-process/cursor-autonomy-rules.md` |
+| D-157 | 2026-12-22 | 採用 | 工程内自立ルールを承認する。記録は「AI駆動開発加速　方針決定」でコミットし、`develop` へプッシュする | 開発者の言葉「「AI駆動開発加速　方針決定」コミット＆プッシュ」 | `docs/00-process/cursor-autonomy-rules.md` |

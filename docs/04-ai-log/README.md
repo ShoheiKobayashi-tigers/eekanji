@@ -70,6 +70,10 @@
 | 2026-12-22 | 版 2.0 の承認と技術選定の備忘録 | [2026-12-22-v2-approval-and-tech-memo.md](./2026-12-22-v2-approval-and-tech-memo.md) |
 | 2026-12-22 | 技術選定を基本設計の公式文書に戻す | [2026-12-22-tech-selection-as-basic-design.md](./2026-12-22-tech-selection-as-basic-design.md) |
 | 2026-12-22 | 技術選定の文書承認をコミットする | [2026-12-22-commit-tech-selection-approval.md](./2026-12-22-commit-tech-selection-approval.md) |
+| 2026-12-22 | Cursor に自立して動いてもらう前の確認 | [2026-12-22-cursor-autonomy-prerequisites.md](./2026-12-22-cursor-autonomy-prerequisites.md) |
+| 2026-12-22 | 工程内自立と develop ブランチの進め方確認 | [2026-12-22-autonomy-plan-develop-branch.md](./2026-12-22-autonomy-plan-develop-branch.md) |
+| 2026-12-22 | おすすめルールの採用と文書化 | [2026-12-22-adopt-autonomy-rules.md](./2026-12-22-adopt-autonomy-rules.md) |
+| 2026-12-22 | AI駆動開発加速の方針決定をコミットする | [2026-12-22-commit-autonomy-policy.md](./2026-12-22-commit-autonomy-policy.md) |
 
 ## 書き方
 
