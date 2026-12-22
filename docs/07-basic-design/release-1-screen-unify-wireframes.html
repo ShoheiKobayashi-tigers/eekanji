@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>司会・投影画面のワイヤーフレーム</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#f4f1ea, #1c1b19);
+      --surface: light-dark(#fffdf8, #2a2825);
+      --ink: light-dark(#1f1c18, #f3efe6);
+      --muted: light-dark(#5c564c, #b7b0a4);
+      --line: light-dark(#cfc6b8, #4a453d);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Yu Gothic", "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+    h1 { font-size: 1.4rem; margin: 0 0 8px; }
+    h2 { font-size: 1.05rem; margin: 28px 0 8px; }
+    .note { color: var(--muted); font-size: 0.92rem; }
+    .screen {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      min-height: 240px;
+      padding: 16px;
+    }
+    .bar, .ops {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .choices, .photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .box, .btn, .choice, .img, .photo {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+    }
+    .btn { background: transparent; color: var(--ink); }
+    .img, .photo {
+      min-height: 88px;
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+    }
+    .img { margin: 12px 0; }
+    .photos { margin: 12px 0; }
+    .rank { width: 100%; border-collapse: collapse; }
+    .rank td { border-bottom: 1px solid var(--line); padding: 8px 4px; }
+    .phone { max-width: 280px; }
+    .pair-label { margin: 8px 0 0; color: var(--muted); font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>司会・投影画面のワイヤーフレーム</h1>
+    <p class="note">採用後の配置。PC一台の複製投影。操作帯も会場に出す。見た目の最終判断ではない。</p>
+
+    <h2>S-09 イベント管理</h2>
+    <section class="screen">
+      <div class="bar"><strong>イベント管理</strong><span>結婚式二次会</span></div>
+      <p class="box">進行 URL　https://example.invalid/host/xxxx　<button class="btn" type="button">開く</button></p>
+      <p class="box">参加者入口　https://example.invalid/join/xxxx</p>
+      <p class="box">合言葉　あいことば</p>
+      <p>予定日 2027/8/29　開始 19:00　予定 80人</p>
+      <p>1. 画像クイズ<br>2. 4択</p>
+      <div class="ops"><button class="btn" type="button">問題を追加</button><button class="btn" type="button">司会・投影画面を開く</button></div>
+    </section>
+
+    <h2>S-10 問題編集。組み合わせの画像クイズ</h2>
+    <section class="screen">
+      <p class="box">問題文　新郎新婦の組み合わせとして正しいのはどれでしょう</p>
+      <div class="photos">
+        <div class="photo">男性A</div>
+        <div class="photo">男性B</div>
+        <div class="photo">女性A</div>
+        <div class="photo">女性B</div>
+      </div>
+      <div class="choices">
+        <div class="choice">1. 男性A と 女性A</div>
+        <div class="choice">2. 男性A と 女性B</div>
+        <div class="choice">3. 男性B と 女性A</div>
+        <div class="choice">4. 男性B と 女性B</div>
+      </div>
+      <p>正解　2</p>
+      <div class="ops"><button class="btn" type="button">保存する</button></div>
+    </section>
+
+    <h2>S-20 出題中。1枚の画像クイズ</h2>
+    <section class="screen">
+      <div class="bar"><strong>第3問</strong><span>未回答 12人</span></div>
+      <p>この写真の場所はどこでしょう</p>
+      <div class="img">画像</div>
+      <div class="choices">
+        <div class="choice">1. 選択肢A</div>
+        <div class="choice">2. 選択肢B</div>
+        <div class="choice">3. 選択肢C</div>
+        <div class="choice">4. 選択肢D</div>
+      </div>
+      <div class="ops" style="margin-top:16px; justify-content:flex-end;">
+        <button class="btn" type="button">締め切る</button>
+      </div>
+    </section>
+
+    <h2>S-20 出題中。どれが新郎の写真でしょう</h2>
+    <section class="screen">
+      <div class="bar"><strong>第4問</strong><span>未回答 8人</span></div>
+      <p>どれが新郎の写真でしょう</p>
+      <div class="photos">
+        <div class="photo">写真1</div>
+        <div class="photo">写真2</div>
+        <div class="photo">写真3</div>
+        <div class="photo">写真4</div>
+      </div>
+      <div class="choices">
+        <div class="choice">1. 写真1</div>
+        <div class="choice">2. 写真2</div>
+        <div class="choice">3. 写真3</div>
+        <div class="choice">4. 写真4</div>
+      </div>
+      <div class="ops" style="margin-top:16px; justify-content:flex-end;">
+        <button class="btn" type="button">締め切る</button>
+      </div>
+    </section>
+
+    <h2>S-20 出題中。新郎新婦の組み合わせ</h2>
+    <section class="screen">
+      <div class="bar"><strong>第5問</strong><span>未回答 5人</span></div>
+      <p>新郎新婦の組み合わせとして正しいのはどれでしょう</p>
+      <p class="pair-label">男性</p>
+      <div class="photos">
+        <div class="photo">男性A</div>
+        <div class="photo">男性B</div>
+      </div>
+      <p class="pair-label">女性</p>
+      <div class="photos">
+        <div class="photo">女性A</div>
+        <div class="photo">女性B</div>
+      </div>
+      <div class="choices">
+        <div class="choice">1. 男性A と 女性A</div>
+        <div class="choice">2. 男性A と 女性B</div>
+        <div class="choice">3. 男性B と 女性A</div>
+        <div class="choice">4. 男性B と 女性B</div>
+      </div>
+      <div class="ops" style="margin-top:16px; justify-content:flex-end;">
+        <button class="btn" type="button">締め切る</button>
+      </div>
+    </section>
+
+    <h2>S-20 各問ランキング</h2>
+    <section class="screen">
+      <div class="bar"><strong>第3問 正解者</strong></div>
+      <table class="rank">
+        <tr><td>1位</td><td>表示名A</td><td>15.00</td></tr>
+        <tr><td>2位</td><td>表示名B</td><td>12.50</td></tr>
+        <tr><td>3位</td><td>表示名C</td><td>11.67</td></tr>
+        <tr><td colspan="3">自動で縦にスクロールし、全員のあとトップ8で止める</td></tr>
+      </table>
+      <div class="ops" style="margin-top:16px; justify-content:flex-end;">
+        <button class="btn" type="button">ランキング表示を終える</button>
+      </div>
+    </section>
+
+    <h2>S-22 参加者回答</h2>
+    <section class="screen phone">
+      <strong>第3問</strong>
+      <div class="choices" style="margin-top:16px;">
+        <button class="btn" type="button">1</button>
+        <button class="btn" type="button">2</button>
+        <button class="btn" type="button">3</button>
+        <button class="btn" type="button">4</button>
+      </div>
+      <p>回答を受け付けました</p>
+    </section>
+  </main>
+</body>
+</html>
