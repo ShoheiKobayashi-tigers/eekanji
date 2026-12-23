@@ -70,6 +70,14 @@
 | 2026-12-22 | 版 2.0 の承認と技術選定の備忘録 | [2026-12-22-v2-approval-and-tech-memo.md](./2026-12-22-v2-approval-and-tech-memo.md) |
 | 2026-12-22 | 技術選定を基本設計の公式文書に戻す | [2026-12-22-tech-selection-as-basic-design.md](./2026-12-22-tech-selection-as-basic-design.md) |
 | 2026-12-22 | 技術選定の文書承認をコミットする | [2026-12-22-commit-tech-selection-approval.md](./2026-12-22-commit-tech-selection-approval.md) |
+| 2026-12-22 | Cursor に自立して動いてもらう前の確認 | [2026-12-22-cursor-autonomy-prerequisites.md](./2026-12-22-cursor-autonomy-prerequisites.md) |
+| 2026-12-22 | 工程内自立と develop ブランチの進め方確認 | [2026-12-22-autonomy-plan-develop-branch.md](./2026-12-22-autonomy-plan-develop-branch.md) |
+| 2026-12-22 | おすすめルールの採用と文書化 | [2026-12-22-adopt-autonomy-rules.md](./2026-12-22-adopt-autonomy-rules.md) |
+| 2026-12-22 | AI駆動開発加速の方針決定をコミットする | [2026-12-22-commit-autonomy-policy.md](./2026-12-22-commit-autonomy-policy.md) |
+| 2026-12-22 | 自立モード開始と画面設計の草案 | [2026-12-22-autonomy-start-screen-design.md](./2026-12-22-autonomy-start-screen-design.md) |
+| 2026-12-22 | 司会者画面と会場投影の統合案 | [2026-12-22-unify-host-and-projection.md](./2026-12-22-unify-host-and-projection.md) |
+| 2026-12-22 | 統合案の採用と複数画像クイズ | [2026-12-22-adopt-unify-and-multi-image.md](./2026-12-22-adopt-unify-and-multi-image.md) |
+| 2026-12-22 | 画面設計の承認とプルリクエスト | [2026-12-22-screen-design-approval.md](./2026-12-22-screen-design-approval.md) |
 
 ## 書き方
 

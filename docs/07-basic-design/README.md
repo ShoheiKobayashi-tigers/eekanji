@@ -16,5 +16,11 @@
 | --- | --- | --- |
 | Release 1 技術選定書 | [release-1-tech-selection.md](./release-1-tech-selection.md) | 承認 1.0 |
 | Release 1 技術選定の過程 | [release-1-tech-selection-process.md](./release-1-tech-selection-process.md) | 承認 1.0 |
+| Release 1 画面設計書 | [release-1-screen-design.md](./release-1-screen-design.md) | 承認 1.0 |
+| 画面設計 セルフレビュー 1 | [release-1-screen-design-review-1.md](./release-1-screen-design-review-1.md) | 記録 |
+| 画面設計 セルフレビュー 2 | [release-1-screen-design-review-2.md](./release-1-screen-design-review-2.md) | 記録 |
+| 画面設計 セルフレビュー 3 | [release-1-screen-design-review-3.md](./release-1-screen-design-review-3.md) | 記録 |
+| 司会者画面と会場投影の統合案 | [release-1-screen-unify-proposal.md](./release-1-screen-unify-proposal.md) | 採用 0.2 |
+| 司会・投影画面のワイヤーフレーム | [release-1-screen-unify-wireframes.html](./release-1-screen-unify-wireframes.html) | 採用後の配置 |
 
-画面、データ、構成、外部IFの文書は、このあと書く。
+データ、構成、外部IFの文書は、画面設計の承認内容が `main` に入ったあと書く。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
