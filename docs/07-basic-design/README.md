@@ -39,4 +39,4 @@
 | 画面設計補完 セルフレビュー 2 | [reviews/release-1-screen-supplement-review-2.md](./reviews/release-1-screen-supplement-review-2.md) |
 | 画面設計補完 セルフレビュー 3 | [reviews/release-1-screen-supplement-review-3.md](./reviews/release-1-screen-supplement-review-3.md) |
 
-画面設計の補完は承認 1.0 であり、`main` に入っている。次はデータ設計である。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
+画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理はプルリクエスト #36 で反映を待つ。次はデータ設計である。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
