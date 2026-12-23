@@ -167,3 +167,7 @@
 | D-161 | 2026-12-22 | 採用 | 司会者画面と会場投影を S-20 に統合する。操作帯も会場に出す。当日の基本は PC 一台の複製投影とする。D-159 と D-160 の画面分割と操作帯非表示は採らない | 開発者の言葉「統合案を採用する。」「投影向け表示で操作帯も会場に出す。」「当日の基本を、一台投影にする。」 | `docs/07-basic-design/release-1-screen-design.md` |
 | D-162 | 2026-12-22 | 採用 | 画像クイズは1問に0〜4枚の画像を付けられる。幼少期の写真から誰かを当てる型と、新郎新婦の組み合わせを当てる型に対応する。参加者端末には画像を出さない | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-adopt-unify-and-multi-image.md`。画面設計の承認で採用 | `docs/07-basic-design/release-1-screen-design.md` |
 | D-163 | 2026-12-22 | 採用 | Release 1 画面設計書を承認する。版は 1.0。`main` への反映はプルリクエストで行う | 開発者の言葉「承認します。プルリクエストを作成してください。」 | `docs/07-basic-design/release-1-screen-design.md` |
+| D-164 | 2026-12-23 | 更新 | 基本設計の各 sub-issue で作る成果物を、着手前に固定する案を出す。のちに採用する | 開発者の言葉。原文は `docs/04-ai-log/2026-12-23-basic-design-deliverables.md` | `docs/07-basic-design/release-1-basic-design-deliverables.md` |
+| D-165 | 2026-12-23 | 採用 | 基本設計の成果物リストを採用し、Cursor の自立ルールへ加える。記録は「基本設計　Cursorルール見直し（成果物リスト化）」でコミットし、プッシュする | 開発者の言葉「採用します。これをCursorのルールに加えて」 | `docs/07-basic-design/release-1-basic-design-deliverables.md` |
+| D-166 | 2026-12-23 | 採用 | 画面設計の未着手成果物を洗い出し、自立ルールに基づいて作成する。データ設計には、補完の承認まで進まない | 開発者の言葉「終わったら画面設計の未着手部分を洗い出して自立ルールに基づいて作成してください。」 | `docs/07-basic-design/release-1-basic-design-deliverables.md` |
+| D-167 | 2026-12-23 | 採用 | 画面設計の補完成果物を承認する。版は 1.0。`main` への反映はプルリクエストで行う | 開発者の言葉「補完を承認。プルリクエストを作成してください。」 | `docs/07-basic-design/release-1-screen-gap.md` |
