@@ -94,7 +94,7 @@ export default function Release1MvpUndecided() {
 
       <Divider />
       <Text size="small" tone="tertiary" style={{ color: theme.text.tertiary }}>
-        入力: 開発者の言葉。原文は `docs/04-ai-log/2026-12-22-mvp-split-answers.md`。
+        入力: 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md`。
       </Text>
     </Stack>
   );

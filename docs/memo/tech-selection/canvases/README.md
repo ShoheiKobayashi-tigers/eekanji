@@ -2,8 +2,8 @@
 
 当時チャット横で確認した比較資料である。本線の承認文書ではない。決定事項と過程は、基本設計の承認済み公式文書を正とする。
 
-- 決定事項: `docs/07-basic-design/release-1-tech-selection.md`
-- 過程: `docs/07-basic-design/release-1-tech-selection-process.md`
+- 決定事項: `docs/07-basic-design/tech-selection/release-1-tech-selection.md`
+- 過程: `docs/07-basic-design/tech-selection/release-1-tech-selection-process.md`
 
 | ファイル | 内容 |
 | --- | --- |

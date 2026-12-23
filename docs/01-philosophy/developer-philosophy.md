@@ -22,8 +22,8 @@
 
 出典:
 
-- 開発者の言葉（2026-12-21）。原文は `docs/04-ai-log/2026-12-21-kickoff-motivation.md`、`docs/04-ai-log/2026-12-21-product-vision.md`、`docs/04-ai-log/2026-12-21-schedule.md`
-- 開発者の言葉（2026-12-22）。原文は `docs/04-ai-log/2026-12-22-kickoff-approval.md`
+- 開発者の言葉（2026-12-21）。原文は `docs/04-ai-log/2026-12-21/002-kickoff-motivation.md`、`docs/04-ai-log/2026-12-21/003-product-vision.md`、`docs/04-ai-log/2026-12-21/004-schedule.md`
+- 開発者の言葉（2026-12-22）。原文は `docs/04-ai-log/2026-12-22/002-kickoff-approval.md`
 - リポジトリの `README.md`（2026-12-21 時点）
 
 ## 2. 個人開発と今期の目標
@@ -63,7 +63,7 @@ note は 2 記事を 1/21 までに執筆・公開する予定である。依頼
 
 ## 5. 品質、技術、運用、学び
 
-開発者の言葉（2026-12-22）により、次を残す。原文は `docs/04-ai-log/2026-12-22-kickoff-approval.md` に残す。
+開発者の言葉（2026-12-22）により、次を残す。原文は `docs/04-ai-log/2026-12-22/002-kickoff-approval.md` に残す。
 
 | 項目 | 内容 |
 | --- | --- |
@@ -76,13 +76,13 @@ note は 2 記事を 1/21 までに執筆・公開する予定である。依頼
 
 体制については、個人開発であることが示された。公開先は Cloudflare、運用は最終リリース時まで開発者自身とする。利用者は無料。有料化は開発者の限定的な有料化に留める。
 
-Release 1 本リリースの見た目は、ユーザーの満足度を最大化する。その判断は、開発者と開発者の妻が行う。原文は `docs/04-ai-log/2026-12-22-passphrase-and-satisfaction.md` に残す。
+Release 1 本リリースの見た目は、ユーザーの満足度を最大化する。その判断は、開発者と開発者の妻が行う。原文は `docs/04-ai-log/2026-12-22/010-passphrase-and-satisfaction.md` に残す。
 
-会場の表示名は個人情報として扱う。合言葉は個人情報ではない。原文は `docs/04-ai-log/2026-12-22-review-1-answers.md` に残す。
+会場の表示名は個人情報として扱う。合言葉は個人情報ではない。原文は `docs/04-ai-log/2026-12-22/013-review-1-answers.md` に残す。
 
-主催者アカウントは Release 1 に入れる。主催者のメールアドレスは保存し、個人情報として扱う。原文は `docs/04-ai-log/2026-12-22-host-account-and-mail.md` に残す。
+主催者アカウントは Release 1 に入れる。主催者のメールアドレスは保存し、個人情報として扱う。原文は `docs/04-ai-log/2026-12-22/041-host-account-and-mail.md` に残す。
 
-画像クイズの画像は、出題者の投影画面にのみ出す。回答者の端末には出さない。原文は `docs/04-ai-log/2026-12-22-adopt-four-risk-responses.md` に残す。
+画像クイズの画像は、出題者の投影画面にのみ出す。回答者の端末には出さない。原文は `docs/04-ai-log/2026-12-22/044-adopt-four-risk-responses.md` に残す。
 
 ## 6. 更新履歴
 
