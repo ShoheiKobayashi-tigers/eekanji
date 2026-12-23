@@ -13,7 +13,7 @@
 
 ### 1.1 プロダクトとキャリア・学習の動機
 
-開発者より、発足のきっかけとして次が示された。原文は `docs/04-ai-log/2026-12-21-kickoff-motivation.md` に残す。
+開発者より、発足のきっかけとして次が示された。原文は `docs/04-ai-log/2026-12-21/002-kickoff-motivation.md` に残す。
 
 1. 開発者が結婚した。自分の結婚式の二次会で使えるようなアプリを開発したいと思った。
 2. ALH株式会社に入社後、開発案件を目指していた。個人開発の一環として、AIが今アツいので、AI駆動開発で作れないか考えて、今期の目標の一つに設定している。noteへの執筆も視野に入れている。
@@ -28,11 +28,11 @@
 - まずはクイズアプリのリリースまで順を追って進める
 - 着手は、リリース計画とプロジェクト発足に向けた資料作りからとする
 
-依頼文の原文は `docs/04-ai-log/2026-12-21-project-kickoff.md` に残す。
+依頼文の原文は `docs/04-ai-log/2026-12-21/001-project-kickoff.md` に残す。
 
 ### 1.3 最終像と収益
 
-開発者より、最終的に目指す姿として次が示された。原文は `docs/04-ai-log/2026-12-21-product-vision.md` に残す。
+開発者より、最終的に目指す姿として次が示された。原文は `docs/04-ai-log/2026-12-21/003-product-vision.md` に残す。
 
 - 企画→事前準備→当日運営→景品の発送まで一気通貫で支援できるアプリにする
 - すべてのユーザーは無料で使える
@@ -40,37 +40,37 @@
 
 ### 1.4 期限
 
-開発者より、期限として次が示された。原文は `docs/04-ai-log/2026-12-21-schedule.md` に残す。
+開発者より、期限として次が示された。原文は `docs/04-ai-log/2026-12-21/004-schedule.md` に残す。
 
 - クイズアプリの MVP のリリースを 1月中旬までに完成させる
 - 自分の結婚式は 8月29日
 - 司会進行・受付担当の友人との打ち合わせ期間を考慮し、出欠管理・受付機能のリリースを 6月末とする
 
-その後、開発者より「結婚式は2027/8/29です。」と示された。原文は `docs/04-ai-log/2026-12-21-wedding-date.md` に残す。
+その後、開発者より「結婚式は2027/8/29です。」と示された。原文は `docs/04-ai-log/2026-12-21/005-wedding-date.md` に残す。
 
-さらに、「二次会は同日。MVPは2027/1/14までにリリースとする。release2は2027/6/30とする。」と示された。原文は `docs/04-ai-log/2026-12-21-release-dates.md` に残す。確定した期限は次のとおり。
+さらに、「二次会は同日。MVPは2027/1/14までにリリースとする。release2は2027/6/30とする。」と示された。原文は `docs/04-ai-log/2026-12-21/006-release-dates.md` に残す。確定した期限は次のとおり。
 
 - クイズ MVP リリース: 2027/1/14
 - Release 2: 2027/6/30
 - 結婚式および二次会: 2027/8/29（同日）
 
-その後、「release1の完了定義はクイズアプリの本リリースである。見た目やMVPには含めなかった機能を盛り込んだ上でのリリースです。2027/2/28をrelease期限とします。」と示された。原文は `docs/04-ai-log/2026-12-21-release-1-definition.md` に残す。現行の Release 1 は次のとおり。
+その後、「release1の完了定義はクイズアプリの本リリースである。見た目やMVPには含めなかった機能を盛り込んだ上でのリリースです。2027/2/28をrelease期限とします。」と示された。原文は `docs/04-ai-log/2026-12-21/007-release-1-definition.md` に残す。現行の Release 1 は次のとおり。
 
 - 完了定義: クイズアプリの本リリース
 - 含むもの: 見た目、MVP には含めなかった機能
 - 期限: 2027/2/28
 
-その後、「2027/1/14 を MVP の中間マイルストーンとして残す。要件定義時にMVPに入れる機能と入れない機能を決定する。」と示された。原文は `docs/04-ai-log/2026-12-21-mvp-milestone.md` に残す。
+その後、「2027/1/14 を MVP の中間マイルストーンとして残す。要件定義時にMVPに入れる機能と入れない機能を決定する。」と示された。原文は `docs/04-ai-log/2026-12-21/008-mvp-milestone.md` に残す。
 
-さらに、「MVPを利用者に公開する。」と示された。原文は `docs/04-ai-log/2026-12-21-mvp-public.md` に残す。公開日は 2027/1/14 とする。
+さらに、「MVPを利用者に公開する。」と示された。原文は `docs/04-ai-log/2026-12-21/009-mvp-public.md` に残す。公開日は 2027/1/14 とする。
 
-その後、「Githubにマイルストーンやissuesなどを作成してください。」と示された。原文は `docs/04-ai-log/2026-12-21-github-milestones-issues.md` に残す。計画上の到達点と未決事項は、GitHub のマイルストーンと Issue で追跡する。
+その後、「Githubにマイルストーンやissuesなどを作成してください。」と示された。原文は `docs/04-ai-log/2026-12-21/010-github-milestones-issues.md` に残す。計画上の到達点と未決事項は、GitHub のマイルストーンと Issue で追跡する。
 
-さらに、「発足・計画のマイルストーンのうち、完了しているものとしていないものに分類して。分類が完了したら、issuesとマイルストーンを更新して。」と示された。原文は `docs/04-ai-log/2026-12-21-kickoff-classification.md` に残す。草案作成と確定方針の記録は完了、確認・承認と残未決は未完了とした。
+さらに、「発足・計画のマイルストーンのうち、完了しているものとしていないものに分類して。分類が完了したら、issuesとマイルストーンを更新して。」と示された。原文は `docs/04-ai-log/2026-12-21/011-kickoff-classification.md` に残す。草案作成と確定方針の記録は完了、確認・承認と残未決は未完了とした。
 
-その後、「マイルストーン「発足・計画」を完遂させたいです。こちらに決定するべき項目を投げてください。」と示された。原文は `docs/04-ai-log/2026-12-22-kickoff-decision-items.md` に残す。
+その後、「マイルストーン「発足・計画」を完遂させたいです。こちらに決定するべき項目を投げてください。」と示された。原文は `docs/04-ai-log/2026-12-22/001-kickoff-decision-items.md` に残す。
 
-2026-12-22、開発者が発足・計画の決定項目に回答し、草案 1〜6 を承認した。原文は `docs/04-ai-log/2026-12-22-kickoff-approval.md` に残す。確定した内容は次のとおり。
+2026-12-22、開発者が発足・計画の決定項目に回答し、草案 1〜6 を承認した。原文は `docs/04-ai-log/2026-12-22/002-kickoff-approval.md` に残す。確定した内容は次のとおり。
 
 - 今期は ALH株式会社定義。原文は「2026/9～2026/2」。個人開発は今後も続ける
 - note は 2 記事を 1/21 までに執筆・公開する予定
@@ -101,19 +101,19 @@
 | プロダクト最終像 | `docs/03-release/product-vision.md` |
 | Release 1 クイズアプリの位置づけ | `docs/03-release/release-1-quiz.md` |
 | Release 2 出欠管理・受付機能の位置づけ | `docs/03-release/release-2-attendance-reception.md` |
-| AI やり取り記録（本発足） | `docs/04-ai-log/2026-12-21-project-kickoff.md` |
-| AI やり取り記録（発足のきっかけ） | `docs/04-ai-log/2026-12-21-kickoff-motivation.md` |
-| AI やり取り記録（最終像と収益） | `docs/04-ai-log/2026-12-21-product-vision.md` |
-| AI やり取り記録（期限と後続リリース） | `docs/04-ai-log/2026-12-21-schedule.md` |
-| AI やり取り記録（結婚式の日付確定） | `docs/04-ai-log/2026-12-21-wedding-date.md` |
-| AI やり取り記録（二次会とリリース日の確定） | `docs/04-ai-log/2026-12-21-release-dates.md` |
-| AI やり取り記録（Release 1 の完了定義と期限） | `docs/04-ai-log/2026-12-21-release-1-definition.md` |
-| AI やり取り記録（MVP 中間マイルストーン） | `docs/04-ai-log/2026-12-21-mvp-milestone.md` |
-| AI やり取り記録（MVP の利用者公開） | `docs/04-ai-log/2026-12-21-mvp-public.md` |
-| AI やり取り記録（GitHub のマイルストーンと Issue） | `docs/04-ai-log/2026-12-21-github-milestones-issues.md` |
-| AI やり取り記録（発足・計画の完了分類） | `docs/04-ai-log/2026-12-21-kickoff-classification.md` |
-| AI やり取り記録（発足・計画の完遂に必要な決定項目） | `docs/04-ai-log/2026-12-22-kickoff-decision-items.md` |
-| AI やり取り記録（発足・計画の承認回答） | `docs/04-ai-log/2026-12-22-kickoff-approval.md` |
+| AI やり取り記録（本発足） | `docs/04-ai-log/2026-12-21/001-project-kickoff.md` |
+| AI やり取り記録（発足のきっかけ） | `docs/04-ai-log/2026-12-21/002-kickoff-motivation.md` |
+| AI やり取り記録（最終像と収益） | `docs/04-ai-log/2026-12-21/003-product-vision.md` |
+| AI やり取り記録（期限と後続リリース） | `docs/04-ai-log/2026-12-21/004-schedule.md` |
+| AI やり取り記録（結婚式の日付確定） | `docs/04-ai-log/2026-12-21/005-wedding-date.md` |
+| AI やり取り記録（二次会とリリース日の確定） | `docs/04-ai-log/2026-12-21/006-release-dates.md` |
+| AI やり取り記録（Release 1 の完了定義と期限） | `docs/04-ai-log/2026-12-21/007-release-1-definition.md` |
+| AI やり取り記録（MVP 中間マイルストーン） | `docs/04-ai-log/2026-12-21/008-mvp-milestone.md` |
+| AI やり取り記録（MVP の利用者公開） | `docs/04-ai-log/2026-12-21/009-mvp-public.md` |
+| AI やり取り記録（GitHub のマイルストーンと Issue） | `docs/04-ai-log/2026-12-21/010-github-milestones-issues.md` |
+| AI やり取り記録（発足・計画の完了分類） | `docs/04-ai-log/2026-12-21/011-kickoff-classification.md` |
+| AI やり取り記録（発足・計画の完遂に必要な決定項目） | `docs/04-ai-log/2026-12-22/001-kickoff-decision-items.md` |
+| AI やり取り記録（発足・計画の承認回答） | `docs/04-ai-log/2026-12-22/002-kickoff-approval.md` |
 | 決定ログ | `docs/05-decisions/decision-log.md` |
 
 ## 4. 発足時点の作業位置

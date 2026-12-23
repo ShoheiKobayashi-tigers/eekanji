@@ -124,9 +124,9 @@ Release 2 の工程開始日は、Release 1 完了後に具体化する。
 | Release 2 出欠管理・受付 | 2027/6/30 | 出欠管理・受付機能のリリース |
 | 結婚式・二次会 | 2027/8/29 | 間に合わせる対象日 |
 
-工程、公開作業、未決事項は Issue で追跡する。一覧は `docs/04-ai-log/2026-12-21-github-milestones-issues.md` を正とする。Issue を作成しても、ウォーターフォールの承認ゲートは維持する。
+工程、公開作業、未決事項は Issue で追跡する。一覧は `docs/04-ai-log/2026-12-21/010-github-milestones-issues.md` を正とする。Issue を作成しても、ウォーターフォールの承認ゲートは維持する。
 
-発足・計画の分類は次のとおり。詳細は `docs/04-ai-log/2026-12-21-kickoff-classification.md` を正とする。
+発足・計画の分類は次のとおり。詳細は `docs/04-ai-log/2026-12-21/011-kickoff-classification.md` を正とする。
 
 | 分類 | 内容 |
 | --- | --- |

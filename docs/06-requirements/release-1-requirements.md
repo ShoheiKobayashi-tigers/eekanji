@@ -11,7 +11,7 @@
 | 対象 | Release 1 クイズアプリ本リリース |
 | MVP | 2027/1/14 に利用者へ公開 |
 | 前版 | 版 1.0。2026-12-22 承認 |
-| レビュー | 版 1.0 のレビュー記録は `docs/06-requirements/release-1-requirements-review-1.md` から `release-1-requirements-review-6.md` |
+| レビュー | 版 1.0 のレビュー記録は `docs/06-requirements/reviews/release-1-requirements-review-1.md` から `docs/06-requirements/reviews/release-1-requirements-review-6.md` |
 | ユースケース | `docs/06-requirements/release-1-use-cases.md` |
 
 本資料は要件定義の版 2.0 である。版 1.0 は承認済みだった。基本設計で範囲が変わったため、親番を上げた。2026-12-22、開発者が版 2.0 を承認した。実装は、基本設計と詳細設計の承認後に行う。
@@ -205,7 +205,7 @@ MVP から入れる。詳細は `docs/06-requirements/offline-and-disconnect-pro
 | 本リリースの見た目 | ユーザーの満足度を最大化する |
 | 満足度の判断 | 開発者と開発者の妻が判断する |
 
-技術スタックの決定事項は `docs/07-basic-design/release-1-tech-selection.md`、過程は `docs/07-basic-design/release-1-tech-selection-process.md` に残す。canvas は `docs/memo/tech-selection/canvases/` に置く。
+技術スタックの決定事項は `docs/07-basic-design/tech-selection/release-1-tech-selection.md`、過程は `docs/07-basic-design/tech-selection/release-1-tech-selection-process.md` に残す。canvas は `docs/memo/tech-selection/canvases/` に置く。
 
 ## 7. Release 1 に含めないもの
 

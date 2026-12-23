@@ -10,9 +10,9 @@
 | 前版 | 版 1.0。2026-12-22 承認 |
 | 対象 | Release 1 基本設計以降。当面は基本設計の残り |
 
-本資料は、要件と技術選定が固まったあと、Cursor が工程の中で自立して進めるためのルールである。開発者が「おすすめルールで進める」と採用した。2026-12-22、開発者が方針を決定した。原文は `docs/04-ai-log/2026-12-22-adopt-autonomy-rules.md` と `docs/04-ai-log/2026-12-22-commit-autonomy-policy.md`。
+本資料は、要件と技術選定が固まったあと、Cursor が工程の中で自立して進めるためのルールである。開発者が「おすすめルールで進める」と採用した。2026-12-22、開発者が方針を決定した。原文は `docs/04-ai-log/2026-12-22/056-adopt-autonomy-rules.md` と `docs/04-ai-log/2026-12-22/057-commit-autonomy-policy.md`。
 
-2026-12-23、開発者は成果物リストを採用し、本ルールへ加えた。原文は `docs/04-ai-log/2026-12-23-adopt-deliverables-and-screen-gap.md`。成果物の正は `docs/07-basic-design/release-1-basic-design-deliverables.md` とする。
+2026-12-23、開発者は成果物リストを採用し、本ルールへ加えた。原文は `docs/04-ai-log/2026-12-23/063-adopt-deliverables-and-screen-gap.md`。成果物の正は `docs/07-basic-design/release-1-basic-design-deliverables.md` とする。
 
 ウォーターフォールの工程順と、開発者による承認は維持する。AI の出力を、そのまま承認済み成果物とはしない。
 
@@ -64,7 +64,7 @@ sub-issue を開発者が承認したら、その内容を `develop` から `mai
 
 3回のセルフレビューは、詳細設計に進めてよい粒度を目指す。
 
-本ルールは承認済みである。画面設計書と補完成果物は承認済みである。`main` への反映はプルリクエストで行う。データ設計は、承認内容が `main` に入ってから始める。
+本ルールは承認済みである。画面設計書と補完成果物は承認済みであり、`main` に入っている。文書フォルダの整理のあと、データ設計へ進む。
 
 ## 5. セルフレビューの完了条件
 
