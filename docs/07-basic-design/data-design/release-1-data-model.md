@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-005-M |
-| 版 | 0.1 |
+| 版 | 0.2 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-23 |
 | 更新日 | 2026-12-23 |
@@ -48,7 +48,9 @@ erDiagram
   QUESTION ||--o{ ANSWER : receives
   VENUE_LIVE ||--|| PROGRESS : tracks
   ANSWER ||--o| SCORE : "after cutoff"
-  VENUE ||--o{ MAIL_DAY : "forecast uses"
+  MAIL_DAY {
+    string utc_date
+  }
 ```
 
 D1 の会場は一覧と索引である。当日の正は `VENUE_LIVE`、すなわち会場 Durable Object である。作成時に両方を作る。
