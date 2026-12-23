@@ -8,7 +8,7 @@
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
-- 次工程: 画面設計の不足成果物をセルフレビューする。データ設計にはまだ進まない
+- 次工程: 画面設計の補完を開発者が承認する。データ設計にはまだ進まない
 - 追跡: [GitHub マイルストーン](https://github.com/ShoheiKobayashi-tigers/eekanji/milestones) と [Issue](https://github.com/ShoheiKobayashi-tigers/eekanji/issues)
 
 ## 読む順
