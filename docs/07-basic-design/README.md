@@ -4,7 +4,7 @@
 | --- | --- |
 | 工程 | 3 基本設計 |
 | 状態 | 着手中 |
-| 更新日 | 2026-12-22 |
+| 更新日 | 2026-12-23 |
 
 本ディレクトリは、Release 1 の基本設計文書を置く。実装は、基本設計と詳細設計の承認後に行う。
 
@@ -22,5 +22,6 @@
 | 画面設計 セルフレビュー 3 | [release-1-screen-design-review-3.md](./release-1-screen-design-review-3.md) | 記録 |
 | 司会者画面と会場投影の統合案 | [release-1-screen-unify-proposal.md](./release-1-screen-unify-proposal.md) | 採用 0.2 |
 | 司会・投影画面のワイヤーフレーム | [release-1-screen-unify-wireframes.html](./release-1-screen-unify-wireframes.html) | 採用後の配置 |
+| 基本設計の成果物リスト | [release-1-basic-design-deliverables.md](./release-1-basic-design-deliverables.md) | 承認 1.0 |
 
-データ、構成、外部IFの文書は、画面設計の承認内容が `main` に入ったあと書く。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
+データ、構成、外部IFの文書は、成果物リストの採用後に書く。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。

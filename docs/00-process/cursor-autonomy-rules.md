@@ -3,13 +3,16 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | PROC-003 |
-| 版 | 1.0 |
+| 版 | 1.1 |
 | 状態 | 承認 |
 | 作成日 | 2026-12-22 |
-| 更新日 | 2026-12-22 |
+| 更新日 | 2026-12-23 |
+| 前版 | 版 1.0。2026-12-22 承認 |
 | 対象 | Release 1 基本設計以降。当面は基本設計の残り |
 
 本資料は、要件と技術選定が固まったあと、Cursor が工程の中で自立して進めるためのルールである。開発者が「おすすめルールで進める」と採用した。2026-12-22、開発者が方針を決定した。原文は `docs/04-ai-log/2026-12-22-adopt-autonomy-rules.md` と `docs/04-ai-log/2026-12-22-commit-autonomy-policy.md`。
+
+2026-12-23、開発者は成果物リストを採用し、本ルールへ加えた。原文は `docs/04-ai-log/2026-12-23-adopt-deliverables-and-screen-gap.md`。成果物の正は `docs/07-basic-design/release-1-basic-design-deliverables.md` とする。
 
 ウォーターフォールの工程順と、開発者による承認は維持する。AI の出力を、そのまま承認済み成果物とはしない。
 
@@ -40,16 +43,18 @@ sub-issue を開発者が承認したら、その内容を `develop` から `mai
 
 | 順 | Issue | 呼び方 | 成果物 |
 | --- | --- | --- | --- |
-| 1 | [#30 画面設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/30) | 外部設計 | `docs/07-basic-design/release-1-screen-design.md` |
-| 2 | [#31 データ設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/31) | DB設計 | `docs/07-basic-design/release-1-data-design.md` |
-| 3 | [#32 構成設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/32) | 内部設計 | `docs/07-basic-design/release-1-architecture.md` |
-| 4 | [#33 外部IF設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/33) | 外部IF | `docs/07-basic-design/release-1-external-if.md` |
+| 1 | [#30 画面設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/30) | 外部設計 | DES-004 の S-A〜S-I と共通 C-01〜C-05 |
+| 2 | [#31 データ設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/31) | DB設計 | DES-004 の D-A〜D-I と共通 C-01〜C-05 |
+| 3 | [#32 構成設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/32) | 内部設計 | DES-004 の A-A〜A-J と共通 C-01〜C-05 |
+| 4 | [#33 外部IF設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/33) | 外部IF | DES-004 の E-A〜E-H と共通 C-01〜C-05 |
 
 承認は、この sub-issue ごとに挟む。
 
+着手前に、当該 sub-issue の成果物を DES-004 で確認する。設計書だけがある状態は、承認待ちにしない。必須成果物が揃ってから、セルフレビューと承認へ進む。
+
 ## 4. 1つの sub-issue の進め方
 
-1. `develop` で草案を書く
+1. DES-004 の必須成果物を確認し、`develop` で草案を書く
 2. セルフレビューの手前でコミットし、`develop` へプッシュする
 3. セルフレビュー、修正、コミット、`develop` へのプッシュを行う
 4. 手順3を、合計3回繰り返す
@@ -59,7 +64,7 @@ sub-issue を開発者が承認したら、その内容を `develop` から `mai
 
 3回のセルフレビューは、詳細設計に進めてよい粒度を目指す。
 
-本ルールは承認済みである。次は画面設計の草案を書く。
+本ルールは承認済みである。画面設計書は承認済みである。次は画面設計の不足成果物を揃える。
 
 ## 5. セルフレビューの完了条件
 
@@ -69,6 +74,7 @@ sub-issue を開発者が承認したら、その内容を `develop` から `mai
 2. 承認済みの技術選定と矛盾しない
 3. 実装者が追加の大きな判断なく詳細化できる
 4. 未決は、詳細設計へ送るものだけ残す
+5. DES-004 の必須成果物が揃っている
 
 セルフレビューの記録は、当該成果物か、同じディレクトリのレビュー記録に残す。
 
@@ -106,4 +112,5 @@ sub-issue を開発者が承認したら、その内容を `develop` から `mai
 - ウォーターフォール: `docs/00-process/waterfall.md`
 - 文書化方針: `docs/00-process/documentation-policy.md`
 - 基本設計: `docs/07-basic-design/README.md`
+- 成果物リスト: `docs/07-basic-design/release-1-basic-design-deliverables.md`
 - 親 Issue: https://github.com/ShoheiKobayashi-tigers/eekanji/issues/14
