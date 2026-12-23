@@ -3,11 +3,11 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | PROC-002 |
-| 版 | 1.1 |
+| 版 | 1.2 |
 | 状態 | 承認 |
 | 作成日 | 2026-12-21 |
 | 更新日 | 2026-12-23 |
-| 前版 | 版 1.0。2026-12-22 承認 |
+| 前版 | 版 1.1。2026-12-23 承認 |
 | 対象 | eekanji プロジェクト全体 |
 
 ## 1. 目的
@@ -34,12 +34,18 @@
 
 ## 4. ファイル命名
 
-- 工程文書: `docs/<工程番号>-<工程名>/<文書名>.md`
-- AI ログ: `docs/04-ai-log/YYYY-MM-DD/NNN-<短い題名>.md`。日付フォルダに分け、通番で時系列にする
+- 工程文書: `docs/<工程番号>-<工程名>/` の下に置く。工程の直下へ、成果物とレビューを混ぜて並べない
+- AI ログ: `docs/04-ai-log/YYYY-MM-DD/NNN-<短い題名>.md`。日付フォルダに分け、通番で時系列にする。一覧は日付をまたいで時系列に並べる
 - レビュー記録: 当該工程ディレクトリの `reviews/` に置く
-- 基本設計の画面成果物: `docs/07-basic-design/screen-design/`
 - 基本設計の技術選定: `docs/07-basic-design/tech-selection/`
+- 基本設計の画面成果物: `docs/07-basic-design/screen-design/`。ワイヤーフレームは `screen-design/wireframes/`
+- 基本設計のデータ成果物: `docs/07-basic-design/data-design/`
+- 基本設計の構成成果物: `docs/07-basic-design/architecture/`
+- 基本設計の外部IF成果物: `docs/07-basic-design/external-if/`
+- 基本設計の成果物リストだけは、`docs/07-basic-design/` の直下に置く
 - 決定ログ: `docs/05-decisions/decision-log.md` に時系列で追記する
+
+新しい成果物を足すときも、この置き場に従う。日付フォルダの外へ AI ログを置かない。レビュー記録を工程の直下へ置かない。
 
 ## 5. 版と状態
 
