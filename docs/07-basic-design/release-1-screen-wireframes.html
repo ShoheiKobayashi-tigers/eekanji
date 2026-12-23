@@ -173,6 +173,7 @@
         <button class="btn" type="button">テンプレートから作る</button>
         <button class="btn" type="button">司会・投影画面を開く</button>
       </div>
+      <p class="msg">例を見る、テンプレートから作るは本リリース。</p>
     </section>
 
     <h2>S-09 イベント管理。問題が0問</h2>
@@ -180,6 +181,15 @@
       <div class="bar"><strong>イベント管理</strong><span>結婚式二次会</span></div>
       <p class="msg">登録した問題がありません。進行画面では開始できません。</p>
       <div class="ops"><button class="btn" type="button">問題を追加</button></div>
+    </section>
+
+    <h2>S-09 イベント管理。会場終了後1週間以内</h2>
+    <section class="screen">
+      <div class="bar"><strong>イベント管理</strong><span>結婚式二次会　終了</span></div>
+      <p class="msg">会場終了後は、司会・投影画面を進行用には開きません。</p>
+      <div class="ops">
+        <button class="btn" type="button">会場終了後を開く</button>
+      </div>
     </section>
 
     <h2>S-10 問題編集。4択</h2>
@@ -195,6 +205,26 @@
         <button class="btn" type="button">保存する</button>
         <button class="btn" type="button">キャンセルする</button>
       </div>
+    </section>
+
+    <h2>S-10 問題編集。どれが新郎の写真でしょう</h2>
+    <section class="screen">
+      <p class="box">問題文　どれが新郎の写真でしょう</p>
+      <div class="photos">
+        <div class="photo">写真1</div>
+        <div class="photo">写真2</div>
+        <div class="photo">写真3</div>
+        <div class="photo">写真4</div>
+      </div>
+      <div class="choices">
+        <div class="choice">1. 写真1</div>
+        <div class="choice">2. 写真2</div>
+        <div class="choice">3. 写真3</div>
+        <div class="choice">4. 写真4</div>
+      </div>
+      <p>正解　1</p>
+      <p class="msg">画像は S-20 に出す。参加者端末には出さない。</p>
+      <div class="ops"><button class="btn" type="button">保存する</button></div>
     </section>
 
     <h2>S-10 問題編集。組み合わせの画像クイズ</h2>
@@ -312,6 +342,20 @@
       <div class="photos">
         <div class="photo">画像1</div>
         <div class="photo">画像2</div>
+      </div>
+      <div class="ops" style="margin-top:16px; justify-content:flex-end;">
+        <button class="btn" type="button">締め切る</button>
+      </div>
+    </section>
+
+    <h2>S-20 出題中。3枚の画像</h2>
+    <section class="screen">
+      <div class="bar"><strong>第3問</strong><span>未回答 10人</span></div>
+      <p>3枚または4枚は2列に並べる</p>
+      <div class="photos">
+        <div class="photo">画像1</div>
+        <div class="photo">画像2</div>
+        <div class="photo">画像3</div>
       </div>
       <div class="ops" style="margin-top:16px; justify-content:flex-end;">
         <button class="btn" type="button">締め切る</button>
@@ -485,6 +529,12 @@
     <h2>S-22 送信中</h2>
     <section class="screen phone">
       <strong>第3問</strong>
+      <div class="choices" style="margin-top:16px;">
+        <button class="btn" type="button" disabled>1</button>
+        <button class="btn" type="button" disabled>2</button>
+        <button class="btn" type="button" disabled>3</button>
+        <button class="btn" type="button" disabled>4</button>
+      </div>
       <p>送信中</p>
     </section>
 
