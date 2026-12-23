@@ -27,12 +27,12 @@
 | 画面設計の未決一覧 | [screen-design/release-1-screen-open-items.md](./screen-design/release-1-screen-open-items.md) | 承認 1.0 |
 | 全画面ワイヤーフレーム | [screen-design/wireframes/release-1-screen-wireframes.html](./screen-design/wireframes/release-1-screen-wireframes.html) | 承認 1.0 |
 | 司会・投影画面のワイヤーフレーム | [screen-design/wireframes/release-1-screen-unify-wireframes.html](./screen-design/wireframes/release-1-screen-unify-wireframes.html) | 採用後の配置 |
-| Release 1 データ設計書 | [data-design/release-1-data-design.md](./data-design/release-1-data-design.md) | 草案 0.2 |
-| 概念データモデルと関係図 | [data-design/release-1-data-model.md](./data-design/release-1-data-model.md) | 草案 0.2 |
-| データ論理項目定義 | [data-design/release-1-data-items.md](./data-design/release-1-data-items.md) | 草案 0.2 |
-| データの CRUD | [data-design/release-1-data-crud.md](./data-design/release-1-data-crud.md) | 草案 0.2 |
-| データ設計の要件トレーサ | [data-design/release-1-data-trace.md](./data-design/release-1-data-trace.md) | 草案 0.2 |
-| データ設計の未決一覧 | [data-design/release-1-data-open-items.md](./data-design/release-1-data-open-items.md) | 草案 0.2 |
+| Release 1 データ設計書 | [data-design/release-1-data-design.md](./data-design/release-1-data-design.md) | 草案 0.3 |
+| 概念データモデルと関係図 | [data-design/release-1-data-model.md](./data-design/release-1-data-model.md) | 草案 0.3 |
+| データ論理項目定義 | [data-design/release-1-data-items.md](./data-design/release-1-data-items.md) | 草案 0.3 |
+| データの CRUD | [data-design/release-1-data-crud.md](./data-design/release-1-data-crud.md) | 草案 0.3 |
+| データ設計の要件トレーサ | [data-design/release-1-data-trace.md](./data-design/release-1-data-trace.md) | 草案 0.3 |
+| データ設計の未決一覧 | [data-design/release-1-data-open-items.md](./data-design/release-1-data-open-items.md) | 草案 0.3 |
 
 ## レビュー記録
 
@@ -45,5 +45,6 @@
 | 画面設計補完 セルフレビュー 2 | [reviews/release-1-screen-supplement-review-2.md](./reviews/release-1-screen-supplement-review-2.md) |
 | 画面設計補完 セルフレビュー 3 | [reviews/release-1-screen-supplement-review-3.md](./reviews/release-1-screen-supplement-review-3.md) |
 | データ設計 セルフレビュー 1 | [reviews/release-1-data-design-review-1.md](./reviews/release-1-data-design-review-1.md) |
+| データ設計 セルフレビュー 2 | [reviews/release-1-data-design-review-2.md](./reviews/release-1-data-design-review-2.md) |
 
 画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。いまはデータ設計の草案である。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
