@@ -80,6 +80,7 @@
 | 2026-12-22 | 画面設計の承認とプルリクエスト | [2026-12-22-screen-design-approval.md](./2026-12-22-screen-design-approval.md) |
 | 2026-12-23 | 基本設計の sub-issue 成果物整理 | [2026-12-23-basic-design-deliverables.md](./2026-12-23-basic-design-deliverables.md) |
 | 2026-12-23 | 成果物リストの採用と画面設計の補完 | [2026-12-23-adopt-deliverables-and-screen-gap.md](./2026-12-23-adopt-deliverables-and-screen-gap.md) |
+| 2026-12-23 | 画面設計補完の承認とプルリクエスト | [2026-12-23-screen-supplement-approval.md](./2026-12-23-screen-supplement-approval.md) |
 
 ## 書き方
 

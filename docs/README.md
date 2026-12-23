@@ -8,7 +8,7 @@
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
-- 次工程: 画面設計の補完を開発者が承認する。データ設計にはまだ進まない
+- 次工程: 画面設計の補完を `main` へ入れる。データ設計はマージ後に始める
 - 追跡: [GitHub マイルストーン](https://github.com/ShoheiKobayashi-tigers/eekanji/milestones) と [Issue](https://github.com/ShoheiKobayashi-tigers/eekanji/issues)
 
 ## 読む順
@@ -122,6 +122,7 @@
 107. [画面設計の承認とプルリクエスト（プロンプト原文）](./04-ai-log/2026-12-22-screen-design-approval.md)
 108. [基本設計の sub-issue 成果物整理（プロンプト原文）](./04-ai-log/2026-12-23-basic-design-deliverables.md)
 109. [成果物リストの採用と画面設計の補完（プロンプト原文）](./04-ai-log/2026-12-23-adopt-deliverables-and-screen-gap.md)
+110. [画面設計補完の承認とプルリクエスト（プロンプト原文）](./04-ai-log/2026-12-23-screen-supplement-approval.md)
 
 ## ディレクトリ
 
