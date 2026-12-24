@@ -3,8 +3,9 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-006-O |
-| 版 | 0.1 |
+| 版 | 0.2 |
 | 状態 | 草案 |
+| 前版 | 草案 0.1 |
 | 作成日 | 2026-12-24 |
 | 更新日 | 2026-12-24 |
 | 親文書 | `docs/07-basic-design/architecture/release-1-architecture.md` |
