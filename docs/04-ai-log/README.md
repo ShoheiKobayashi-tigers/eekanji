@@ -84,6 +84,8 @@
 | 063 | 2026-12-23 | 成果物リストの採用と画面設計の補完 | [063-adopt-deliverables-and-screen-gap.md](./2026-12-23/063-adopt-deliverables-and-screen-gap.md) |
 | 064 | 2026-12-23 | 画面設計補完の承認とプルリクエスト | [064-screen-supplement-approval.md](./2026-12-23/064-screen-supplement-approval.md) |
 | 065 | 2026-12-23 | 文書フォルダ構成の整理 | [065-docs-folder-cleanup.md](./2026-12-23/065-docs-folder-cleanup.md) |
+| 066 | 2026-12-23 | フォルダ構成の維持とデータ設計の着手 | [066-data-design-start.md](./2026-12-23/066-data-design-start.md) |
+| 067 | 2026-12-24 | データ設計の承認 | [067-data-design-approval.md](./2026-12-24/067-data-design-approval.md) |
 
 ## 書き方
 
