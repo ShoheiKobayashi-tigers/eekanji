@@ -174,3 +174,4 @@
 | D-168 | 2026-12-23 | 採用 | `docs` のフォルダ構成を整理する。AI ログは日付フォルダで時系列にし、要件定義と基本設計のレビュー記録は各工程の `reviews/` に置く。整理後にプルリクエストを作る。今回はセルフレビューしない | 開発者の言葉。原文は `docs/04-ai-log/2026-12-23/065-docs-folder-cleanup.md` | `docs/00-process/documentation-policy.md` |
 | D-169 | 2026-12-23 | 採用 | 整理後のフォルダ構成を今後も使う。データ設計の成果物は `docs/07-basic-design/data-design/` に置く。レビュー記録は `reviews/` に置く | 開発者の言葉。原文は `docs/04-ai-log/2026-12-23/066-data-design-start.md` | `docs/00-process/documentation-policy.md` |
 | D-170 | 2026-12-23 | 採用 | データ設計に進む。構成設計には、データ設計の承認まで進まない | 開発者の言葉「それでは、データ設計に進んでください。」 | `docs/07-basic-design/data-design/` |
+| D-171 | 2026-12-24 | 採用 | データ設計を承認する。版は 1.0。`main` への反映はプルリクエストで行う | 開発者の言葉「承認します。」 | `docs/07-basic-design/data-design/release-1-data-design.md` |
