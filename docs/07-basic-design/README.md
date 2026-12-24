@@ -48,4 +48,4 @@
 | データ設計 セルフレビュー 2 | [reviews/release-1-data-design-review-2.md](./reviews/release-1-data-design-review-2.md) |
 | データ設計 セルフレビュー 3 | [reviews/release-1-data-design-review-3.md](./reviews/release-1-data-design-review-3.md) |
 
-画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。データ設計は承認 1.0 である。`main` への反映はプルリクエストで行う。構成設計は、承認内容が `main` に入ってから始める。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
+画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。データ設計は承認 1.0 である。`main` への反映はプルリクエスト #37 で行う。構成設計は、承認内容が `main` に入ってから始める。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
