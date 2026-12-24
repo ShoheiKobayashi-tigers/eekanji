@@ -3,9 +3,9 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-006-C |
-| 版 | 0.3 |
-| 状態 | 草案 |
-| 前版 | 草案 0.2 |
+| 版 | 0.4 |
+| 状態 | 承認待ち |
+| 前版 | 草案 0.3 |
 | 作成日 | 2026-12-24 |
 | 更新日 | 2026-12-24 |
 | 親文書 | `docs/07-basic-design/architecture/release-1-architecture.md` |
@@ -31,7 +31,7 @@
 | 画面 | 主な受け口 | 相手 |
 | --- | --- | --- |
 | S-01〜S-06 | HTTP | Workers と D1 と Resend |
-| S-07〜S-12 | HTTP | Workers、D1、会場 Durable Object、必要な R2。S-09 は D1 の識別子から主催者用 URL と参加者入口を出す |
+| S-07〜S-12 | HTTP | Workers、D1、会場 Durable Object、必要な R2。S-09 は D1 の識別子から主催者用 URL と参加者入口を出す。S-11 は静的データを読むだけ |
 | S-20 | WebSocket。開き直しの最初は HTTP でもよい | 会場 Durable Object。画像は R2 |
 | S-21 | HTTP | D1 の合言葉索引と、会場 Durable Object |
 | S-22 | WebSocket | 会場 Durable Object |

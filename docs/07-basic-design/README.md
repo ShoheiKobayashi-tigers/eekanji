@@ -33,11 +33,11 @@
 | データの CRUD | [data-design/release-1-data-crud.md](./data-design/release-1-data-crud.md) | 承認 1.0 |
 | データ設計の要件トレーサ | [data-design/release-1-data-trace.md](./data-design/release-1-data-trace.md) | 承認 1.0 |
 | データ設計の未決一覧 | [data-design/release-1-data-open-items.md](./data-design/release-1-data-open-items.md) | 承認 1.0 |
-| Release 1 構成設計書 | [architecture/release-1-architecture.md](./architecture/release-1-architecture.md) | 草案 0.3 |
-| 構成の部品と責務 | [architecture/release-1-architecture-components.md](./architecture/release-1-architecture-components.md) | 草案 0.3 |
-| 構成の主要シーケンス | [architecture/release-1-architecture-sequences.md](./architecture/release-1-architecture-sequences.md) | 草案 0.3 |
-| 構成設計の要件トレーサ | [architecture/release-1-architecture-trace.md](./architecture/release-1-architecture-trace.md) | 草案 0.3 |
-| 構成設計の未決一覧 | [architecture/release-1-architecture-open-items.md](./architecture/release-1-architecture-open-items.md) | 草案 0.3 |
+| Release 1 構成設計書 | [architecture/release-1-architecture.md](./architecture/release-1-architecture.md) | 承認待ち 0.4 |
+| 構成の部品と責務 | [architecture/release-1-architecture-components.md](./architecture/release-1-architecture-components.md) | 承認待ち 0.4 |
+| 構成の主要シーケンス | [architecture/release-1-architecture-sequences.md](./architecture/release-1-architecture-sequences.md) | 承認待ち 0.4 |
+| 構成設計の要件トレーサ | [architecture/release-1-architecture-trace.md](./architecture/release-1-architecture-trace.md) | 承認待ち 0.4 |
+| 構成設計の未決一覧 | [architecture/release-1-architecture-open-items.md](./architecture/release-1-architecture-open-items.md) | 承認待ち 0.4 |
 
 ## レビュー記録
 
@@ -54,5 +54,6 @@
 | データ設計 セルフレビュー 3 | [reviews/release-1-data-design-review-3.md](./reviews/release-1-data-design-review-3.md) |
 | 構成設計 セルフレビュー 1 | [reviews/release-1-architecture-review-1.md](./reviews/release-1-architecture-review-1.md) |
 | 構成設計 セルフレビュー 2 | [reviews/release-1-architecture-review-2.md](./reviews/release-1-architecture-review-2.md) |
+| 構成設計 セルフレビュー 3 | [reviews/release-1-architecture-review-3.md](./reviews/release-1-architecture-review-3.md) |
 
-画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。データ設計は承認 1.0 であり、`main` に入っている。構成設計の草案を書く。外部IF設計は、構成設計の承認まで始めない。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
+画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。データ設計は承認 1.0 であり、`main` に入っている。構成設計は承認待ち 0.4 である。外部IF設計は、構成設計の承認まで始めない。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
