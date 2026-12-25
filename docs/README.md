@@ -158,6 +158,9 @@
 143. [構成設計の承認（プロンプト原文）](./04-ai-log/2026-12-25/076-architecture-approval.md)
 144. [構成設計承認の反映と外部IF設計の着手（プロンプト原文）](./04-ai-log/2026-12-25/077-external-if-start.md)
 145. [外部IF設計の承認（プロンプト原文）](./04-ai-log/2026-12-25/078-external-if-approval.md)
+146. [セキュリティと障害対策の確認（プロンプト原文）](./04-ai-log/2026-12-25/080-security-and-failure.md)
+147. [エラーログを考えておくか（プロンプト原文）](./04-ai-log/2026-12-25/081-error-log-question.md)
+148. [確認記録を main へ入れる（プロンプト原文）](./04-ai-log/2026-12-25/082-move-logs-to-main.md)
 
 ## ディレクトリ
 
