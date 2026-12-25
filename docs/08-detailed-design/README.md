@@ -17,6 +17,7 @@
 | 詳細設計の成果物リスト | [release-1-detailed-design-deliverables.md](./release-1-detailed-design-deliverables.md) | 承認 1.0 |
 | Release 1 詳細設計書 | [release-1-detailed-design.md](./release-1-detailed-design.md) | 承認 1.0 |
 | Release 1 モジュール分割 | [module/release-1-module-design.md](./module/release-1-module-design.md) | 草案 0.1 |
+| DD-B セルフレビュー 1 | [reviews/release-1-module-design-review-1.md](./reviews/release-1-module-design-review-1.md) | 記録 |
 | DD-A セルフレビュー 1 | [reviews/release-1-detailed-design-a-review-1.md](./reviews/release-1-detailed-design-a-review-1.md) | 記録 |
 | DD-A セルフレビュー 2 | [reviews/release-1-detailed-design-a-review-2.md](./reviews/release-1-detailed-design-a-review-2.md) | 記録 |
 | DD-A セルフレビュー 3 | [reviews/release-1-detailed-design-a-review-3.md](./reviews/release-1-detailed-design-a-review-3.md) | 記録 |
