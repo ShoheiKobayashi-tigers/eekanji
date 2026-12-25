@@ -38,15 +38,15 @@
 | 構成の主要シーケンス | [architecture/release-1-architecture-sequences.md](./architecture/release-1-architecture-sequences.md) | 承認 1.0 |
 | 構成設計の要件トレーサ | [architecture/release-1-architecture-trace.md](./architecture/release-1-architecture-trace.md) | 承認 1.0 |
 | 構成設計の未決一覧 | [architecture/release-1-architecture-open-items.md](./architecture/release-1-architecture-open-items.md) | 承認 1.0 |
-| Release 1 外部IF設計書 | [external-if/release-1-external-if.md](./external-if/release-1-external-if.md) | 承認待ち 0.4 |
-| 利用者IF一覧 | [external-if/release-1-external-if-user.md](./external-if/release-1-external-if-user.md) | 承認待ち 0.4 |
-| ブラウザとサーバの境界 | [external-if/release-1-external-if-browser.md](./external-if/release-1-external-if-browser.md) | 承認待ち 0.4 |
-| メールIF | [external-if/release-1-external-if-mail.md](./external-if/release-1-external-if-mail.md) | 承認待ち 0.4 |
-| ファイルIF | [external-if/release-1-external-if-file.md](./external-if/release-1-external-if-file.md) | 承認待ち 0.4 |
-| 運用IF | [external-if/release-1-external-if-ops.md](./external-if/release-1-external-if-ops.md) | 承認待ち 0.4 |
-| 公開境界 | [external-if/release-1-external-if-publish.md](./external-if/release-1-external-if-publish.md) | 承認待ち 0.4 |
-| 外部IF設計の要件トレーサ | [external-if/release-1-external-if-trace.md](./external-if/release-1-external-if-trace.md) | 承認待ち 0.4 |
-| 外部IF設計の未決一覧 | [external-if/release-1-external-if-open-items.md](./external-if/release-1-external-if-open-items.md) | 承認待ち 0.4 |
+| Release 1 外部IF設計書 | [external-if/release-1-external-if.md](./external-if/release-1-external-if.md) | 承認 1.0 |
+| 利用者IF一覧 | [external-if/release-1-external-if-user.md](./external-if/release-1-external-if-user.md) | 承認 1.0 |
+| ブラウザとサーバの境界 | [external-if/release-1-external-if-browser.md](./external-if/release-1-external-if-browser.md) | 承認 1.0 |
+| メールIF | [external-if/release-1-external-if-mail.md](./external-if/release-1-external-if-mail.md) | 承認 1.0 |
+| ファイルIF | [external-if/release-1-external-if-file.md](./external-if/release-1-external-if-file.md) | 承認 1.0 |
+| 運用IF | [external-if/release-1-external-if-ops.md](./external-if/release-1-external-if-ops.md) | 承認 1.0 |
+| 公開境界 | [external-if/release-1-external-if-publish.md](./external-if/release-1-external-if-publish.md) | 承認 1.0 |
+| 外部IF設計の要件トレーサ | [external-if/release-1-external-if-trace.md](./external-if/release-1-external-if-trace.md) | 承認 1.0 |
+| 外部IF設計の未決一覧 | [external-if/release-1-external-if-open-items.md](./external-if/release-1-external-if-open-items.md) | 承認 1.0 |
 
 ## レビュー記録
 
@@ -71,4 +71,4 @@
 | 外部IF設計 セルフレビュー 2 | [reviews/release-1-external-if-review-2.md](./reviews/release-1-external-if-review-2.md) |
 | 外部IF設計 セルフレビュー 3 | [reviews/release-1-external-if-review-3.md](./reviews/release-1-external-if-review-3.md) |
 
-画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。要件定義は版 3.0 である。画面設計とデータ設計は承認 2.0 であり、`main` に入っている。構成設計は承認 1.0 であり、`main` に入っている。外部IF設計は承認待ち 0.4 である。`main` への反映はプルリクエストで行う。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
+画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。要件定義は版 3.0 である。画面設計とデータ設計は承認 2.0 であり、`main` に入っている。構成設計は承認 1.0 であり、`main` に入っている。外部IF設計は承認 1.0 である。`main` への反映はプルリクエストで行う。詳細設計は、承認内容が `main` に入ってから始める。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。

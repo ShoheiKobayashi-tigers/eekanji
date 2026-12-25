@@ -3,14 +3,15 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-007-G |
-| 版 | 0.4 |
-| 状態 | 承認待ち |
+| 版 | 1.0 |
+| 状態 | 承認 |
+| 前版 | 承認待ち 0.4 |
 | 作成日 | 2026-12-25 |
 | 更新日 | 2026-12-25 |
 | 親文書 | `docs/07-basic-design/external-if/release-1-external-if.md` |
 | Issue | [#33 外部IF設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/33) |
 
-本資料は、外部IF設計の成果物 E-G および C-02 である。誰がどの URL を知ってよいかを固定する。
+本資料は、外部IF設計の成果物 E-G および C-02 である。誰がどの URL を知ってよいかを固定する。2026-12-25、開発者が承認した。
 
 ## 1. 知ってよい範囲
 
