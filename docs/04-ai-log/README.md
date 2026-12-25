@@ -106,6 +106,9 @@
 | 085 | 2026-12-25 | 全体レビュー指摘の採用と再レビュー | [085-review-adopt-and-rereview.md](./2026-12-25/085-review-adopt-and-rereview.md) |
 | 086 | 2026-12-25 | 基本設計の再承認とプルリクエスト作成 | [086-basic-design-approval.md](./2026-12-25/086-basic-design-approval.md) |
 | 087 | 2026-12-25 | main へ移り、基本設計の親 Issue を閉じる | [087-close-basic-design-issue.md](./2026-12-25/087-close-basic-design-issue.md) |
+| 088 | 2026-12-25 | 詳細設計の成果物一覧と sub-issue | [088-detailed-design-deliverables.md](./2026-12-25/088-detailed-design-deliverables.md) |
+| 089 | 2026-12-25 | 自立ルールを基本設計と詳細設計で分ける | [089-split-autonomy-rules.md](./2026-12-25/089-split-autonomy-rules.md) |
+| 001 | 2026-12-26 | 詳細設計の自立ルール承認とプルリクエスト作成 | [001-detailed-design-rules-approval.md](./2026-12-26/001-detailed-design-rules-approval.md) |
 
 ## 書き方
 

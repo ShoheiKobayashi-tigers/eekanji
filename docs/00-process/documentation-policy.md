@@ -43,6 +43,8 @@
 - 基本設計の構成成果物: `docs/07-basic-design/architecture/`
 - 基本設計の外部IF成果物: `docs/07-basic-design/external-if/`
 - 基本設計の成果物リストだけは、`docs/07-basic-design/` の直下に置く
+- 詳細設計の成果物: `docs/08-detailed-design/`。成果物リストだけは直下に置く。レビュー記録は `reviews/`
+- Cursor の工程内自立ルール: `docs/00-process/cursor-autonomy-rules.md` を入口とする。基本設計時と詳細設計時は別ファイルに残す
 - 決定ログ: `docs/05-decisions/decision-log.md` に時系列で追記する
 
 新しい成果物を足すときも、この置き場に従う。日付フォルダの外へ AI ログを置かない。レビュー記録を工程の直下へ置かない。
