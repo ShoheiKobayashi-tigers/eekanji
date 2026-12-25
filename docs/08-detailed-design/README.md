@@ -24,6 +24,7 @@
 | DD-A セルフレビュー 6 | [reviews/release-1-detailed-design-a-review-6.md](./reviews/release-1-detailed-design-a-review-6.md) | 記録 |
 | DD-A セルフレビュー 7 | [reviews/release-1-detailed-design-a-review-7.md](./reviews/release-1-detailed-design-a-review-7.md) | 記録 |
 | DD-A セルフレビュー 8 | [reviews/release-1-detailed-design-a-review-8.md](./reviews/release-1-detailed-design-a-review-8.md) | 記録。全観点 OK |
+| DD-A セルフレビュー 9 | [reviews/release-1-detailed-design-a-review-9.md](./reviews/release-1-detailed-design-a-review-9.md) | 記録。全観点 OK |
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
