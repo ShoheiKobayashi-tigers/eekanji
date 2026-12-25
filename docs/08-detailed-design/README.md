@@ -28,4 +28,4 @@
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
-詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。いまは DD-A 詳細設計書の草案であり、セルフレビューは全観点 OK である。承認待ちである。実装には進まない。
+詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。いまは DD-A 詳細設計書の草案であり、セルフレビューは全観点 OK である。承認待ちである。プルリクエストは #64 である。実装には進まない。
