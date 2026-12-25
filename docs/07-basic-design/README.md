@@ -71,4 +71,4 @@
 | 外部IF設計 セルフレビュー 2 | [reviews/release-1-external-if-review-2.md](./reviews/release-1-external-if-review-2.md) |
 | 外部IF設計 セルフレビュー 3 | [reviews/release-1-external-if-review-3.md](./reviews/release-1-external-if-review-3.md) |
 
-画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。要件定義は版 3.0 である。画面設計とデータ設計は承認 2.0 であり、`main` に入っている。構成設計は承認 1.0 であり、`main` に入っている。外部IF設計は承認 1.0 である。`main` への反映はプルリクエストで行う。詳細設計は、承認内容が `main` に入ってから始める。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
+画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。要件定義は版 3.0 である。画面設計とデータ設計は承認 2.0 であり、`main` に入っている。構成設計は承認 1.0 であり、`main` に入っている。外部IF設計は承認 1.0 であり、`main` に入っている。詳細設計は、開発者の着手指示を待つ。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
