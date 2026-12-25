@@ -111,6 +111,7 @@
 | 001 | 2026-12-26 | 詳細設計の自立ルール承認とプルリクエスト作成 | [001-detailed-design-rules-approval.md](./2026-12-26/001-detailed-design-rules-approval.md) |
 | 002 | 2026-12-26 | 詳細設計の成果物一覧承認とプルリクエスト作成 | [002-detailed-design-deliverables-approval.md](./2026-12-26/002-detailed-design-deliverables-approval.md) |
 | 003 | 2026-12-26 | 詳細設計の着手 | [003-detailed-design-start.md](./2026-12-26/003-detailed-design-start.md) |
+| 004 | 2026-12-26 | DD-A 承認と次の成果物着手 | [004-detailed-design-a-approval.md](./2026-12-26/004-detailed-design-a-approval.md) |
 
 ## 書き方
 

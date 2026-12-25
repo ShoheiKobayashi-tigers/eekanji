@@ -193,3 +193,4 @@
 | D-187 | 2026-12-26 | 採用 | 詳細設計時の自立ルールを承認する。版は 1.0。成果物一覧 DES-008 は草案のまま残す。`main` への反映はプルリクエストで行う。詳細設計の本文は着手指示を待つ | 開発者の言葉「ルール承認。プルリク作成までやって」 | `docs/00-process/cursor-autonomy-rules-detailed-design.md` |
 | D-188 | 2026-12-26 | 採用 | 詳細設計の成果物一覧 DES-008 を承認する。版は 1.0。`main` への反映はプルリクエストで行う。詳細設計の本文は着手指示を待つ | 開発者の言葉「成果物一覧承認。プルリク。」 | `docs/08-detailed-design/release-1-detailed-design-deliverables.md` |
 | D-189 | 2026-12-26 | 採用 | 詳細設計の本文へ進む。最初の成果物は DD-A 詳細設計書とする | 開発者の言葉「マージしました。詳細設計に進んでください。」 | `docs/08-detailed-design/release-1-detailed-design.md` |
+| D-190 | 2026-12-26 | 採用 | DD-A 詳細設計書を承認する。版は 1.0。次の成果物は DD-B モジュール分割とする | 開発者の言葉「承認してマージしました。次の成果物作成に進んでください。」 | `docs/08-detailed-design/release-1-detailed-design.md` |
