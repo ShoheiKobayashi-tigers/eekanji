@@ -92,6 +92,7 @@
 | 071 | 2026-12-25 | チュートリアルで見本問題を解き、ランキングまで見せたい | [071-tutorial-sample-play.md](./2026-12-25/071-tutorial-sample-play.md) |
 | 072 | 2026-12-25 | チュートリアル要件の変更をプルリクエストに入れず main へ載せられるか | [072-tutorial-req-main-without-pr.md](./2026-12-25/072-tutorial-req-main-without-pr.md) |
 | 073 | 2026-12-25 | チュートリアル要件を手元で main へ入れてプッシュする | [073-tutorial-req-merge-main.md](./2026-12-25/073-tutorial-req-merge-main.md) |
+| 074 | 2026-12-25 | 画面設計とデータ設計の承認、構成設計のセルフレビュー着手 | [074-screen-data-approval-architecture-review.md](./2026-12-25/074-screen-data-approval-architecture-review.md) |
 
 ## 書き方
 
