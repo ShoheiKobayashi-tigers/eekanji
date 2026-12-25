@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-007 |
-| 版 | 0.1 |
+| 版 | 0.2 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-25 |
 | 更新日 | 2026-12-25 |
@@ -41,9 +41,9 @@ Release 1 の利用者入口、ブラウザとサーバの境界、メール、�
 
 | ID | 成果物 | パス |
 | --- | --- | --- |
-| E-A / C-01 | 本資料 | `docs/07-basic-design/external-if/release-1-external-if.md` |
+| E-A / C-01 / C-02 | 本資料。境界の全体図 | `docs/07-basic-design/external-if/release-1-external-if.md` |
 | E-B | 利用者IF一覧 | `docs/07-basic-design/external-if/release-1-external-if-user.md` |
-| E-C | ブラウザとサーバの境界 | `docs/07-basic-design/external-if/release-1-external-if-browser.md` |
+| E-C / C-02 | ブラウザとサーバの境界。当日の図 | `docs/07-basic-design/external-if/release-1-external-if-browser.md` |
 | E-D | メールIF | `docs/07-basic-design/external-if/release-1-external-if-mail.md` |
 | E-E | ファイルIF | `docs/07-basic-design/external-if/release-1-external-if-file.md` |
 | E-F | 運用IF | `docs/07-basic-design/external-if/release-1-external-if-ops.md` |
