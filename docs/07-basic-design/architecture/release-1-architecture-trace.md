@@ -7,7 +7,7 @@
 | 状態 | 草案 |
 | 前版 | 承認待ち 0.4 |
 | 作成日 | 2026-12-24 |
-| 更新日 | 2026-12-24 |
+| 更新日 | 2026-12-25 |
 | 親文書 | `docs/06-requirements/release-1-requirements.md` |
 | Issue | [#32 構成設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/32) |
 

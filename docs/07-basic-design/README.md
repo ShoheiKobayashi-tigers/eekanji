@@ -4,7 +4,7 @@
 | --- | --- |
 | 工程 | 3 基本設計 |
 | 状態 | 着手中 |
-| 更新日 | 2026-12-24 |
+| 更新日 | 2026-12-25 |
 
 本ディレクトリは、Release 1 の基本設計文書を置く。実装は、基本設計と詳細設計の承認後に行う。
 
@@ -17,27 +17,27 @@
 | 基本設計の成果物リスト | [release-1-basic-design-deliverables.md](./release-1-basic-design-deliverables.md) | 承認 1.2 |
 | Release 1 技術選定書 | [tech-selection/release-1-tech-selection.md](./tech-selection/release-1-tech-selection.md) | 承認 1.0 |
 | Release 1 技術選定の過程 | [tech-selection/release-1-tech-selection-process.md](./tech-selection/release-1-tech-selection-process.md) | 承認 1.0 |
-| Release 1 画面設計書 | [screen-design/release-1-screen-design.md](./screen-design/release-1-screen-design.md) | 承認 1.0 |
+| Release 1 画面設計書 | [screen-design/release-1-screen-design.md](./screen-design/release-1-screen-design.md) | 草案 2.0 |
 | 司会者画面と会場投影の統合案 | [screen-design/release-1-screen-unify-proposal.md](./screen-design/release-1-screen-unify-proposal.md) | 採用 0.2 |
 | 画面設計の未着手成果物 | [screen-design/release-1-screen-gap.md](./screen-design/release-1-screen-gap.md) | 承認 1.0 |
-| 画面項目定義 | [screen-design/release-1-screen-items.md](./screen-design/release-1-screen-items.md) | 承認 1.0 |
-| 操作とメッセージ | [screen-design/release-1-screen-operations.md](./screen-design/release-1-screen-operations.md) | 承認 1.0 |
-| 帳票・出力設計 | [screen-design/release-1-screen-xlsx.md](./screen-design/release-1-screen-xlsx.md) | 承認 1.0 |
-| 画面設計の要件トレーサ | [screen-design/release-1-screen-trace.md](./screen-design/release-1-screen-trace.md) | 承認 1.0 |
+| 画面項目定義 | [screen-design/release-1-screen-items.md](./screen-design/release-1-screen-items.md) | 草案 2.0 |
+| 操作とメッセージ | [screen-design/release-1-screen-operations.md](./screen-design/release-1-screen-operations.md) | 草案 2.0 |
+| 帳票・出力設計 | [screen-design/release-1-screen-xlsx.md](./screen-design/release-1-screen-xlsx.md) | 草案 2.0 |
+| 画面設計の要件トレーサ | [screen-design/release-1-screen-trace.md](./screen-design/release-1-screen-trace.md) | 草案 2.0 |
 | 画面設計の未決一覧 | [screen-design/release-1-screen-open-items.md](./screen-design/release-1-screen-open-items.md) | 承認 1.0 |
-| 全画面ワイヤーフレーム | [screen-design/wireframes/release-1-screen-wireframes.html](./screen-design/wireframes/release-1-screen-wireframes.html) | 承認 1.0 |
+| 全画面ワイヤーフレーム | [screen-design/wireframes/release-1-screen-wireframes.html](./screen-design/wireframes/release-1-screen-wireframes.html) | 草案 2.0 |
 | 司会・投影画面のワイヤーフレーム | [screen-design/wireframes/release-1-screen-unify-wireframes.html](./screen-design/wireframes/release-1-screen-unify-wireframes.html) | 採用後の配置 |
-| Release 1 データ設計書 | [data-design/release-1-data-design.md](./data-design/release-1-data-design.md) | 承認 1.0 |
-| 概念データモデルと関係図 | [data-design/release-1-data-model.md](./data-design/release-1-data-model.md) | 承認 1.0 |
-| データ論理項目定義 | [data-design/release-1-data-items.md](./data-design/release-1-data-items.md) | 承認 1.0 |
-| データの CRUD | [data-design/release-1-data-crud.md](./data-design/release-1-data-crud.md) | 承認 1.0 |
-| データ設計の要件トレーサ | [data-design/release-1-data-trace.md](./data-design/release-1-data-trace.md) | 承認 1.0 |
+| Release 1 データ設計書 | [data-design/release-1-data-design.md](./data-design/release-1-data-design.md) | 草案 2.0 |
+| 概念データモデルと関係図 | [data-design/release-1-data-model.md](./data-design/release-1-data-model.md) | 草案 2.0 |
+| データ論理項目定義 | [data-design/release-1-data-items.md](./data-design/release-1-data-items.md) | 草案 2.0 |
+| データの CRUD | [data-design/release-1-data-crud.md](./data-design/release-1-data-crud.md) | 草案 2.0 |
+| データ設計の要件トレーサ | [data-design/release-1-data-trace.md](./data-design/release-1-data-trace.md) | 草案 2.0 |
 | データ設計の未決一覧 | [data-design/release-1-data-open-items.md](./data-design/release-1-data-open-items.md) | 承認 1.0 |
-| Release 1 構成設計書 | [architecture/release-1-architecture.md](./architecture/release-1-architecture.md) | 承認待ち 0.4 |
-| 構成の部品と責務 | [architecture/release-1-architecture-components.md](./architecture/release-1-architecture-components.md) | 承認待ち 0.4 |
-| 構成の主要シーケンス | [architecture/release-1-architecture-sequences.md](./architecture/release-1-architecture-sequences.md) | 承認待ち 0.4 |
-| 構成設計の要件トレーサ | [architecture/release-1-architecture-trace.md](./architecture/release-1-architecture-trace.md) | 承認待ち 0.4 |
-| 構成設計の未決一覧 | [architecture/release-1-architecture-open-items.md](./architecture/release-1-architecture-open-items.md) | 承認待ち 0.4 |
+| Release 1 構成設計書 | [architecture/release-1-architecture.md](./architecture/release-1-architecture.md) | 草案 0.5 |
+| 構成の部品と責務 | [architecture/release-1-architecture-components.md](./architecture/release-1-architecture-components.md) | 草案 0.5 |
+| 構成の主要シーケンス | [architecture/release-1-architecture-sequences.md](./architecture/release-1-architecture-sequences.md) | 草案 0.5 |
+| 構成設計の要件トレーサ | [architecture/release-1-architecture-trace.md](./architecture/release-1-architecture-trace.md) | 草案 0.5 |
+| 構成設計の未決一覧 | [architecture/release-1-architecture-open-items.md](./architecture/release-1-architecture-open-items.md) | 草案 0.5 |
 
 ## レビュー記録
 
@@ -56,4 +56,4 @@
 | 構成設計 セルフレビュー 2 | [reviews/release-1-architecture-review-2.md](./reviews/release-1-architecture-review-2.md) |
 | 構成設計 セルフレビュー 3 | [reviews/release-1-architecture-review-3.md](./reviews/release-1-architecture-review-3.md) |
 
-画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。データ設計は承認 1.0 であり、`main` に入っている。要件定義は版 3.0 である。構成設計は、チュートリアル要件に合わせて見直している。外部IF設計は、構成設計の承認まで始めない。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
+画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。データ設計の版 1.0 は承認済みであり、`main` に入っている。要件定義は版 3.0 である。画面設計、データ設計、構成設計は、チュートリアル要件に合わせて見直している。外部IF設計は、構成設計の承認まで始めない。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
