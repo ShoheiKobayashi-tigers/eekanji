@@ -22,6 +22,7 @@
 | DD-B セルフレビュー 3 | [reviews/release-1-module-design-review-3.md](./reviews/release-1-module-design-review-3.md) | 記録 |
 | DD-B セルフレビュー 4 | [reviews/release-1-module-design-review-4.md](./reviews/release-1-module-design-review-4.md) | 記録 |
 | DD-B セルフレビュー 5 | [reviews/release-1-module-design-review-5.md](./reviews/release-1-module-design-review-5.md) | 記録。全観点 OK |
+| DD-B セルフレビュー 6 | [reviews/release-1-module-design-review-6.md](./reviews/release-1-module-design-review-6.md) | 記録。全観点 OK |
 | DD-A セルフレビュー 1 | [reviews/release-1-detailed-design-a-review-1.md](./reviews/release-1-detailed-design-a-review-1.md) | 記録 |
 | DD-A セルフレビュー 2 | [reviews/release-1-detailed-design-a-review-2.md](./reviews/release-1-detailed-design-a-review-2.md) | 記録 |
 | DD-A セルフレビュー 3 | [reviews/release-1-detailed-design-a-review-3.md](./reviews/release-1-detailed-design-a-review-3.md) | 記録 |
