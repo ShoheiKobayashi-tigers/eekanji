@@ -48,6 +48,8 @@ BR-01：画面設計・構成設計を正とし、要件を修正する。
 7. 全体レビュー 3 を行い、重と中は無く、軽を推奨案で直した。記録は `docs/07-basic-design/reviews/release-1-basic-design-review-3.md`
 8. 全体レビュー 3 の反映を「基本設計　全体レビュー3の指摘反映」でコミットし、プッシュした
 9. 全体レビュー 4 を行い、重は無く、中1件と軽を推奨案で直した。記録は `docs/07-basic-design/reviews/release-1-basic-design-review-4.md`
+10. 全体レビュー 4 の反映を「基本設計　全体レビュー4の指摘反映」でコミットし、プッシュした
+11. 全体レビュー 5 を行い、重と中は無く、軽を推奨案で直した。記録は `docs/07-basic-design/reviews/release-1-basic-design-review-5.md`
 
 詳細設計と実装には進んでいない。親 Issue #14 は閉じていない。
 
