@@ -86,6 +86,11 @@
 | 065 | 2026-12-23 | 文書フォルダ構成の整理 | [065-docs-folder-cleanup.md](./2026-12-23/065-docs-folder-cleanup.md) |
 | 066 | 2026-12-23 | フォルダ構成の維持とデータ設計の着手 | [066-data-design-start.md](./2026-12-23/066-data-design-start.md) |
 | 067 | 2026-12-24 | データ設計の承認 | [067-data-design-approval.md](./2026-12-24/067-data-design-approval.md) |
+| 069 | 2026-12-25 | チュートリアルの流れの確認 | [069-tutorial-flow-question.md](./2026-12-25/069-tutorial-flow-question.md) |
+| 070 | 2026-12-25 | チュートリアルの見本範囲と扱いの相談 | [070-tutorial-sample-scope.md](./2026-12-25/070-tutorial-sample-scope.md) |
+| 071 | 2026-12-25 | チュートリアルで見本問題を解き、ランキングまで見せたい | [071-tutorial-sample-play.md](./2026-12-25/071-tutorial-sample-play.md) |
+| 072 | 2026-12-25 | チュートリアル要件の変更をプルリクエストに入れず main へ載せられるか | [072-tutorial-req-main-without-pr.md](./2026-12-25/072-tutorial-req-main-without-pr.md) |
+| 073 | 2026-12-25 | チュートリアル要件を手元で main へ入れてプッシュする | [073-tutorial-req-merge-main.md](./2026-12-25/073-tutorial-req-merge-main.md) |
 
 ## 書き方
 

@@ -8,7 +8,7 @@
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
-- 次工程: データ設計の承認のプルリクエスト #37 を `main` へ入れる。構成設計は、そのあと始める
+- 次工程: 要件定義は版 3.0。構成設計は、チュートリアル要件に合わせて見直す
 - 追跡: [GitHub マイルストーン](https://github.com/ShoheiKobayashi-tigers/eekanji/milestones) と [Issue](https://github.com/ShoheiKobayashi-tigers/eekanji/issues)
 
 ## 読む順
@@ -133,6 +133,11 @@
 118. [文書フォルダ構成の整理（プロンプト原文）](./04-ai-log/2026-12-23/065-docs-folder-cleanup.md)
 119. [フォルダ構成の維持とデータ設計の着手（プロンプト原文）](./04-ai-log/2026-12-23/066-data-design-start.md)
 120. [データ設計の承認（プロンプト原文）](./04-ai-log/2026-12-24/067-data-design-approval.md)
+121. [チュートリアルの流れの確認（プロンプト原文）](./04-ai-log/2026-12-25/069-tutorial-flow-question.md)
+122. [チュートリアルの見本範囲と扱いの相談（プロンプト原文）](./04-ai-log/2026-12-25/070-tutorial-sample-scope.md)
+123. [チュートリアルで見本問題を解き、ランキングまで見せたい（プロンプト原文）](./04-ai-log/2026-12-25/071-tutorial-sample-play.md)
+124. [チュートリアル要件の変更をプルリクエストに入れず main へ載せられるか（プロンプト原文）](./04-ai-log/2026-12-25/072-tutorial-req-main-without-pr.md)
+125. [チュートリアル要件を手元で main へ入れてプッシュする（プロンプト原文）](./04-ai-log/2026-12-25/073-tutorial-req-merge-main.md)
 
 ## ディレクトリ
 
