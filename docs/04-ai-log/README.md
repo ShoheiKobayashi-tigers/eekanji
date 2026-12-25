@@ -95,6 +95,8 @@
 | 074 | 2026-12-25 | 画面設計とデータ設計の承認、構成設計のセルフレビュー着手 | [074-screen-data-approval-architecture-review.md](./2026-12-25/074-screen-data-approval-architecture-review.md) |
 | 075 | 2026-12-25 | GitHub の状態を整理する | [075-github-cleanup.md](./2026-12-25/075-github-cleanup.md) |
 | 076 | 2026-12-25 | 構成設計の承認 | [076-architecture-approval.md](./2026-12-25/076-architecture-approval.md) |
+| 077 | 2026-12-25 | 構成設計承認の反映と外部IF設計の着手 | [077-external-if-start.md](./2026-12-25/077-external-if-start.md) |
+| 078 | 2026-12-25 | 外部IF設計の承認 | [078-external-if-approval.md](./2026-12-25/078-external-if-approval.md) |
 
 ## 書き方
 
