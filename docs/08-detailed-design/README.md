@@ -18,6 +18,7 @@
 | Release 1 詳細設計書 | [release-1-detailed-design.md](./release-1-detailed-design.md) | 草案 0.1 |
 | DD-A セルフレビュー 1 | [reviews/release-1-detailed-design-a-review-1.md](./reviews/release-1-detailed-design-a-review-1.md) | 記録 |
 | DD-A セルフレビュー 2 | [reviews/release-1-detailed-design-a-review-2.md](./reviews/release-1-detailed-design-a-review-2.md) | 記録 |
+| DD-A セルフレビュー 3 | [reviews/release-1-detailed-design-a-review-3.md](./reviews/release-1-detailed-design-a-review-3.md) | 記録 |
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
