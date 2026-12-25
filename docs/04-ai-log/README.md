@@ -104,6 +104,7 @@
 | 083 | 2026-12-25 | 基本設計全体のセルフレビュー | [083-basic-design-overall-review.md](./2026-12-25/083-basic-design-overall-review.md) |
 | 084 | 2026-12-25 | 全体レビュー指摘への対応 | [084-review-fixes-and-proposals.md](./2026-12-25/084-review-fixes-and-proposals.md) |
 | 085 | 2026-12-25 | 全体レビュー指摘の採用と再レビュー | [085-review-adopt-and-rereview.md](./2026-12-25/085-review-adopt-and-rereview.md) |
+| 086 | 2026-12-25 | 基本設計の再承認とプルリクエスト作成 | [086-basic-design-approval.md](./2026-12-25/086-basic-design-approval.md) |
 
 ## 書き方
 

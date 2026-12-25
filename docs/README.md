@@ -4,11 +4,11 @@
 
 ## 現在地
 
-- 工程: Release 1 基本設計。全体レビュー後の修正中。承認済み内容は `main` に入っている
+- 工程: Release 1 基本設計。全体レビュー後の再承認済み。`main` への反映はプルリクエスト
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
-- 次工程: 要件は修正 3.1、画面とデータは修正 2.1、構成と外部IFは修正 1.1 であり、`develop` に置く。詳細設計は、開発者の着手指示を待つ
+- 次工程: 要件は承認 3.1、画面とデータは承認 2.1、構成と外部IFは承認 1.1 である。詳細設計は、開発者の着手指示を待つ
 - 追跡: [GitHub マイルストーン](https://github.com/ShoheiKobayashi-tigers/eekanji/milestones) と [Issue](https://github.com/ShoheiKobayashi-tigers/eekanji/issues)
 
 ## 読む順
@@ -165,6 +165,7 @@
 150. [基本設計全体のセルフレビュー（プロンプト原文）](./04-ai-log/2026-12-25/083-basic-design-overall-review.md)
 151. [全体レビュー指摘への対応（プロンプト原文）](./04-ai-log/2026-12-25/084-review-fixes-and-proposals.md)
 152. [全体レビュー指摘の採用と再レビュー（プロンプト原文）](./04-ai-log/2026-12-25/085-review-adopt-and-rereview.md)
+153. [基本設計の再承認とプルリクエスト作成（プロンプト原文）](./04-ai-log/2026-12-25/086-basic-design-approval.md)
 
 ## ディレクトリ
 
