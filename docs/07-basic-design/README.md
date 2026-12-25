@@ -59,4 +59,4 @@
 | 構成設計 セルフレビュー 5 | [reviews/release-1-architecture-review-5.md](./reviews/release-1-architecture-review-5.md) |
 | 構成設計 セルフレビュー 6 | [reviews/release-1-architecture-review-6.md](./reviews/release-1-architecture-review-6.md) |
 
-画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。要件定義は版 3.0 である。画面設計とデータ設計は承認 2.0 である。構成設計は承認待ち 0.8 である。外部IF設計は、構成設計の承認まで始めない。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
+画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。要件定義は版 3.0 である。画面設計とデータ設計は承認 2.0 であり、`main` に入っている。構成設計は承認待ち 0.8 である。外部IF設計は、構成設計の承認まで始めない。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
