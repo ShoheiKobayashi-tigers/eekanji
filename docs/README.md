@@ -4,11 +4,11 @@
 
 ## 現在地
 
-- 工程: Release 1 基本設計
+- 工程: Release 1 基本設計。全体レビュー後の再承認済み。`main` への反映はプルリクエスト
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
-- 次工程: 要件定義は版 3.0。画面設計とデータ設計は承認 2.0、構成設計は承認 1.0 であり、`main` に入っている。外部IF設計は承認 1.0。`main` への反映はプルリクエストで行う
+- 次工程: 要件は承認 3.1、画面とデータは承認 2.1、構成と外部IFは承認 1.1 である。詳細設計は、開発者の着手指示を待つ
 - 追跡: [GitHub マイルストーン](https://github.com/ShoheiKobayashi-tigers/eekanji/milestones) と [Issue](https://github.com/ShoheiKobayashi-tigers/eekanji/issues)
 
 ## 読む順
@@ -158,9 +158,14 @@
 143. [構成設計の承認（プロンプト原文）](./04-ai-log/2026-12-25/076-architecture-approval.md)
 144. [構成設計承認の反映と外部IF設計の着手（プロンプト原文）](./04-ai-log/2026-12-25/077-external-if-start.md)
 145. [外部IF設計の承認（プロンプト原文）](./04-ai-log/2026-12-25/078-external-if-approval.md)
-146. [セキュリティと障害対策の確認（プロンプト原文）](./04-ai-log/2026-12-25/080-security-and-failure.md)
-147. [エラーログを考えておくか（プロンプト原文）](./04-ai-log/2026-12-25/081-error-log-question.md)
-148. [確認記録を main へ入れる（プロンプト原文）](./04-ai-log/2026-12-25/082-move-logs-to-main.md)
+146. [基本設計の sub-issue を更新する（プロンプト原文）](./04-ai-log/2026-12-25/079-update-sub-issues.md)
+147. [セキュリティと障害対策の確認（プロンプト原文）](./04-ai-log/2026-12-25/080-security-and-failure.md)
+148. [エラーログを考えておくか（プロンプト原文）](./04-ai-log/2026-12-25/081-error-log-question.md)
+149. [確認記録を main へ入れる（プロンプト原文）](./04-ai-log/2026-12-25/082-move-logs-to-main.md)
+150. [基本設計全体のセルフレビュー（プロンプト原文）](./04-ai-log/2026-12-25/083-basic-design-overall-review.md)
+151. [全体レビュー指摘への対応（プロンプト原文）](./04-ai-log/2026-12-25/084-review-fixes-and-proposals.md)
+152. [全体レビュー指摘の採用と再レビュー（プロンプト原文）](./04-ai-log/2026-12-25/085-review-adopt-and-rereview.md)
+153. [基本設計の再承認とプルリクエスト作成（プロンプト原文）](./04-ai-log/2026-12-25/086-basic-design-approval.md)
 
 ## ディレクトリ
 

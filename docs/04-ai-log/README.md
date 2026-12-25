@@ -97,9 +97,14 @@
 | 076 | 2026-12-25 | 構成設計の承認 | [076-architecture-approval.md](./2026-12-25/076-architecture-approval.md) |
 | 077 | 2026-12-25 | 構成設計承認の反映と外部IF設計の着手 | [077-external-if-start.md](./2026-12-25/077-external-if-start.md) |
 | 078 | 2026-12-25 | 外部IF設計の承認 | [078-external-if-approval.md](./2026-12-25/078-external-if-approval.md) |
+| 079 | 2026-12-25 | 基本設計の sub-issue を更新する | [079-update-sub-issues.md](./2026-12-25/079-update-sub-issues.md) |
 | 080 | 2026-12-25 | セキュリティと障害対策の確認 | [080-security-and-failure.md](./2026-12-25/080-security-and-failure.md) |
 | 081 | 2026-12-25 | エラーログを考えておくか | [081-error-log-question.md](./2026-12-25/081-error-log-question.md) |
 | 082 | 2026-12-25 | 確認記録を main へ入れる | [082-move-logs-to-main.md](./2026-12-25/082-move-logs-to-main.md) |
+| 083 | 2026-12-25 | 基本設計全体のセルフレビュー | [083-basic-design-overall-review.md](./2026-12-25/083-basic-design-overall-review.md) |
+| 084 | 2026-12-25 | 全体レビュー指摘への対応 | [084-review-fixes-and-proposals.md](./2026-12-25/084-review-fixes-and-proposals.md) |
+| 085 | 2026-12-25 | 全体レビュー指摘の採用と再レビュー | [085-review-adopt-and-rereview.md](./2026-12-25/085-review-adopt-and-rereview.md) |
+| 086 | 2026-12-25 | 基本設計の再承認とプルリクエスト作成 | [086-basic-design-approval.md](./2026-12-25/086-basic-design-approval.md) |
 
 ## 書き方
 
