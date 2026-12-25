@@ -4,7 +4,7 @@
 | --- | --- |
 | 工程 | 2 要件定義 |
 | 状態 | 承認済み |
-| 更新日 | 2026-12-23 |
+| 更新日 | 2026-12-25 |
 
 本ディレクトリは、Release 1 の要件定義文書を置く。レビュー記録は `reviews/` に置く。
 
@@ -12,9 +12,9 @@
 
 | 文書 | パス | 状態 |
 | --- | --- | --- |
-| Release 1 要件定義書 | [release-1-requirements.md](./release-1-requirements.md) | 承認 2.0 |
-| ポイント制度の検討 | [scoring-options.md](./scoring-options.md) | 承認 2.0 |
-| Release 1 ユースケース | [release-1-use-cases.md](./release-1-use-cases.md) | 承認 2.0 |
+| Release 1 要件定義書 | [release-1-requirements.md](./release-1-requirements.md) | 承認 3.0 |
+| ポイント制度の検討 | [scoring-options.md](./scoring-options.md) | 承認 3.0 |
+| Release 1 ユースケース | [release-1-use-cases.md](./release-1-use-cases.md) | 承認 3.0 |
 | 通信不良・一時切断時の提案 | [offline-and-disconnect-proposals.md](./offline-and-disconnect-proposals.md) | 承認 2.0 |
 
 ## レビュー記録
