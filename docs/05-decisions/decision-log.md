@@ -183,3 +183,6 @@
 | D-177 | 2026-12-25 | 採用 | 構成設計の承認は `main` に入った。外部IF設計へ進む。詳細設計には、外部IF設計の承認まで進まない | 開発者の言葉「プルリクを承認しました。外部IF設計に着手してください。」 | `docs/07-basic-design/external-if/` |
 | D-178 | 2026-12-25 | 採用 | 外部IF設計を承認する。版は 1.0。`main` への反映はプルリクエストで行う。詳細設計は、承認内容が `main` に入ってから始める | 開発者の言葉「承認。プルリクエスト作成」 | `docs/07-basic-design/external-if/release-1-external-if.md` |
 | D-179 | 2026-12-25 | 採用 | 外部IF設計の承認はプルリクエスト #41 で `main` に入った。基本設計の sub-issue #30〜#33 を更新して閉じる。親 Issue #14 は閉じない。詳細設計には進まない | 開発者の言葉「sub-issueを更新。」 | GitHub Issue #30〜#33 |
+| D-180 | 2026-12-25 | 仮置き | 全体レビューの BR-02 と BR-03 は、要件を正として基本設計を直す。BR-01 は終了ボタンと終了日時を再確認する。重さ中は修正案だけを足す | 開発者の言葉。原文は `docs/04-ai-log/2026-12-25/084-review-fixes-and-proposals.md` | `docs/07-basic-design/reviews/release-1-basic-design-review-1.md` |
+| D-181 | 2026-12-25 | 採用 | 終了ボタンは、最終結果を出したあとだけ表示する。終了日時は、終了ボタンを押した時刻のままとする。D-094、D-101、D-103 の表示時点を更新する | 開発者の言葉。画面設計と構成設計を正とし、要件を直す。原文は `docs/04-ai-log/2026-12-25/085-review-adopt-and-rereview.md` | `docs/06-requirements/release-1-requirements.md` |
+| D-182 | 2026-12-25 | 採用 | 全体レビューの重さ中 BR-04〜BR-16 の修正案を採用する。重さ軽 BR-17〜BR-22 も直す。見本問題の参加者画面は「見本」と出す。参加者の切断後は、つなぎ直すか再入室する | 開発者の言葉。中の修正案を採用。軽は直してよい | `docs/07-basic-design/reviews/release-1-basic-design-review-1.md` |

@@ -67,7 +67,7 @@
 <body>
   <main>
     <h1>Release 1 全画面ワイヤーフレーム</h1>
-    <p class="note">承認 1.0。配置、項目、操作が分かればよい。見た目の最終判断ではない。S-20 は PC 一台の複製投影。操作帯も会場に出す。参加者端末に問題文、選択肢の文言、画像、順位は出さない。</p>
+    <p class="note">修正 2.1。配置、項目、操作が分かればよい。見た目の最終判断ではない。S-20 は PC 一台の複製投影。操作帯も会場に出す。参加者端末に問題文、選択肢の文言、画像、順位は出さない。</p>
     <ol class="toc">
       <li>S-01 主催者トップ</li>
       <li>S-02 アカウント作成</li>
@@ -153,6 +153,7 @@
       <p class="field">予定日</p>
       <p class="field">開始時刻</p>
       <p class="field">おおよそ予定参加人数</p>
+      <p class="msg">MVP では、中間発表もチュートリアルも出さない。</p>
       <p class="field">本リリース: 中間発表　出す / 出さない</p>
       <p class="field">本リリース: チュートリアル　出す / 出さない</p>
       <p class="msg">成功するまで完了にしない。会場 URL はメールしない。</p>
@@ -185,7 +186,7 @@
 
     <h2>S-09 イベント管理。会場終了後1週間以内</h2>
     <section class="screen">
-      <div class="bar"><strong>イベント管理</strong><span>結婚式二次会　終了</span></div>
+      <div class="bar"><strong>イベント管理</strong><span>結婚式二次会　終了後1週間以内</span></div>
       <p class="msg">会場終了後は、司会・投影画面を進行用には開きません。</p>
       <div class="ops">
         <button class="btn" type="button">会場終了後を開く</button>
@@ -284,6 +285,8 @@
     <section class="screen">
       <div class="bar"><strong>結婚式二次会</strong><span>参加 0人　問題 0問</span></div>
       <p class="msg">開始できる問題がありません。</p>
+      <p class="msg">本リリースでチュートリアルありなら、0問でもチュートリアルは出せる。</p>
+      <div class="ops" style="justify-content:flex-end;"><button class="btn" type="button">チュートリアルを進める</button></div>
     </section>
 
     <h2>S-20 開始前。本リリースのチュートリアル</h2>
@@ -312,6 +315,14 @@
       <p>正解は 1　新郎。正解者を正解順に出し、スクロールしてトップ 8 で止める。</p>
       <div class="ops" style="justify-content:flex-end;">
         <button class="btn" type="button">ランキング表示を終える</button>
+      </div>
+    </section>
+
+    <h2>S-20 見本ランキング後。本リリース</h2>
+    <section class="screen">
+      <div class="bar"><strong>チュートリアル</strong></div>
+      <p>見本のランキングを終えました。</p>
+      <div class="ops" style="justify-content:flex-end;">
         <button class="btn" type="button">チュートリアルを終える</button>
       </div>
     </section>
@@ -374,6 +385,12 @@
         <div class="photo">画像1</div>
         <div class="photo">画像2</div>
       </div>
+      <div class="choices">
+        <div class="choice">1. 選択肢A</div>
+        <div class="choice">2. 選択肢B</div>
+        <div class="choice">3. 選択肢C</div>
+        <div class="choice">4. 選択肢D</div>
+      </div>
       <div class="ops" style="margin-top:16px; justify-content:flex-end;">
         <button class="btn" type="button">締め切る</button>
       </div>
@@ -387,6 +404,12 @@
         <div class="photo">画像1</div>
         <div class="photo">画像2</div>
         <div class="photo">画像3</div>
+      </div>
+      <div class="choices">
+        <div class="choice">1. 選択肢A</div>
+        <div class="choice">2. 選択肢B</div>
+        <div class="choice">3. 選択肢C</div>
+        <div class="choice">4. 選択肢D</div>
       </div>
       <div class="ops" style="margin-top:16px; justify-content:flex-end;">
         <button class="btn" type="button">締め切る</button>
@@ -468,6 +491,7 @@
     <h2>S-20 各問ランキング</h2>
     <section class="screen">
       <div class="bar"><strong>第3問 正解者</strong></div>
+      <p>正解は 1</p>
       <table class="rank">
         <tr><td>1位</td><td>表示名A</td><td>15.00</td></tr>
         <tr><td>2位</td><td>表示名B</td><td>12.50</td></tr>
@@ -591,7 +615,7 @@
 
     <h2>S-22 切断</h2>
     <section class="screen phone">
-      <p>接続が切れました。再入室してください。</p>
+      <p>接続が切れました。つなぎ直すか、再入室してください。</p>
     </section>
 
     <h2>S-22 回答済みで再入室</h2>
