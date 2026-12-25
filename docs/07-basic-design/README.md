@@ -42,7 +42,7 @@
 | 利用者IF一覧 | [external-if/release-1-external-if-user.md](./external-if/release-1-external-if-user.md) | 修正 1.1 |
 | ブラウザとサーバの境界 | [external-if/release-1-external-if-browser.md](./external-if/release-1-external-if-browser.md) | 修正 1.1 |
 | メールIF | [external-if/release-1-external-if-mail.md](./external-if/release-1-external-if-mail.md) | 修正 1.1 |
-| ファイルIF | [external-if/release-1-external-if-file.md](./external-if/release-1-external-if-file.md) | 承認 1.0 |
+| ファイルIF | [external-if/release-1-external-if-file.md](./external-if/release-1-external-if-file.md) | 修正 1.1 |
 | 運用IF | [external-if/release-1-external-if-ops.md](./external-if/release-1-external-if-ops.md) | 修正 1.1 |
 | 公開境界 | [external-if/release-1-external-if-publish.md](./external-if/release-1-external-if-publish.md) | 承認 1.0 |
 | 外部IF設計の要件トレーサ | [external-if/release-1-external-if-trace.md](./external-if/release-1-external-if-trace.md) | 修正 1.1 |
@@ -72,5 +72,6 @@
 | 外部IF設計 セルフレビュー 3 | [reviews/release-1-external-if-review-3.md](./reviews/release-1-external-if-review-3.md) |
 | 基本設計全体 セルフレビュー 1 | [reviews/release-1-basic-design-review-1.md](./reviews/release-1-basic-design-review-1.md) |
 | 基本設計全体 セルフレビュー 2 | [reviews/release-1-basic-design-review-2.md](./reviews/release-1-basic-design-review-2.md) |
+| 基本設計全体 セルフレビュー 3 | [reviews/release-1-basic-design-review-3.md](./reviews/release-1-basic-design-review-3.md) |
 
 画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。要件定義は版 3.1 の修正中である。画面設計とデータ設計は修正 2.1、構成設計と外部IF設計は修正 1.1 であり、`develop` に置く。詳細設計は、開発者の着手指示を待つ。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
