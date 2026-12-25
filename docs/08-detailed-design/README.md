@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 工程 | 4 詳細設計 |
-| 状態 | 着手。成果物一覧は承認 |
+| 状態 | 着手。成果物一覧は承認。DD-A は草案。承認待ち |
 | 更新日 | 2026-12-26 |
 
 本ディレクトリは、Release 1 の詳細設計文書を置く。実装は、詳細設計の承認後に行う。
@@ -15,7 +15,17 @@
 | 文書 | パス | 状態 |
 | --- | --- | --- |
 | 詳細設計の成果物リスト | [release-1-detailed-design-deliverables.md](./release-1-detailed-design-deliverables.md) | 承認 1.0 |
+| Release 1 詳細設計書 | [release-1-detailed-design.md](./release-1-detailed-design.md) | 草案 0.1 |
+| DD-A セルフレビュー 1 | [reviews/release-1-detailed-design-a-review-1.md](./reviews/release-1-detailed-design-a-review-1.md) | 記録 |
+| DD-A セルフレビュー 2 | [reviews/release-1-detailed-design-a-review-2.md](./reviews/release-1-detailed-design-a-review-2.md) | 記録 |
+| DD-A セルフレビュー 3 | [reviews/release-1-detailed-design-a-review-3.md](./reviews/release-1-detailed-design-a-review-3.md) | 記録 |
+| DD-A セルフレビュー 4 | [reviews/release-1-detailed-design-a-review-4.md](./reviews/release-1-detailed-design-a-review-4.md) | 記録 |
+| DD-A セルフレビュー 5 | [reviews/release-1-detailed-design-a-review-5.md](./reviews/release-1-detailed-design-a-review-5.md) | 記録 |
+| DD-A セルフレビュー 6 | [reviews/release-1-detailed-design-a-review-6.md](./reviews/release-1-detailed-design-a-review-6.md) | 記録 |
+| DD-A セルフレビュー 7 | [reviews/release-1-detailed-design-a-review-7.md](./reviews/release-1-detailed-design-a-review-7.md) | 記録 |
+| DD-A セルフレビュー 8 | [reviews/release-1-detailed-design-a-review-8.md](./reviews/release-1-detailed-design-a-review-8.md) | 記録。全観点 OK |
+| DD-A セルフレビュー 9 | [reviews/release-1-detailed-design-a-review-9.md](./reviews/release-1-detailed-design-a-review-9.md) | 記録。全観点 OK |
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
-詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。詳細設計の各成果物本文は、まだ書いていない。実装には進まない。
+詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。いまは DD-A 詳細設計書の草案であり、セルフレビューは全観点 OK である。承認待ちである。プルリクエストは #64 である。実装には進まない。
