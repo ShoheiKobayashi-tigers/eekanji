@@ -15,7 +15,8 @@
 | 文書 | パス | 状態 |
 | --- | --- | --- |
 | 詳細設計の成果物リスト | [release-1-detailed-design-deliverables.md](./release-1-detailed-design-deliverables.md) | 承認 1.0 |
+| Release 1 詳細設計書 | [release-1-detailed-design.md](./release-1-detailed-design.md) | 草案 0.1 |
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
-詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。詳細設計の各成果物本文は、まだ書いていない。実装には進まない。
+詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。いまは DD-A 詳細設計書の草案である。実装には進まない。

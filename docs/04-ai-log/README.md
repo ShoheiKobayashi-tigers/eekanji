@@ -110,6 +110,7 @@
 | 089 | 2026-12-25 | 自立ルールを基本設計と詳細設計で分ける | [089-split-autonomy-rules.md](./2026-12-25/089-split-autonomy-rules.md) |
 | 001 | 2026-12-26 | 詳細設計の自立ルール承認とプルリクエスト作成 | [001-detailed-design-rules-approval.md](./2026-12-26/001-detailed-design-rules-approval.md) |
 | 002 | 2026-12-26 | 詳細設計の成果物一覧承認とプルリクエスト作成 | [002-detailed-design-deliverables-approval.md](./2026-12-26/002-detailed-design-deliverables-approval.md) |
+| 003 | 2026-12-26 | 詳細設計の着手 | [003-detailed-design-start.md](./2026-12-26/003-detailed-design-start.md) |
 
 ## 書き方
 
