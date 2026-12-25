@@ -19,7 +19,7 @@
 | 基本設計 | [cursor-autonomy-rules-basic-design.md](./cursor-autonomy-rules-basic-design.md) |
 | 詳細設計 | [cursor-autonomy-rules-detailed-design.md](./cursor-autonomy-rules-detailed-design.md) |
 
-基本設計は承認済みであり、`main` に入っている。詳細設計時の自立ルールは承認 1.0 である。詳細設計の成果物一覧は承認 1.0 であり、成果物ごとの sub-issue は #43〜#61 である。詳細設計の本文に着手している。最初の成果物は DD-A 詳細設計書であり、草案のまま承認待ちである。実装には進まない。
+基本設計は承認済みであり、`main` に入っている。詳細設計時の自立ルールは承認 1.0 である。詳細設計の成果物一覧は承認 1.0 であり、成果物ごとの sub-issue は #43〜#61 である。詳細設計の本文に着手している。DD-A 詳細設計書は承認 1.0 である。いまは DD-B モジュール分割の草案である。実装には進まない。
 
 ## 関連
 
