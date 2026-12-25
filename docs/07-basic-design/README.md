@@ -78,4 +78,4 @@
 | 基本設計全体 セルフレビュー 6 | [reviews/release-1-basic-design-review-6.md](./reviews/release-1-basic-design-review-6.md) |
 | 基本設計全体 セルフレビュー 7 | [reviews/release-1-basic-design-review-7.md](./reviews/release-1-basic-design-review-7.md) |
 
-画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。要件定義は承認 3.1、画面設計とデータ設計は承認 2.1、構成設計と外部IF設計は承認 1.1 である。`main` への反映はプルリクエストで行う。詳細設計は、開発者の着手指示を待つ。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。
+画面設計の補完は承認 1.0 であり、`main` に入っている。文書フォルダの整理も `main` に入っている。要件定義は承認 3.1、画面設計とデータ設計は承認 2.1、構成設計と外部IF設計は承認 1.1 である。承認済み内容は `main` に入っている。親 Issue #14 は閉じた。詳細設計は、開発者の着手指示を待つ。進め方は `docs/00-process/cursor-autonomy-rules.md` に従う。

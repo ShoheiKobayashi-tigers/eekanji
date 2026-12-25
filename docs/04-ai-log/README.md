@@ -105,6 +105,7 @@
 | 084 | 2026-12-25 | 全体レビュー指摘への対応 | [084-review-fixes-and-proposals.md](./2026-12-25/084-review-fixes-and-proposals.md) |
 | 085 | 2026-12-25 | 全体レビュー指摘の採用と再レビュー | [085-review-adopt-and-rereview.md](./2026-12-25/085-review-adopt-and-rereview.md) |
 | 086 | 2026-12-25 | 基本設計の再承認とプルリクエスト作成 | [086-basic-design-approval.md](./2026-12-25/086-basic-design-approval.md) |
+| 087 | 2026-12-25 | main へ移り、基本設計の親 Issue を閉じる | [087-close-basic-design-issue.md](./2026-12-25/087-close-basic-design-issue.md) |
 
 ## 書き方
 
