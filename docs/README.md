@@ -4,11 +4,11 @@
 
 ## 現在地
 
-- 工程: Release 1 詳細設計。成果物一覧は草案。親 Issue #15
+- 工程: Release 1 詳細設計。成果物一覧は承認済み。親 Issue #15
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
-- 次工程: 詳細設計時の自立ルールは承認済み。成果物一覧は草案。各成果物の本文は、着手指示を待つ
+- 次工程: 詳細設計時の自立ルールと成果物一覧は承認済み。各成果物の本文は、着手指示を待つ
 - 追跡: [GitHub マイルストーン](https://github.com/ShoheiKobayashi-tigers/eekanji/milestones) と [Issue](https://github.com/ShoheiKobayashi-tigers/eekanji/issues)
 
 ## 読む順
@@ -173,6 +173,7 @@
 158. [詳細設計の成果物一覧と sub-issue（プロンプト原文）](./04-ai-log/2026-12-25/088-detailed-design-deliverables.md)
 159. [自立ルールを基本設計と詳細設計で分ける（プロンプト原文）](./04-ai-log/2026-12-25/089-split-autonomy-rules.md)
 160. [詳細設計の自立ルール承認とプルリクエスト作成（プロンプト原文）](./04-ai-log/2026-12-26/001-detailed-design-rules-approval.md)
+161. [詳細設計の成果物一覧承認とプルリクエスト作成（プロンプト原文）](./04-ai-log/2026-12-26/002-detailed-design-deliverables-approval.md)
 
 ## ディレクトリ
 

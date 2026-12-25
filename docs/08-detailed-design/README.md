@@ -3,8 +3,8 @@
 | 項目 | 内容 |
 | --- | --- |
 | 工程 | 4 詳細設計 |
-| 状態 | 着手。成果物一覧は草案 |
-| 更新日 | 2026-12-25 |
+| 状態 | 着手。成果物一覧は承認 |
+| 更新日 | 2026-12-26 |
 
 本ディレクトリは、Release 1 の詳細設計文書を置く。実装は、詳細設計の承認後に行う。
 
@@ -14,7 +14,7 @@
 
 | 文書 | パス | 状態 |
 | --- | --- | --- |
-| 詳細設計の成果物リスト | [release-1-detailed-design-deliverables.md](./release-1-detailed-design-deliverables.md) | 草案 0.1 |
+| 詳細設計の成果物リスト | [release-1-detailed-design-deliverables.md](./release-1-detailed-design-deliverables.md) | 承認 1.0 |
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
