@@ -13,7 +13,7 @@
 | 文書 | パス | 状態 |
 | --- | --- | --- |
 | Release 1 要件定義書 | [release-1-requirements.md](./release-1-requirements.md) | 修正 3.1 |
-| ポイント制度の検討 | [scoring-options.md](./scoring-options.md) | 承認 3.0 |
+| ポイント制度の検討 | [scoring-options.md](./scoring-options.md) | 修正 3.1 |
 | Release 1 ユースケース | [release-1-use-cases.md](./release-1-use-cases.md) | 修正 3.1 |
 | 通信不良・一時切断時の提案 | [offline-and-disconnect-proposals.md](./offline-and-disconnect-proposals.md) | 修正 2.1 |
 
