@@ -12,7 +12,7 @@
 | Issue | [#43 詳細設計書](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/43) |
 | 対象 | Release 1 クイズアプリ。MVP を含む |
 
-本資料は、詳細設計の成果物 DD-A および C-01 である。詳細設計の範囲、入力、成果物の分け方、MVP と本リリースの差を固定する。各成果物の細部は、DES-008 の DD-B〜DD-S に置く。2026-12-26、開発者が承認した。原文は `docs/04-ai-log/2026-12-26/004-detailed-design-a-approval.md`。実装は、詳細設計の承認後に行う。
+本資料は、詳細設計の成果物 DD-A（詳細設計書） および C-01（設計書） である。詳細設計の範囲、入力、成果物の分け方、MVP と本リリースの差を固定する。各成果物の細部は、DES-008 の DD-B（モジュール分割）〜DD-S（未決一覧） に置く。2026-12-26、開発者が承認した。原文は `docs/04-ai-log/2026-12-26/004-detailed-design-a-approval.md`。実装は、詳細設計の承認後に行う。
 
 ## 1. 目的
 
@@ -57,26 +57,26 @@
 
 | ID | 成果物 | パス | Issue |
 | --- | --- | --- | --- |
-| DD-A / C-01 / C-02 | 本資料 | `docs/08-detailed-design/release-1-detailed-design.md` | #43 |
-| DD-B | モジュール分割 | `docs/08-detailed-design/module/release-1-module-design.md` | #44 |
-| DD-C | 画面処理詳細 | `docs/08-detailed-design/screen/release-1-screen-processing.md` | #45 |
-| DD-D | HTTP API 仕様 | `docs/08-detailed-design/api/release-1-http-api.md` | #46 |
-| DD-E | WebSocket 電文仕様 | `docs/08-detailed-design/api/release-1-websocket.md` | #47 |
-| DD-F | 物理データ設計 | `docs/08-detailed-design/data/release-1-physical-data.md` | #48 |
-| DD-G | 状態遷移 | `docs/08-detailed-design/state/release-1-state-transition.md` | #49 |
-| DD-H | 認証とログイン状態 | `docs/08-detailed-design/auth/release-1-auth.md` | #50 |
-| DD-I | 得点確定の実装 | `docs/08-detailed-design/score/release-1-score.md` | #51 |
-| DD-J | エラー処理とエラー記録 | `docs/08-detailed-design/error/release-1-error-handling.md` | #52 |
-| DD-K | メール本文 | `docs/08-detailed-design/mail/release-1-mail-body.md` | #53 |
-| DD-L | ファイル処理詳細 | `docs/08-detailed-design/file/release-1-file-processing.md` | #54 |
-| DD-M | 定期処理と運用詳細 | `docs/08-detailed-design/ops/release-1-ops.md` | #55 |
-| DD-N | URL と公開 | `docs/08-detailed-design/publish/release-1-url-publish.md` | #56 |
-| DD-O | 障害時の実装 | `docs/08-detailed-design/failure/release-1-failure-handling.md` | #57 |
-| DD-P | 非機能の測り方 | `docs/08-detailed-design/nfr/release-1-nfr-measure.md` | #58 |
-| DD-Q / C-03 | 要件トレーサ | `docs/08-detailed-design/release-1-detailed-design-trace.md` | #59 |
-| DD-R | テスト観点対応表 | `docs/08-detailed-design/release-1-test-viewpoints.md` | #60 |
-| DD-S / C-05 | 未決一覧 | `docs/08-detailed-design/release-1-detailed-design-open-items.md` | #61 |
-| C-04 | セルフレビュー記録 | `docs/08-detailed-design/reviews/` | 各 Issue |
+| DD-A（詳細設計書） / C-01（設計書） / C-02（図） | 本資料 | `docs/08-detailed-design/release-1-detailed-design.md` | #43 |
+| DD-B（モジュール分割） | モジュール分割 | `docs/08-detailed-design/module/release-1-module-design.md` | #44 |
+| DD-C（画面処理詳細） | 画面処理詳細 | `docs/08-detailed-design/screen/release-1-screen-processing.md` | #45 |
+| DD-D（HTTP API 仕様） | HTTP API 仕様 | `docs/08-detailed-design/api/release-1-http-api.md` | #46 |
+| DD-E（WebSocket 電文仕様） | WebSocket 電文仕様 | `docs/08-detailed-design/api/release-1-websocket.md` | #47 |
+| DD-F（物理データ設計） | 物理データ設計 | `docs/08-detailed-design/data/release-1-physical-data.md` | #48 |
+| DD-G（状態遷移） | 状態遷移 | `docs/08-detailed-design/state/release-1-state-transition.md` | #49 |
+| DD-H（認証とログイン状態） | 認証とログイン状態 | `docs/08-detailed-design/auth/release-1-auth.md` | #50 |
+| DD-I（得点確定の実装） | 得点確定の実装 | `docs/08-detailed-design/score/release-1-score.md` | #51 |
+| DD-J（エラー処理とエラー記録） | エラー処理とエラー記録 | `docs/08-detailed-design/error/release-1-error-handling.md` | #52 |
+| DD-K（メール本文） | メール本文 | `docs/08-detailed-design/mail/release-1-mail-body.md` | #53 |
+| DD-L（ファイル処理詳細） | ファイル処理詳細 | `docs/08-detailed-design/file/release-1-file-processing.md` | #54 |
+| DD-M（定期処理と運用詳細） | 定期処理と運用詳細 | `docs/08-detailed-design/ops/release-1-ops.md` | #55 |
+| DD-N（URL と公開） | URL と公開 | `docs/08-detailed-design/publish/release-1-url-publish.md` | #56 |
+| DD-O（障害時の実装） | 障害時の実装 | `docs/08-detailed-design/failure/release-1-failure-handling.md` | #57 |
+| DD-P（非機能の測り方） | 非機能の測り方 | `docs/08-detailed-design/nfr/release-1-nfr-measure.md` | #58 |
+| DD-Q（要件トレーサ） / C-03（要件トレーサ） | 要件トレーサ | `docs/08-detailed-design/release-1-detailed-design-trace.md` | #59 |
+| DD-R（テスト観点対応表） | テスト観点対応表 | `docs/08-detailed-design/release-1-test-viewpoints.md` | #60 |
+| DD-S（未決一覧） / C-05（未決一覧） | 未決一覧 | `docs/08-detailed-design/release-1-detailed-design-open-items.md` | #61 |
+| C-04（セルフレビュー記録） | セルフレビュー記録 | `docs/08-detailed-design/reviews/` | 各 Issue |
 
 本資料は入口である。項目名、型、電文、状態の実装は、対応する成果物を正とする。
 
@@ -86,25 +86,25 @@
 flowchart TB
   Req[承認済み要件]
   Basic[承認済み基本設計]
-  DDA[DD-A 詳細設計書]
-  Mod[DD-B モジュール]
-  Screen[DD-C 画面処理]
-  Http[DD-D HTTP]
-  Ws[DD-E WebSocket]
-  Data[DD-F 物理データ]
-  State[DD-G 状態遷移]
-  Auth[DD-H 認証]
-  Score[DD-I 得点]
-  Err[DD-J エラー]
-  Mail[DD-K メール]
-  File[DD-L ファイル]
-  Ops[DD-M 定期処理]
-  Url[DD-N URL]
-  Fail[DD-O 障害]
-  Nfr[DD-P 非機能]
-  Trace[DD-Q トレーサ]
-  Test[DD-R テスト観点]
-  Open[DD-S 未決]
+  DDA[DD-A（詳細設計書）]
+  Mod[DD-B（モジュール分割）]
+  Screen[DD-C（画面処理詳細）]
+  Http[DD-D（HTTP API 仕様）]
+  Ws[DD-E（WebSocket 電文仕様）]
+  Data[DD-F（物理データ設計）]
+  State[DD-G（状態遷移）]
+  Auth[DD-H（認証とログイン状態）]
+  Score[DD-I（得点確定の実装）]
+  Err[DD-J（エラー処理とエラー記録）]
+  Mail[DD-K（メール本文）]
+  File[DD-L（ファイル処理詳細）]
+  Ops[DD-M（定期処理と運用詳細）]
+  Url[DD-N（URL と公開）]
+  Fail[DD-O（障害時の実装）]
+  Nfr[DD-P（非機能の測り方）]
+  Trace[DD-Q（要件トレーサ）]
+  Test[DD-R（テスト観点対応表）]
+  Open[DD-S（未決一覧）]
   Req --> DDA
   Basic --> DDA
   DDA --> Mod
@@ -141,7 +141,7 @@ flowchart TB
   Test --> Open
 ```
 
-実装の単位は、画面、Workers の受け口、会場 Durable Object、D1、R2、Resend、定期処理である。分割の正は DD-B とする。
+実装の単位は、画面、Workers の受け口、会場 Durable Object、D1、R2、Resend、定期処理である。分割の正は DD-B（モジュール分割） とする。
 
 ## 5. 実装が守ること
 
@@ -153,7 +153,7 @@ flowchart TB
 | 長く残すデータ | D1。主催者、会場索引、合言葉索引、イベント一覧 |
 | 画像本体 | R2。参加者は読めない。公開 URL にしない |
 | 作成と削除 | D1、会場 Durable Object、必要な R2 が揃うまで完了にしない。残りは取り消すか定期処理で拾う |
-| 通信 | アカウント、会場作成、問題編集、一覧、参加照合、終了後の読み出しは HTTP。参加と再入室は HTTP で届け、成功後に S-22 が WebSocket でつながる。当日の進行と回答は WebSocket。問い合わせ方式は採らない。Hibernation を使う |
+| 通信 | アカウント、会場作成、問題編集、一覧、参加照合、終了後の読み出しは HTTP。参加と再入室は HTTP で届け、成功後に S-22（参加者回答） が WebSocket でつながる。当日の進行と回答は WebSocket。問い合わせ方式は採らない。Hibernation を使う |
 | 回答 | 一件ずつ確定する。一度きり。サーバに届いた回答だけ残す。オフラインのまま溜めてあとから送らない |
 | 速さ | 押下時刻。押し直したときは、あとから押し直した時刻 |
 | 配点 | 正解 10 点、ボーナス `5 / n`。同着は同じ n。同着の次は順位を飛ばさない |
@@ -163,13 +163,13 @@ flowchart TB
 | 参加者接続 | 問題文、選択肢の文言、画像、正解、順位を載せない |
 | 終了ボタン | 最終結果を出したあとだけ出す |
 | 会場終了 | 終了ボタンを押したとき。終了日時はその時刻 |
-| 保持 | 終了後1週間。主催者アカウントは残す。会場終了後は、終了後1週間の S-30 読み出しだけを許す |
+| 保持 | 終了後1週間。主催者アカウントは残す。会場終了後は、終了後1週間の S-30（会場終了後） 読み出しだけを許す |
 | 参加 | 会場終了まで。201人目以降も入れる。開始前も、出題中も、見本出題中も、まだ締め切っていなければ答えられる。それまでの問題は未回答 0 点 |
 | 表示名 | 会場内で重複不可。表示名は個人情報。合言葉は個人情報ではない。主催者のメールアドレスは個人情報 |
 | 再入室後 | それまでの回答と得点は残る |
 | 性能 | 同会場200人のシミュレーション |
-| URL | 主催者 URL と参加者 URL は分ける。主催者 URL は参加者に渡さない。主催者 URL は持ち主のログインが必要。参加者入口でも合言葉を確かめる。S-09 で両 URL を常時出す。会場 URL は作成のたびにメールしない。S-01 に参加者入口を置かない |
-| 切断 | 参加者は同じ画面でつなぎ直すか、合言葉と表示名で再入室する。司会者は S-09 から S-20 を開き直す |
+| URL | 主催者 URL と参加者 URL は分ける。主催者 URL は参加者に渡さない。主催者 URL は持ち主のログインが必要。参加者入口でも合言葉を確かめる。S-09（イベント管理） で両 URL を常時出す。会場 URL は作成のたびにメールしない。S-01（主催者トップ） に参加者入口を置かない |
+| 切断 | 参加者は同じ画面でつなぎ直すか、合言葉と表示名で再入室する。司会者は S-09（イベント管理） から S-20（司会・投影画面） を開き直す |
 | 順位 | ランキングと順位は投影のみ。参加者画面には出さない |
 | 見本のあと | 見本を締め切ったあと、チュートリアルを終えるまでは、参加者画面に回答済みまたは締切済みを出す |
 | チュートリアル | 問題が0問でも出せる。見本ランキングのあと、先にランキング表示を終え、そのあとチュートリアルを終える。開始は、問題が1問以上あり、チュートリアルを終えたあと |
@@ -183,7 +183,7 @@ flowchart TB
 | 合言葉 | 削除前の会場で一意 |
 | 進行 | 出題中は、締め切る前に次の問題を出せない。本リリースのスキップは出題前のみ。スキップした問題は出題せず、得点を付けない。最後の問題をスキップしたときは、最終結果発表へ進む |
 | 見え方 | 司会者には未回答数が見える。参加者の画面で、回答が受け付けられたかが分かる |
-| 投影 | 司会者画面 S-20 を OS の複製表示で出す。投影専用の別部品は置かない |
+| 投影 | 司会者画面 S-20（司会・投影画面） を OS の複製表示で出す。投影専用の別部品は置かない |
 | ブラウザ境界 | ブラウザは Resend にも R2 にも直接つながない |
 | xlsx | 本リリースのみ。会場終了後1週間。表示名を含める。主催者のメールアドレス、合言葉、画像ファイル、見本の回答と得点は含めない |
 | ミニゲーム | 本リリースのみ。4人を前提とする。予想は対面の対決前に締め切る。司会者が正解を入れるまで得点を確定しない |
@@ -208,7 +208,7 @@ MVP でも、アカウント、会場作成、参加、4択、画像クイズ、
 - 開発者への上限接近通知
 - 開発者の有料化
 
-画面の差は、S-11、S-12、および S-20 と S-22 の本リリース進行である。MVP の見た目は、Web で操作できることとする。本リリースの見た目は、詳細設計では画素、配色、書体を固定しない。
+画面の差は、S-11（例の閲覧）、S-12（テンプレート選択）、および S-20（司会・投影画面） と S-22（参加者回答） の本リリース進行である。MVP の見た目は、Web で操作できることとする。本リリースの見た目は、詳細設計では画素、配色、書体を固定しない。
 
 ## 7. 詳細設計で確定する第一案と送り先
 
@@ -216,18 +216,18 @@ MVP でも、アカウント、会場作成、参加、4択、画像クイズ、
 
 | 項目 | 第一案または送り内容 | 確定する成果物 |
 | --- | --- | --- |
-| パスワード規則 | 8 文字以上 | DD-H |
-| 画像枚数 | 1問あたり4枚まで | DD-C |
-| xlsx の生成場所 | ブラウザ側 | DD-L |
-| 公開ホスト名 | Cloudflare の公開先 | DD-N |
-| 同着 | 押下時刻が同じ正解者を同着とする | DD-I |
-| エラー記録の置き場 | Workers Logs | DD-J |
-| 退会の細部 | アカウントがあるあいだ残す。退会時の扱いは詳細設計で確定する | DD-H |
-| ログイン状態の期限 | ログアウト、または期限切れ。期限の実装は詳細設計 | DD-H |
+| パスワード規則 | 8 文字以上 | DD-H（認証とログイン状態） |
+| 画像枚数 | 1問あたり4枚まで | DD-C（画面処理詳細） |
+| xlsx の生成場所 | ブラウザ側 | DD-L（ファイル処理詳細） |
+| 公開ホスト名 | Cloudflare の公開先 | DD-N（URL と公開） |
+| 同着 | 押下時刻が同じ正解者を同着とする | DD-I（得点確定の実装） |
+| エラー記録の置き場 | Workers Logs | DD-J（エラー処理とエラー記録） |
+| 退会の細部 | アカウントがあるあいだ残す。退会時の扱いは詳細設計で確定する | DD-H（認証とログイン状態） |
+| ログイン状態の期限 | ログアウト、または期限切れ。期限の実装は詳細設計 | DD-H（認証とログイン状態） |
 
 ## 8. 要件との対応
 
-本資料が満たす対応は次のとおりである。全体の対応は DD-Q に置く。
+本資料が満たす対応は次のとおりである。全体の対応は DD-Q（要件トレーサ） に置く。
 
 | 要件 | 本資料での扱い |
 | --- | --- |
@@ -244,10 +244,10 @@ MVP でも、アカウント、会場作成、参加、4択、画像クイズ、
 
 ## 9. 未決
 
-本資料の未決は無い。実装へ送るものは、ソースコード、本リリースの見た目判断、Issue #28 と #29 の開発者作業である。全体の未決は DD-S に置く。
+本資料の未決は無い。実装へ送るものは、ソースコード、本リリースの見た目判断、Issue #28 と #29 の開発者作業である。全体の未決は DD-S（未決一覧） に置く。
 
 ## 10. 次の作業
 
 1. 版 1.0 は承認済みである
-2. 次の成果物は DD-B モジュール分割とする
+2. 次の成果物は DD-B（モジュール分割）とする
 3. 実装には進まない

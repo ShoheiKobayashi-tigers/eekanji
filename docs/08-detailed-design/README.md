@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 工程 | 4 詳細設計 |
-| 状態 | 着手。成果物一覧は承認。DD-A と DD-B は承認。DD-C は草案。承認待ち |
+| 状態 | 着手。成果物一覧は承認。DD-A（詳細設計書） と DD-B（モジュール分割） は承認。DD-C（画面処理詳細） は草案。承認待ち |
 | 更新日 | 2026-12-27 |
 
 本ディレクトリは、Release 1 の詳細設計文書を置く。実装は、詳細設計の承認後に行う。
@@ -18,30 +18,30 @@
 | Release 1 詳細設計書 | [release-1-detailed-design.md](./release-1-detailed-design.md) | 承認 1.0 |
 | Release 1 モジュール分割 | [module/release-1-module-design.md](./module/release-1-module-design.md) | 承認 1.0 |
 | Release 1 画面処理詳細 | [screen/release-1-screen-processing.md](./screen/release-1-screen-processing.md) | 草案 0.1 |
-| DD-C セルフレビュー 1 | [reviews/release-1-screen-processing-review-1.md](./reviews/release-1-screen-processing-review-1.md) | 記録 |
-| DD-C セルフレビュー 2 | [reviews/release-1-screen-processing-review-2.md](./reviews/release-1-screen-processing-review-2.md) | 記録 |
-| DD-C セルフレビュー 3 | [reviews/release-1-screen-processing-review-3.md](./reviews/release-1-screen-processing-review-3.md) | 記録 |
-| DD-C セルフレビュー 4 | [reviews/release-1-screen-processing-review-4.md](./reviews/release-1-screen-processing-review-4.md) | 記録 |
-| DD-C セルフレビュー 5 | [reviews/release-1-screen-processing-review-5.md](./reviews/release-1-screen-processing-review-5.md) | 記録 |
-| DD-C セルフレビュー 6 | [reviews/release-1-screen-processing-review-6.md](./reviews/release-1-screen-processing-review-6.md) | 記録 |
-| DD-C セルフレビュー 7 | [reviews/release-1-screen-processing-review-7.md](./reviews/release-1-screen-processing-review-7.md) | 記録。全観点 OK |
-| DD-C セルフレビュー 8 | [reviews/release-1-screen-processing-review-8.md](./reviews/release-1-screen-processing-review-8.md) | 記録。全観点 OK |
-| DD-B セルフレビュー 1 | [reviews/release-1-module-design-review-1.md](./reviews/release-1-module-design-review-1.md) | 記録 |
-| DD-B セルフレビュー 2 | [reviews/release-1-module-design-review-2.md](./reviews/release-1-module-design-review-2.md) | 記録 |
-| DD-B セルフレビュー 3 | [reviews/release-1-module-design-review-3.md](./reviews/release-1-module-design-review-3.md) | 記録 |
-| DD-B セルフレビュー 4 | [reviews/release-1-module-design-review-4.md](./reviews/release-1-module-design-review-4.md) | 記録 |
-| DD-B セルフレビュー 5 | [reviews/release-1-module-design-review-5.md](./reviews/release-1-module-design-review-5.md) | 記録。全観点 OK |
-| DD-B セルフレビュー 6 | [reviews/release-1-module-design-review-6.md](./reviews/release-1-module-design-review-6.md) | 記録。全観点 OK |
-| DD-A セルフレビュー 1 | [reviews/release-1-detailed-design-a-review-1.md](./reviews/release-1-detailed-design-a-review-1.md) | 記録 |
-| DD-A セルフレビュー 2 | [reviews/release-1-detailed-design-a-review-2.md](./reviews/release-1-detailed-design-a-review-2.md) | 記録 |
-| DD-A セルフレビュー 3 | [reviews/release-1-detailed-design-a-review-3.md](./reviews/release-1-detailed-design-a-review-3.md) | 記録 |
-| DD-A セルフレビュー 4 | [reviews/release-1-detailed-design-a-review-4.md](./reviews/release-1-detailed-design-a-review-4.md) | 記録 |
-| DD-A セルフレビュー 5 | [reviews/release-1-detailed-design-a-review-5.md](./reviews/release-1-detailed-design-a-review-5.md) | 記録 |
-| DD-A セルフレビュー 6 | [reviews/release-1-detailed-design-a-review-6.md](./reviews/release-1-detailed-design-a-review-6.md) | 記録 |
-| DD-A セルフレビュー 7 | [reviews/release-1-detailed-design-a-review-7.md](./reviews/release-1-detailed-design-a-review-7.md) | 記録 |
-| DD-A セルフレビュー 8 | [reviews/release-1-detailed-design-a-review-8.md](./reviews/release-1-detailed-design-a-review-8.md) | 記録。全観点 OK |
-| DD-A セルフレビュー 9 | [reviews/release-1-detailed-design-a-review-9.md](./reviews/release-1-detailed-design-a-review-9.md) | 記録。全観点 OK |
+| DD-C（画面処理詳細） セルフレビュー 1 | [reviews/release-1-screen-processing-review-1.md](./reviews/release-1-screen-processing-review-1.md) | 記録 |
+| DD-C（画面処理詳細） セルフレビュー 2 | [reviews/release-1-screen-processing-review-2.md](./reviews/release-1-screen-processing-review-2.md) | 記録 |
+| DD-C（画面処理詳細） セルフレビュー 3 | [reviews/release-1-screen-processing-review-3.md](./reviews/release-1-screen-processing-review-3.md) | 記録 |
+| DD-C（画面処理詳細） セルフレビュー 4 | [reviews/release-1-screen-processing-review-4.md](./reviews/release-1-screen-processing-review-4.md) | 記録 |
+| DD-C（画面処理詳細） セルフレビュー 5 | [reviews/release-1-screen-processing-review-5.md](./reviews/release-1-screen-processing-review-5.md) | 記録 |
+| DD-C（画面処理詳細） セルフレビュー 6 | [reviews/release-1-screen-processing-review-6.md](./reviews/release-1-screen-processing-review-6.md) | 記録 |
+| DD-C（画面処理詳細） セルフレビュー 7 | [reviews/release-1-screen-processing-review-7.md](./reviews/release-1-screen-processing-review-7.md) | 記録。全観点 OK |
+| DD-C（画面処理詳細） セルフレビュー 8 | [reviews/release-1-screen-processing-review-8.md](./reviews/release-1-screen-processing-review-8.md) | 記録。全観点 OK |
+| DD-B（モジュール分割） セルフレビュー 1 | [reviews/release-1-module-design-review-1.md](./reviews/release-1-module-design-review-1.md) | 記録 |
+| DD-B（モジュール分割） セルフレビュー 2 | [reviews/release-1-module-design-review-2.md](./reviews/release-1-module-design-review-2.md) | 記録 |
+| DD-B（モジュール分割） セルフレビュー 3 | [reviews/release-1-module-design-review-3.md](./reviews/release-1-module-design-review-3.md) | 記録 |
+| DD-B（モジュール分割） セルフレビュー 4 | [reviews/release-1-module-design-review-4.md](./reviews/release-1-module-design-review-4.md) | 記録 |
+| DD-B（モジュール分割） セルフレビュー 5 | [reviews/release-1-module-design-review-5.md](./reviews/release-1-module-design-review-5.md) | 記録。全観点 OK |
+| DD-B（モジュール分割） セルフレビュー 6 | [reviews/release-1-module-design-review-6.md](./reviews/release-1-module-design-review-6.md) | 記録。全観点 OK |
+| DD-A（詳細設計書） セルフレビュー 1 | [reviews/release-1-detailed-design-a-review-1.md](./reviews/release-1-detailed-design-a-review-1.md) | 記録 |
+| DD-A（詳細設計書） セルフレビュー 2 | [reviews/release-1-detailed-design-a-review-2.md](./reviews/release-1-detailed-design-a-review-2.md) | 記録 |
+| DD-A（詳細設計書） セルフレビュー 3 | [reviews/release-1-detailed-design-a-review-3.md](./reviews/release-1-detailed-design-a-review-3.md) | 記録 |
+| DD-A（詳細設計書） セルフレビュー 4 | [reviews/release-1-detailed-design-a-review-4.md](./reviews/release-1-detailed-design-a-review-4.md) | 記録 |
+| DD-A（詳細設計書） セルフレビュー 5 | [reviews/release-1-detailed-design-a-review-5.md](./reviews/release-1-detailed-design-a-review-5.md) | 記録 |
+| DD-A（詳細設計書） セルフレビュー 6 | [reviews/release-1-detailed-design-a-review-6.md](./reviews/release-1-detailed-design-a-review-6.md) | 記録 |
+| DD-A（詳細設計書） セルフレビュー 7 | [reviews/release-1-detailed-design-a-review-7.md](./reviews/release-1-detailed-design-a-review-7.md) | 記録 |
+| DD-A（詳細設計書） セルフレビュー 8 | [reviews/release-1-detailed-design-a-review-8.md](./reviews/release-1-detailed-design-a-review-8.md) | 記録。全観点 OK |
+| DD-A（詳細設計書） セルフレビュー 9 | [reviews/release-1-detailed-design-a-review-9.md](./reviews/release-1-detailed-design-a-review-9.md) | 記録。全観点 OK |
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
-詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。DD-A と DD-B は承認 1.0 である。いまは DD-C 画面処理詳細の草案であり、セルフレビューは全観点 OK である。承認待ちである。プルリクエストは #66 である。実装には進まない。
+詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。DD-A（詳細設計書） と DD-B（モジュール分割） は承認 1.0 である。いまは DD-C（画面処理詳細）の草案であり、セルフレビューは全観点 OK である。承認待ちである。識別子へ論理名を括弧書きで添えた。プルリクエストは再作成する。実装には進まない。

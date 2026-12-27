@@ -18,14 +18,14 @@
 
 ## 1. 目的
 
-Release 1 の利用者入口、ブラウザとサーバの境界、メール、ファイル、運用、公開範囲を固定する。要件定義、技術選定、画面設計、データ設計、構成設計を入力とする。入力の版は第2章のとおりである。画面設計の O-13、データ設計の DO-15、構成設計の AO-13 と AO-14 は、本資料と分けた成果物で扱う。
+Release 1 の利用者入口、ブラウザとサーバの境界、メール、ファイル、運用、公開範囲を固定する。要件定義、技術選定、画面設計、データ設計、構成設計を入力とする。入力の版は第2章のとおりである。画面設計の O-13（URL、メール、xlsx の境界）、データ設計の DO-15（URL、メール、xlsx の境界）、構成設計の AO-13（URL、メール、画像、xlsx の境界） と AO-14（誰がどの URL を知ってよいか） は、本資料と分けた成果物で扱う。
 
 | 送り元 | 内容 | 本設計での扱い |
 | --- | --- | --- |
-| O-13 | 主催者 URL、参加者 URL、メール、xlsx の境界 | 利用者IF、メールIF、ファイルIF |
-| DO-15 | 主催者 URL、参加者 URL、メール、xlsx の境界 | 利用者IF、メールIF、ファイルIF |
-| AO-13 | 主催者 URL、参加者 URL、メール、画像、xlsx の境界 | 利用者IF、ブラウザ境界、メールIF、ファイルIF |
-| AO-14 | 誰がどの URL を知ってよいか | 公開境界 |
+| O-13（URL、メール、xlsx の境界） | 主催者 URL、参加者 URL、メール、xlsx の境界 | 利用者IF、メールIF、ファイルIF |
+| DO-15（URL、メール、xlsx の境界） | 主催者 URL、参加者 URL、メール、xlsx の境界 | 利用者IF、メールIF、ファイルIF |
+| AO-13（URL、メール、画像、xlsx の境界） | 主催者 URL、参加者 URL、メール、画像、xlsx の境界 | 利用者IF、ブラウザ境界、メールIF、ファイルIF |
+| AO-14（誰がどの URL を知ってよいか） | 誰がどの URL を知ってよいか | 公開境界 |
 
 ## 2. 入力
 
@@ -42,16 +42,16 @@ Release 1 の利用者入口、ブラウザとサーバの境界、メール、�
 
 | ID | 成果物 | パス |
 | --- | --- | --- |
-| E-A / C-01 / C-02 | 本資料。境界の全体図 | `docs/07-basic-design/external-if/release-1-external-if.md` |
+| E-A / C-01（設計書） / C-02（図） | 本資料。境界の全体図 | `docs/07-basic-design/external-if/release-1-external-if.md` |
 | E-B | 利用者IF一覧 | `docs/07-basic-design/external-if/release-1-external-if-user.md` |
-| E-C / C-02 | ブラウザとサーバの境界。当日の図 | `docs/07-basic-design/external-if/release-1-external-if-browser.md` |
+| E-C / C-02（図） | ブラウザとサーバの境界。当日の図 | `docs/07-basic-design/external-if/release-1-external-if-browser.md` |
 | E-D | メールIF | `docs/07-basic-design/external-if/release-1-external-if-mail.md` |
 | E-E | ファイルIF | `docs/07-basic-design/external-if/release-1-external-if-file.md` |
 | E-F | 運用IF | `docs/07-basic-design/external-if/release-1-external-if-ops.md` |
-| E-G / C-02 | 公開境界 | `docs/07-basic-design/external-if/release-1-external-if-publish.md` |
-| E-H / C-03 | 要件トレーサ | `docs/07-basic-design/external-if/release-1-external-if-trace.md` |
-| C-05 | 未決一覧 | `docs/07-basic-design/external-if/release-1-external-if-open-items.md` |
-| C-04 | セルフレビュー記録 | `docs/07-basic-design/reviews/` |
+| E-G / C-02（図） | 公開境界 | `docs/07-basic-design/external-if/release-1-external-if-publish.md` |
+| E-H / C-03（要件トレーサ） | 要件トレーサ | `docs/07-basic-design/external-if/release-1-external-if-trace.md` |
+| C-05（未決一覧） | 未決一覧 | `docs/07-basic-design/external-if/release-1-external-if-open-items.md` |
+| C-04（セルフレビュー記録） | セルフレビュー記録 | `docs/07-basic-design/reviews/` |
 
 ## 4. 境界の全体
 
@@ -72,12 +72,12 @@ flowchart LR
   CF --> Worker
 ```
 
-投影は、司会者ブラウザの S-20 を OS の複製表示で出す。投影専用の外部IFは置かない。
+投影は、司会者ブラウザの S-20（司会・投影画面） を OS の複製表示で出す。投影専用の外部IFは置かない。
 
 ## 5. 境界で守ること
 
 1. 主催者の入口と参加者の入口を分ける。主催者 URL は参加者に渡さない
-2. 会場 URL は、イベント作成のたびにメールしない。S-09 で常時出す
+2. 会場 URL は、イベント作成のたびにメールしない。S-09（イベント管理） で常時出す
 3. 参加者接続には、問題文、選択肢の文言、画像、順位を載せない
 4. 画像は主催者側だけが読む。参加者端末へは出さない
 5. 表示名と主催者のメールアドレスは個人情報として扱う。合言葉は個人情報として扱わない
