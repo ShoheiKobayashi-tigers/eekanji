@@ -44,4 +44,4 @@
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
-詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。DD-A（詳細設計書） と DD-B（モジュール分割） は承認 1.0 である。いまは DD-C（画面処理詳細）の草案であり、セルフレビューは全観点 OK である。承認待ちである。識別子へ論理名を括弧書きで添えた。プルリクエストは再作成する。実装には進まない。
+詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。DD-A（詳細設計書） と DD-B（モジュール分割） は承認 1.0 である。いまは DD-C（画面処理詳細）の草案であり、セルフレビューは全観点 OK である。承認待ちである。識別子へ論理名を括弧書きで添えた。プルリクエストは #67 である。実装には進まない。
