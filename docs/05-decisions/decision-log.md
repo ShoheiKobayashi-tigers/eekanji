@@ -49,7 +49,7 @@
 | D-043 | 2026-12-22 | 採用 | 宴会当日に起きてほしくないことは、クイズ続行不可と得点の誤り | 開発者の言葉 | `docs/01-philosophy/developer-philosophy.md` |
 | D-044 | 2026-12-22 | 採用 | 技術選定は要件実現との親和性を最優先し、学習コストは考慮しない | 開発者の言葉 | `docs/01-philosophy/developer-philosophy.md` |
 | D-045 | 2026-12-22 | 採用 | 最終リリース時までは自分で運用する。最終リリース時に今後の方針を検討する | 開発者の言葉 | `docs/02-kickoff/project-charter.md` |
-| D-046 | 2026-12-22 | 採用 | 後続リリースの未決事項（O-05、O-12、O-13、O-14、O-15、O-18）は発足時は送る | 開発者の言葉 | `docs/02-kickoff/kickoff.md` |
+| D-046 | 2026-12-22 | 採用 | 後続リリースの未決事項（O-05（後続リリース順）、O-12（広告とアフィリエイトのリリース）、O-13（宴会進行中の広告表示）、O-14（会計を置く段階）、O-15（景品発送の個人情報）、O-18（打ち合わせ期間の目安））は発足時は送る | 開発者の言葉 | `docs/02-kickoff/kickoff.md` |
 | D-047 | 2026-12-22 | 仮置き | 品質として譲れない点は未記入のまま残す | 承認回答で項目 11 は見出しのみだった | `docs/01-philosophy/developer-philosophy.md` |
 | D-048 | 2026-12-22 | 採用 | Release 1 の要件定義に着手する。最低要件は開発者が示した 1〜6 とする | 開発者の依頼 | `docs/06-requirements/release-1-requirements.md` |
 | D-049 | 2026-12-22 | 仮置き | 開発者が示した配点の例は採用せず、比較して決める | 開発者が妥当性と盛り上がりを一緒に考えたいと述べたため | `docs/06-requirements/scoring-options.md` |
@@ -84,7 +84,7 @@
 | D-078 | 2026-12-22 | 仮置き | 中間発表と結果出力は、同一回答内で食い違うため未決に戻す | xlsx 出力を付ける、中間発表時に集計する、という回答のあと、結果出力と中間発表は含めない、とあった | `docs/04-ai-log/2026-12-22/013-review-1-answers.md` |
 | D-079 | 2026-12-22 | 更新 | 中間発表は Release 1 に入れる。MVP には入れない。集計は最終結果発表と中間発表のときに行う | 開発者の言葉。D-054 と D-078 を更新した | `docs/06-requirements/release-1-requirements.md` |
 | D-080 | 2026-12-22 | 採用 | 結果の xlsx 出力は Release 1 に入れる。MVP には入れない | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
-| D-081 | 2026-12-22 | 採用 | 通信不良時の提案 P-01〜P-06 をすべて採用する | 開発者の言葉 | `docs/06-requirements/offline-and-disconnect-proposals.md` |
+| D-081 | 2026-12-22 | 採用 | 通信不良時の提案 P-01（締切前の切断後も回答できる）〜P-06（受付結果が分かる） をすべて採用する | 開発者の言葉 | `docs/06-requirements/offline-and-disconnect-proposals.md` |
 | D-082 | 2026-12-22 | 採用 | 会場投影は MVP から必須とする | 開発者の言葉 | `docs/06-requirements/release-1-requirements.md` |
 | D-083 | 2026-12-22 | 採用 | 問題の提示と順位発表は司会者画面で行う。回答者画面は 1234 の4ボタンと第N問の表示に留める | 開発者の言葉。通信負担を軽くするため | `docs/06-requirements/release-1-requirements.md` |
 | D-084 | 2026-12-22 | 仮置き | 要件定義の2次レビューを行い、承認不可とした。確認事項 Q-29〜Q-35 を開発者へ戻す | 開発者が2次レビューを依頼した。確認事項を解消したとする記載は現状と一致しなかった | `docs/06-requirements/reviews/release-1-requirements-review-2.md` |
@@ -143,12 +143,12 @@
 | D-137 | 2026-12-22 | 採用 | バックエンド言語は TypeScript とする | 開発者の言葉「1.2ともに第1候補を採用。」 | `docs/04-ai-log/2026-12-22/047-adopt-stack-and-mvp-undecided.md` |
 | D-138 | 2026-12-22 | 仮置き | 承認済み要件のあとで増えた要素について、MVP に含めるかは未決 | 開発者が、MVP に含めるかが未決な要素を出すよう依頼した | `docs/04-ai-log/2026-12-22/047-adopt-stack-and-mvp-undecided.md` |
 | D-139 | 2026-12-22 | 採用 | MVP に含めない要素も、必ず Release 1 本リリースには含める | 開発者の言葉「MVPには含めなくても必ずrelease1には含める。」 | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
-| D-140 | 2026-12-22 | 採用 | M-01〜M-03 を MVP に含める。主催者アカウント、イベント管理画面での URL 常時表示、会場 URL の毎回メール送信停止 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
-| D-141 | 2026-12-22 | 採用 | アカウント確認が終わるまで使えない | 開発者の言葉「M-04 使えない」 | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
-| D-142 | 2026-12-22 | 採用 | M-05 と M-06 は MVP に含めない。Release 1 本リリースには含める。Resend の利用者向け 95 通制限と、パスワード再設定の残枠優先 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
-| D-143 | 2026-12-22 | 採用 | M-07〜M-09 を MVP に含める。予定日、おおよそ予定参加人数、開始時刻の入力 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
-| D-144 | 2026-12-22 | 採用 | M-10 と M-11 は MVP に含めない。Release 1 本リリースには含める。開発者への上限接近メールと、アラート後の有料化 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
-| D-145 | 2026-12-22 | 採用 | M-12 を MVP に含める。各問の正解者全員を投影のみに出し、スクロールして最終的にトップ 5〜10 を表示する。細部は画面設計へ送る | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
+| D-140 | 2026-12-22 | 採用 | M-01（主催者画面）〜M-03（画面共通） を MVP に含める。主催者アカウント、イベント管理画面での URL 常時表示、会場 URL の毎回メール送信停止 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
+| D-141 | 2026-12-22 | 採用 | アカウント確認が終わるまで使えない | 開発者の言葉「M-04（Workers 受け口） 使えない」 | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
+| D-142 | 2026-12-22 | 採用 | M-05（認証） と M-06（D1 保存） は MVP に含めない。Release 1 本リリースには含める。Resend の利用者向け 95 通制限と、パスワード再設定の残枠優先 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
+| D-143 | 2026-12-22 | 採用 | M-07（会場係）〜M-09（メール） を MVP に含める。予定日、おおよそ予定参加人数、開始時刻の入力 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
+| D-144 | 2026-12-22 | 採用 | M-10（定期処理） と M-11（静的データ） は MVP に含めない。Release 1 本リリースには含める。開発者への上限接近メールと、アラート後の有料化 | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
+| D-145 | 2026-12-22 | 採用 | M-12（結果出力） を MVP に含める。各問の正解者全員を投影のみに出し、スクロールして最終的にトップ 5〜10 を表示する。細部は画面設計へ送る | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` | `docs/04-ai-log/2026-12-22/048-mvp-split-answers.md` |
 | D-146 | 2026-12-22 | 更新 | Release 1 では主催者アカウントを持つ。D-073 を更新する | 開発者の言葉「やっぱり主催者アカウント作成はrelease1にいれて」。要件と計画の版 2.0 草案へ反映した | `docs/06-requirements/release-1-requirements.md` |
 | D-147 | 2026-12-22 | 更新 | 会場 URL はイベント作成のたびにメール送信しない。主催者のメールアドレスは保存する。D-096 と D-102 を更新する | 開発者の言葉。管理画面で URL を常時見せる | `docs/06-requirements/release-1-requirements.md` |
 | D-148 | 2026-12-22 | 更新 | 公開先は Cloudflare。利用者は無料。有料化は開発者の限定的な有料化に留める。D-064 を更新する | 開発者の言葉「開発者の限定的な有料化に留めます。」 | `docs/03-release/release-plan.md` |
@@ -162,9 +162,9 @@
 | D-156 | 2026-12-22 | 採用 | 工程の中は Cursor が自立する。作業は `develop`。承認は基本設計の sub-issue ごと。画面、データ、構成、外部IFの順 | 開発者の言葉「おすすめルールで進める。」 | `docs/00-process/cursor-autonomy-rules.md` |
 | D-157 | 2026-12-22 | 採用 | 工程内自立ルールを承認する。記録は「AI駆動開発加速　方針決定」でコミットし、`develop` へプッシュする | 開発者の言葉「「AI駆動開発加速　方針決定」コミット＆プッシュ」 | `docs/00-process/cursor-autonomy-rules.md` |
 | D-158 | 2026-12-22 | 更新 | 画面設計の第一案を置く。各問ランキングは正解者全員を自動スクロールしたあと、トップ 8 を止めて表示する。のちに画面設計の承認で採用する | 開発者の言葉「自立モードスタート」。画面の細部は Cursor が第一案を出してよい | `docs/07-basic-design/screen-design/release-1-screen-design.md` |
-| D-159 | 2026-12-22 | 仮置き | 司会操作は S-20、会場投影は S-23 に分ける。S-20 にも問題提示と順位発表を出す。S-23 には操作ボタンを出さない。投影 URL は主催者ログインを求める | セルフレビュー。操作ボタンを会場に出さないため。要件の司会者画面表示は S-20 で満たす | `docs/07-basic-design/screen-design/release-1-screen-design.md` |
-| D-160 | 2026-12-22 | 仮置き | 司会者画面と会場投影を S-20 に統合する案を出す。投影向け表示では操作帯と未回答数を隠す。採用は開発者が判断する。画面設計書は判断まで草案 0.4 のまま | 開発者の言葉「司会者画面と会場投影画面を統合する案を提案します。」 | `docs/07-basic-design/screen-design/release-1-screen-unify-proposal.md` |
-| D-161 | 2026-12-22 | 採用 | 司会者画面と会場投影を S-20 に統合する。操作帯も会場に出す。当日の基本は PC 一台の複製投影とする。D-159 と D-160 の画面分割と操作帯非表示は採らない | 開発者の言葉「統合案を採用する。」「投影向け表示で操作帯も会場に出す。」「当日の基本を、一台投影にする。」 | `docs/07-basic-design/screen-design/release-1-screen-design.md` |
+| D-159 | 2026-12-22 | 仮置き | 司会操作は S-20（司会・投影画面）、会場投影は S-23（会場投影画面） に分ける。S-20（司会・投影画面） にも問題提示と順位発表を出す。S-23（会場投影画面） には操作ボタンを出さない。投影 URL は主催者ログインを求める | セルフレビュー。操作ボタンを会場に出さないため。要件の司会者画面表示は S-20（司会・投影画面） で満たす | `docs/07-basic-design/screen-design/release-1-screen-design.md` |
+| D-160 | 2026-12-22 | 仮置き | 司会者画面と会場投影を S-20（司会・投影画面） に統合する案を出す。投影向け表示では操作帯と未回答数を隠す。採用は開発者が判断する。画面設計書は判断まで草案 0.4 のまま | 開発者の言葉「司会者画面と会場投影画面を統合する案を提案します。」 | `docs/07-basic-design/screen-design/release-1-screen-unify-proposal.md` |
+| D-161 | 2026-12-22 | 採用 | 司会者画面と会場投影を S-20（司会・投影画面） に統合する。操作帯も会場に出す。当日の基本は PC 一台の複製投影とする。D-159 と D-160 の画面分割と操作帯非表示は採らない | 開発者の言葉「統合案を採用する。」「投影向け表示で操作帯も会場に出す。」「当日の基本を、一台投影にする。」 | `docs/07-basic-design/screen-design/release-1-screen-design.md` |
 | D-162 | 2026-12-22 | 採用 | 画像クイズは1問に0〜4枚の画像を付けられる。幼少期の写真から誰かを当てる型と、新郎新婦の組み合わせを当てる型に対応する。参加者端末には画像を出さない | 開発者の言葉。原文は `docs/04-ai-log/2026-12-22/060-adopt-unify-and-multi-image.md`。画面設計の承認で採用 | `docs/07-basic-design/screen-design/release-1-screen-design.md` |
 | D-163 | 2026-12-22 | 採用 | Release 1 画面設計書を承認する。版は 1.0。`main` への反映はプルリクエストで行う | 開発者の言葉「承認します。プルリクエストを作成してください。」 | `docs/07-basic-design/screen-design/release-1-screen-design.md` |
 | D-164 | 2026-12-23 | 更新 | 基本設計の各 sub-issue で作る成果物を、着手前に固定する案を出す。のちに採用する | 開発者の言葉。原文は `docs/04-ai-log/2026-12-23/062-basic-design-deliverables.md` | `docs/07-basic-design/release-1-basic-design-deliverables.md` |
@@ -183,14 +183,16 @@
 | D-177 | 2026-12-25 | 採用 | 構成設計の承認は `main` に入った。外部IF設計へ進む。詳細設計には、外部IF設計の承認まで進まない | 開発者の言葉「プルリクを承認しました。外部IF設計に着手してください。」 | `docs/07-basic-design/external-if/` |
 | D-178 | 2026-12-25 | 採用 | 外部IF設計を承認する。版は 1.0。`main` への反映はプルリクエストで行う。詳細設計は、承認内容が `main` に入ってから始める | 開発者の言葉「承認。プルリクエスト作成」 | `docs/07-basic-design/external-if/release-1-external-if.md` |
 | D-179 | 2026-12-25 | 採用 | 外部IF設計の承認はプルリクエスト #41 で `main` に入った。基本設計の sub-issue #30〜#33 を更新して閉じる。親 Issue #14 は閉じない。詳細設計には進まない | 開発者の言葉「sub-issueを更新。」 | GitHub Issue #30〜#33 |
-| D-180 | 2026-12-25 | 仮置き | 全体レビューの BR-02 と BR-03 は、要件を正として基本設計を直す。BR-01 は終了ボタンと終了日時を再確認する。重さ中は修正案だけを足す | 開発者の言葉。原文は `docs/04-ai-log/2026-12-25/084-review-fixes-and-proposals.md` | `docs/07-basic-design/reviews/release-1-basic-design-review-1.md` |
+| D-180 | 2026-12-25 | 仮置き | 全体レビューの BR-02（見本締切後の正解表示） と BR-03（同着時のボーナス） は、要件を正として基本設計を直す。BR-01（終了ボタンを出す時点） は終了ボタンと終了日時を再確認する。重さ中は修正案だけを足す | 開発者の言葉。原文は `docs/04-ai-log/2026-12-25/084-review-fixes-and-proposals.md` | `docs/07-basic-design/reviews/release-1-basic-design-review-1.md` |
 | D-181 | 2026-12-25 | 採用 | 終了ボタンは、最終結果を出したあとだけ表示する。終了日時は、終了ボタンを押した時刻のままとする。D-094、D-101、D-103 の表示時点を更新する | 開発者の言葉。画面設計と構成設計を正とし、要件を直す。原文は `docs/04-ai-log/2026-12-25/085-review-adopt-and-rereview.md` | `docs/06-requirements/release-1-requirements.md` |
-| D-182 | 2026-12-25 | 採用 | 全体レビューの重さ中 BR-04〜BR-16 の修正案を採用する。重さ軽 BR-17〜BR-22 も直す。見本問題の参加者画面は「見本」と出す。参加者の切断後は、つなぎ直すか再入室する | 開発者の言葉。中の修正案を採用。軽は直してよい | `docs/07-basic-design/reviews/release-1-basic-design-review-1.md` |
+| D-182 | 2026-12-25 | 採用 | 全体レビューの重さ中 BR-04（0問会場のチュートリアル）〜BR-16（エラー処理とエラー記録） の修正案を採用する。重さ軽 BR-17（問題の削除と並べ替え）〜BR-22（送り済み未決の残置） も直す。見本問題の参加者画面は「見本」と出す。参加者の切断後は、つなぎ直すか再入室する | 開発者の言葉。中の修正案を採用。軽は直してよい | `docs/07-basic-design/reviews/release-1-basic-design-review-1.md` |
 | D-183 | 2026-12-25 | 採用 | 全体レビュー後の要件と基本設計を再承認する。要件は版 3.1、画面とデータは版 2.1、構成と外部IFは版 1.1、技術選定は版 1.1、成果物リストは版 1.3。`main` への反映はプルリクエストで行う。詳細設計は着手指示を待つ。親 Issue #14 は閉じない | 開発者の言葉「承認。プルリクエスト作成。」 | `docs/07-basic-design/reviews/release-1-basic-design-review-7.md` |
 | D-184 | 2026-12-25 | 採用 | 基本設計の承認はプルリクエスト #42 で `main` に入った。親 Issue #14 を閉じる。詳細設計は着手指示を待つ | 開発者の言葉「mainブランチに移動。基本設計の親issueを閉じる。」 | GitHub Issue #14 |
 | D-185 | 2026-12-25 | 採用 | 詳細設計へ移る。成果物一覧 DES-008 を草案で置く。成果物ごとの sub-issue は #43〜#61。親は #15。各成果物の本文は着手指示を待つ | 開発者の言葉「コミット＆プッシュ完了。詳細設計に移る。成果物一覧を作成し、成果物ごとにsub-issueを作成。」 | `docs/08-detailed-design/release-1-detailed-design-deliverables.md` |
 | D-186 | 2026-12-25 | 採用 | 自立ルールを基本設計時と詳細設計時で分けて残す。大枠は同じ。詳細設計のセルフレビューは、重が出るまで止めず、中と軽は推奨案を採用し、全観点 OK まで回す。各レビュー修正の完了ごとにコミットし、プッシュする。観点をクリアしたらプルリクエストを作る | 開発者の言葉。原文は `docs/04-ai-log/2026-12-25/089-split-autonomy-rules.md` | `docs/00-process/cursor-autonomy-rules-detailed-design.md` |
 | D-187 | 2026-12-26 | 採用 | 詳細設計時の自立ルールを承認する。版は 1.0。成果物一覧 DES-008 は草案のまま残す。`main` への反映はプルリクエストで行う。詳細設計の本文は着手指示を待つ | 開発者の言葉「ルール承認。プルリク作成までやって」 | `docs/00-process/cursor-autonomy-rules-detailed-design.md` |
 | D-188 | 2026-12-26 | 採用 | 詳細設計の成果物一覧 DES-008 を承認する。版は 1.0。`main` への反映はプルリクエストで行う。詳細設計の本文は着手指示を待つ | 開発者の言葉「成果物一覧承認。プルリク。」 | `docs/08-detailed-design/release-1-detailed-design-deliverables.md` |
-| D-189 | 2026-12-26 | 採用 | 詳細設計の本文へ進む。最初の成果物は DD-A 詳細設計書とする | 開発者の言葉「マージしました。詳細設計に進んでください。」 | `docs/08-detailed-design/release-1-detailed-design.md` |
-| D-190 | 2026-12-26 | 採用 | DD-A 詳細設計書を承認する。版は 1.0。次の成果物は DD-B モジュール分割とする | 開発者の言葉「承認してマージしました。次の成果物作成に進んでください。」 | `docs/08-detailed-design/release-1-detailed-design.md` |
+| D-189 | 2026-12-26 | 採用 | 詳細設計の本文へ進む。最初の成果物は DD-A（詳細設計書）とする | 開発者の言葉「マージしました。詳細設計に進んでください。」 | `docs/08-detailed-design/release-1-detailed-design.md` |
+| D-190 | 2026-12-26 | 採用 | DD-A（詳細設計書）を承認する。版は 1.0。次の成果物は DD-B（モジュール分割）とする | 開発者の言葉「承認してマージしました。次の成果物作成に進んでください。」 | `docs/08-detailed-design/release-1-detailed-design.md` |
+| D-191 | 2026-12-27 | 採用 | DD-B（モジュール分割）を承認する。版は 1.0。次の成果物は DD-C（画面処理詳細）とする | 開発者の言葉「プルリクを承認しマージしました。次工程に進んで構いません。」 | `docs/08-detailed-design/module/release-1-module-design.md` |
+| D-192 | 2026-12-27 | 採用 | 識別子の直後に論理名を括弧書きで添える。これまでの公式文書も同じ書き方へ直す。承認済みの意味と版は変えない。AI ログの原文は残す | 開発者の言葉。原文は `docs/04-ai-log/2026-12-27/002-pr-66-closed-read-comment.md` と `docs/04-ai-log/2026-12-27/003-rewrite-ids-with-logical-names.md` | `docs/00-process/documentation-policy.md` |

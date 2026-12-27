@@ -112,6 +112,9 @@
 | 002 | 2026-12-26 | 詳細設計の成果物一覧承認とプルリクエスト作成 | [002-detailed-design-deliverables-approval.md](./2026-12-26/002-detailed-design-deliverables-approval.md) |
 | 003 | 2026-12-26 | 詳細設計の着手 | [003-detailed-design-start.md](./2026-12-26/003-detailed-design-start.md) |
 | 004 | 2026-12-26 | DD-A 承認と次の成果物着手 | [004-detailed-design-a-approval.md](./2026-12-26/004-detailed-design-a-approval.md) |
+| 001 | 2026-12-27 | DD-B 承認と次の成果物着手 | [001-detailed-design-b-approval.md](./2026-12-27/001-detailed-design-b-approval.md) |
+| 002 | 2026-12-27 | プルリクエスト #66 のクローズとコメント確認 | [002-pr-66-closed-read-comment.md](./2026-12-27/002-pr-66-closed-read-comment.md) |
+| 003 | 2026-12-27 | 識別子への論理名追記とプルリクエスト再作成 | [003-rewrite-ids-with-logical-names.md](./2026-12-27/003-rewrite-ids-with-logical-names.md) |
 
 ## 書き方
 

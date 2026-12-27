@@ -49,10 +49,10 @@ sub-issue を開発者が承認したら、その内容を `develop` から `mai
 
 | 順 | Issue | 呼び方 | 成果物 |
 | --- | --- | --- | --- |
-| 1 | [#30 画面設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/30) | 外部設計 | DES-004 の S-A〜S-I と共通 C-01〜C-05 |
-| 2 | [#31 データ設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/31) | DB設計 | DES-004 の D-A〜D-I と共通 C-01〜C-05 |
-| 3 | [#32 構成設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/32) | 内部設計 | DES-004 の A-A〜A-J と共通 C-01〜C-05 |
-| 4 | [#33 外部IF設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/33) | 外部IF | DES-004 の E-A〜E-H と共通 C-01〜C-05 |
+| 1 | [#30 画面設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/30) | 外部設計 | DES-004 の S-A（画面設計書）〜S-I（要件トレーサ） と共通 C-01（設計書）〜C-05（未決一覧） |
+| 2 | [#31 データ設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/31) | DB設計 | DES-004 の D-A〜D-I と共通 C-01（設計書）〜C-05（未決一覧） |
+| 3 | [#32 構成設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/32) | 内部設計 | DES-004 の A-A〜A-J と共通 C-01（設計書）〜C-05（未決一覧） |
+| 4 | [#33 外部IF設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/33) | 外部IF | DES-004 の E-A〜E-H と共通 C-01（設計書）〜C-05（未決一覧） |
 
 承認は、この sub-issue ごとに挟む。
 
