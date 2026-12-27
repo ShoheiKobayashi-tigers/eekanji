@@ -21,6 +21,7 @@
 | DD-C セルフレビュー 1 | [reviews/release-1-screen-processing-review-1.md](./reviews/release-1-screen-processing-review-1.md) | 記録 |
 | DD-C セルフレビュー 2 | [reviews/release-1-screen-processing-review-2.md](./reviews/release-1-screen-processing-review-2.md) | 記録 |
 | DD-C セルフレビュー 3 | [reviews/release-1-screen-processing-review-3.md](./reviews/release-1-screen-processing-review-3.md) | 記録 |
+| DD-C セルフレビュー 4 | [reviews/release-1-screen-processing-review-4.md](./reviews/release-1-screen-processing-review-4.md) | 記録 |
 | DD-B セルフレビュー 1 | [reviews/release-1-module-design-review-1.md](./reviews/release-1-module-design-review-1.md) | 記録 |
 | DD-B セルフレビュー 2 | [reviews/release-1-module-design-review-2.md](./reviews/release-1-module-design-review-2.md) | 記録 |
 | DD-B セルフレビュー 3 | [reviews/release-1-module-design-review-3.md](./reviews/release-1-module-design-review-3.md) | 記録 |
