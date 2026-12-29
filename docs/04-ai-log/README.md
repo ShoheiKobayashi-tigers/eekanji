@@ -116,6 +116,8 @@
 | 002 | 2026-12-27 | プルリクエスト #66 のクローズとコメント確認 | [002-pr-66-closed-read-comment.md](./2026-12-27/002-pr-66-closed-read-comment.md) |
 | 003 | 2026-12-27 | 識別子への論理名追記とプルリクエスト再作成 | [003-rewrite-ids-with-logical-names.md](./2026-12-27/003-rewrite-ids-with-logical-names.md) |
 | 001 | 2026-12-28 | プルリクエスト #67 の承認 | [001-pr-67-approval.md](./2026-12-28/001-pr-67-approval.md) |
+| 001 | 2026-12-29 | DD-C 承認のマージと DD-D 着手 | [001-detailed-design-d-start.md](./2026-12-29/001-detailed-design-d-start.md) |
+| 002 | 2026-12-29 | DD-D 草案のプルリクエスト | [002-detailed-design-d-pr.md](./2026-12-29/002-detailed-design-d-pr.md) |
 
 ## 書き方
 

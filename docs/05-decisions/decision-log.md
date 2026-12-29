@@ -197,3 +197,4 @@
 | D-191 | 2026-12-27 | 採用 | DD-B（モジュール分割）を承認する。版は 1.0。次の成果物は DD-C（画面処理詳細）とする | 開発者の言葉「プルリクを承認しマージしました。次工程に進んで構いません。」 | `docs/08-detailed-design/module/release-1-module-design.md` |
 | D-192 | 2026-12-27 | 採用 | 識別子の直後に論理名を括弧書きで添える。これまでの公式文書も同じ書き方へ直す。承認済みの意味と版は変えない。AI ログの原文は残す | 開発者の言葉。原文は `docs/04-ai-log/2026-12-27/002-pr-66-closed-read-comment.md` と `docs/04-ai-log/2026-12-27/003-rewrite-ids-with-logical-names.md` | `docs/00-process/documentation-policy.md` |
 | D-193 | 2026-12-28 | 採用 | DD-C（画面処理詳細）を承認する。版は 1.0。次の成果物は DD-D（HTTP API 仕様）とする。着手は開発者の指示を待つ | 開発者の言葉「プルリクエストを承認しました。」原文は `docs/04-ai-log/2026-12-28/001-pr-67-approval.md` | `docs/08-detailed-design/screen/release-1-screen-processing.md` |
+| D-194 | 2026-12-29 | 採用 | DD-C（画面処理詳細）の承認記録はプルリクエスト #68 で `main` に入った。DD-D（HTTP API 仕様）に着手する | 開発者の言葉「mainにマージしました。DD-Dに着手してください。」原文は `docs/04-ai-log/2026-12-29/001-detailed-design-d-start.md` | `docs/08-detailed-design/api/release-1-http-api.md` |
