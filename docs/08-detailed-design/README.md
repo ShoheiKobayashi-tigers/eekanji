@@ -19,8 +19,9 @@
 | Release 1 モジュール分割 | [module/release-1-module-design.md](./module/release-1-module-design.md) | 承認 1.0 |
 | Release 1 画面処理詳細 | [screen/release-1-screen-processing.md](./screen/release-1-screen-processing.md) | 承認 1.0 |
 | Release 1 HTTP API 仕様 | [api/release-1-http-api.md](./api/release-1-http-api.md) | 承認 1.0 |
-| Release 1 WebSocket 電文仕様 | [api/release-1-websocket.md](./api/release-1-websocket.md) | 草案 0.2 |
+| Release 1 WebSocket 電文仕様 | [api/release-1-websocket.md](./api/release-1-websocket.md) | 草案 0.3 |
 | DD-E（WebSocket 電文仕様） セルフレビュー 1 | [reviews/release-1-websocket-review-1.md](./reviews/release-1-websocket-review-1.md) | 記録 |
+| DD-E（WebSocket 電文仕様） セルフレビュー 2 | [reviews/release-1-websocket-review-2.md](./reviews/release-1-websocket-review-2.md) | 記録 |
 | DD-D（HTTP API 仕様） セルフレビュー 1 | [reviews/release-1-http-api-review-1.md](./reviews/release-1-http-api-review-1.md) | 記録 |
 | DD-D（HTTP API 仕様） セルフレビュー 2 | [reviews/release-1-http-api-review-2.md](./reviews/release-1-http-api-review-2.md) | 記録 |
 | DD-D（HTTP API 仕様） セルフレビュー 3 | [reviews/release-1-http-api-review-3.md](./reviews/release-1-http-api-review-3.md) | 記録 |
