@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-021 |
-| 版 | 0.4 |
+| 版 | 0.5 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-30 |
 | 更新日 | 2026-12-30 |
@@ -67,7 +67,7 @@ EO-07（遅延送信の拾い方） を本資料で確定する。本リリー�
 
 ```sql
 CREATE TABLE pending_mails (
-  host_id TEXT NOT NULL,
+  host_id TEXT NOT NULL REFERENCES hosts (host_id),
   kind TEXT NOT NULL,
   requested_at TEXT NOT NULL,
   PRIMARY KEY (host_id, kind)
@@ -76,7 +76,7 @@ CREATE TABLE pending_mails (
 
 | 列名 | 論理名 | 型 | 必須 | キー | 意味 |
 | --- | --- | --- | --- | --- | --- |
-| `host_id` | 主催者識別子 | `TEXT` | 必須 | 主キーの一部 | どの主催者か |
+| `host_id` | 主催者識別子 | `TEXT` | 必須 | 主キーの一部。外部キー | どの主催者か |
 | `kind` | 種類 | `TEXT` | 必須 | 主キーの一部 | `confirm` または `reset` |
 | `requested_at` | 依頼日時 | `TEXT` | 必須 | - | 送り待ちにした時刻 |
 
