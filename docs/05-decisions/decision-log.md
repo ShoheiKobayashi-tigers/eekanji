@@ -202,3 +202,4 @@
 | D-196 | 2026-12-29 | 採用 | DD-D（HTTP API 仕様）の承認記録はプルリクエスト #70 で `main` に入った。DD-E（WebSocket 電文仕様）に着手する | 開発者の言葉「承認しました。次工程に着手してください。」原文は `docs/04-ai-log/2026-12-29/004-detailed-design-e-start.md` | `docs/08-detailed-design/api/release-1-websocket.md` |
 | D-197 | 2026-12-29 | 採用 | DD-E（WebSocket 電文仕様）を承認する。版は 1.0。次の成果物は DD-F（物理データ設計）とする。着手は開発者の指示を待つ | 開発者の言葉「#71を承認しクローズしました。」原文は `docs/04-ai-log/2026-12-29/006-pr-71-approval.md` | `docs/08-detailed-design/api/release-1-websocket.md` |
 | D-198 | 2026-12-29 | 採用 | DD-E（WebSocket 電文仕様）の承認記録はプルリクエスト #72 で `main` に入った。DD-F（物理データ設計）に着手する | 開発者の言葉「プルリクエストを承認しました。DD-Fに進んでください。」原文は `docs/04-ai-log/2026-12-29/007-detailed-design-f-start.md` | `docs/08-detailed-design/data/release-1-physical-data.md` |
+| D-199 | 2026-12-29 | 採用 | DD-F（物理データ設計） には、DDL に加えてテーブル定義を表の形で残す | 開発者のプルリクエスト #73 コメント。原文は `docs/04-ai-log/2026-12-29/009-pr-73-comment.md` | `docs/08-detailed-design/data/release-1-physical-data.md` |
