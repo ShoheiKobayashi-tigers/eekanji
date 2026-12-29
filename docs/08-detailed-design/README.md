@@ -18,11 +18,12 @@
 | Release 1 詳細設計書 | [release-1-detailed-design.md](./release-1-detailed-design.md) | 承認 1.0 |
 | Release 1 モジュール分割 | [module/release-1-module-design.md](./module/release-1-module-design.md) | 承認 1.0 |
 | Release 1 画面処理詳細 | [screen/release-1-screen-processing.md](./screen/release-1-screen-processing.md) | 承認 1.0 |
-| Release 1 HTTP API 仕様 | [api/release-1-http-api.md](./api/release-1-http-api.md) | 草案 0.5 |
+| Release 1 HTTP API 仕様 | [api/release-1-http-api.md](./api/release-1-http-api.md) | 草案 0.6 |
 | DD-D（HTTP API 仕様） セルフレビュー 1 | [reviews/release-1-http-api-review-1.md](./reviews/release-1-http-api-review-1.md) | 記録 |
 | DD-D（HTTP API 仕様） セルフレビュー 2 | [reviews/release-1-http-api-review-2.md](./reviews/release-1-http-api-review-2.md) | 記録 |
 | DD-D（HTTP API 仕様） セルフレビュー 3 | [reviews/release-1-http-api-review-3.md](./reviews/release-1-http-api-review-3.md) | 記録 |
 | DD-D（HTTP API 仕様） セルフレビュー 4 | [reviews/release-1-http-api-review-4.md](./reviews/release-1-http-api-review-4.md) | 記録 |
+| DD-D（HTTP API 仕様） セルフレビュー 5 | [reviews/release-1-http-api-review-5.md](./reviews/release-1-http-api-review-5.md) | 記録 |
 | DD-C（画面処理詳細） セルフレビュー 1 | [reviews/release-1-screen-processing-review-1.md](./reviews/release-1-screen-processing-review-1.md) | 記録 |
 | DD-C（画面処理詳細） セルフレビュー 2 | [reviews/release-1-screen-processing-review-2.md](./reviews/release-1-screen-processing-review-2.md) | 記録 |
 | DD-C（画面処理詳細） セルフレビュー 3 | [reviews/release-1-screen-processing-review-3.md](./reviews/release-1-screen-processing-review-3.md) | 記録 |
@@ -49,4 +50,4 @@
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
-詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。DD-A（詳細設計書）、DD-B（モジュール分割）、DD-C（画面処理詳細） は承認 1.0 である。いまは DD-D（HTTP API 仕様）の草案である。セルフレビュー 4 の修正まで入っている。実装には進まない。
+詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。DD-A（詳細設計書）、DD-B（モジュール分割）、DD-C（画面処理詳細） は承認 1.0 である。いまは DD-D（HTTP API 仕様）の草案である。セルフレビュー 5 の修正まで入っている。実装には進まない。

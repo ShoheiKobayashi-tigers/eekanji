@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-012 |
-| 版 | 0.5 |
+| 版 | 0.6 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
 | 更新日 | 2026-12-29 |
@@ -54,7 +54,7 @@
 | 日時 | `scheduledDate` は `YYYY-MM-DD`、`startTime` は `HH:MM` とする。どちらも日本時間 |
 | 失敗理由 | 応答の `reason` に、画面へ出す日本語を入れる。最終の言い回しは見た目判断で変えてよい |
 | ログイン状態 | 主催者の操作は、ログイン済みであることを確かめる。持ち方は DD-H（認証とログイン状態） |
-| 未確認ログイン | 未確認でもログイン状態は作る。会場作成、一覧、進行、終了後の読み出しは 403 とする |
+| 未確認ログイン | 未確認でもログイン状態は作る。会場作成、一覧、問題編集、進行、終了後の読み出しは 403 とする |
 | 確認済み | 確認が終わるまで、会場作成と進行の HTTP は受けない |
 | 持ち主 | ログインしていても、持ち主でない会場は受けない。無い会場も、主催者向けでは 403 とする |
 | 道筋 | 第一案である。具体的な文字列は DD-N（URL と公開） で確定する |
@@ -106,8 +106,8 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 | H-11 | イベント管理の読み出し | `GET /api/host/{hostId}` | S-09（イベント管理） | 必要。確認済み。持ち主 |
 | H-12 | 問題の追加 | `POST /api/host/{hostId}/questions` | S-10（問題編集） | 必要。確認済み。持ち主。本番開始前 |
 | H-13 | 問題の更新 | `PUT /api/host/{hostId}/questions/{n}` | S-10（問題編集） | 必要。確認済み。持ち主。本番開始前 |
-| H-14 | 例の閲覧 | `GET /api/samples` | S-11（例の閲覧） | 必要。確認済み。本リリース |
-| H-15 | テンプレート一覧 | `GET /api/templates` | S-12（テンプレート選択） | 必要。確認済み。本リリース |
+| H-14 | 例の閲覧 | `GET /api/host/{hostId}/samples` | S-11（例の閲覧） | 必要。確認済み。持ち主。本番開始前。本リリース |
+| H-15 | テンプレート一覧 | `GET /api/host/{hostId}/templates` | S-12（テンプレート選択） | 必要。確認済み。持ち主。本番開始前。本リリース |
 | H-16 | テンプレート投入 | `POST /api/host/{hostId}/templates` | S-12（テンプレート選択） | 必要。確認済み。持ち主。本番開始前。本リリース |
 | H-17 | 進行の最初の読み出し | `GET /api/host/{hostId}/progress` | S-20（司会・投影画面） | 必要。確認済み。持ち主。会場終了前 |
 | H-18 | 画像の読み出し | `GET /api/host/{hostId}/images/{question}/{index}` | S-10（問題編集）、S-20（司会・投影画面） | 必要。確認済み。持ち主 |
@@ -127,7 +127,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 | 要求 | `email`、`password`、`passwordConfirm` | すべて必須 |
 | 成功 201 | `email`、`mailSent`、`mailDelayed` | 成功時。`mailDelayed` は本リリース |
 
-成功したら、未確認のログイン状態を作る。画面は S-03（確認待ち） へ進む。持ち方は DD-H（認証とログイン状態） とする。D1 への保存が成功したあとにメール送信が失敗しても、201 を返す。アカウントは残す。作成失敗としてはやり直させない。メールアドレスが既にあるときは 409 とし、`reason` は「このメールアドレスは使えません」とする。登録済みかどうかは言い切らない。パスワード不一致は 400 とし、「パスワードが一致しません」とする。パスワード規則は DD-H（認証とログイン状態） を正とする。本リリースで利用者向け送信が止まっているときは、201 のまま `mailDelayed` を真とする。画面は「2〜3 日以内に送ります」と出す。
+成功したら、未確認のログイン状態を作る。画面は S-03（確認待ち） へ進む。持ち方は DD-H（認証とログイン状態） とする。D1 への保存が成功したあとにメール送信が失敗しても、201 を返す。アカウントは残す。作成失敗としてはやり直させない。メールアドレスが既にあるときは 409 とし、`reason` は「このメールアドレスは使えません」とする。登録済みかどうかは言い切らない。パスワード不一致は 400 とし、「パスワードが一致しません」とする。パスワード規則は DD-H（認証とログイン状態） を正とする。本リリースで利用者向け送信が止まっているときは、201 のまま `mailSent` を偽、`mailDelayed` を真とする。画面は「2〜3 日以内に送ります」と出す。
 
 ### 6.2 H-02 確認リンク
 
@@ -135,7 +135,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 
 ### 6.3 H-03 確認メールの再送
 
-要求本文にメールアドレスは求めない。未確認のログイン状態で、その主催者として再送する。成功 200。成功時は `mailSent` と、本リリースでは `mailDelayed` を返す。本リリースで送信停止中は、その場では送らず、`mailDelayed` を真とする。画面は「2〜3 日以内に送ります」と出す。ログインが無いときは 401 とする。確認済みなら 409 とする。失敗時は理由を返す。
+要求本文にメールアドレスは求めない。未確認のログイン状態で、その主催者として再送する。成功 200。成功時は `mailSent` と、本リリースでは `mailDelayed` を返す。本リリースで送信停止中は、その場では送らず、`mailSent` を偽、`mailDelayed` を真とする。画面は「2〜3 日以内に送ります」と出す。ログインが無いときは 401 とする。確認済みなら 409 とする。失敗時は理由を返す。
 
 ### 6.4 H-04 ログイン
 
@@ -174,7 +174,7 @@ H-07 の要求はトークンとする。成功したら S-06（パスワード�
 
 ### 6.10 H-11 イベント管理の読み出し
 
-成功 200。`hostId`、`joinId`、`passphrase`、`eventName`、`scheduledDate`、`startTime`、`expectedAttendance`、`questions`、`questionCount`、`status` を返す。`status` は H-09 と同じ値とする。終了後1週間以内も 200 とし、`status` は `endedWithinWeek` とする。画面は識別子から URL を組み立てる。URL の文字列は DD-N（URL と公開） とする。`questions` の各件は `number`、`type`、`text` とする。画像本体は含めない。持ち主でないとき、または会場が無いときは 403 とし、「この会場は開けません」とする。1週間を過ぎたときは 410 とし、「1週間を過ぎた会場は開けません」とする。
+成功 200。`hostId`、`joinId`、`passphrase`、`eventName`、`scheduledDate`、`startTime`、`expectedAttendance`、`showIntermediate`、`showTutorial`、`questions`、`questionCount`、`status` を返す。`status` は H-09 と同じ値とする。終了後1週間以内も 200 とし、`status` は `endedWithinWeek` とする。本リリースでは `showIntermediate` と `showTutorial` を返す。MVP ではどちらも偽とする。画面は識別子から URL を組み立てる。URL の文字列は DD-N（URL と公開） とする。`questions` の各件は `number`、`type`、`text` とする。画像本体は含めない。持ち主でないとき、または会場が無いときは 403 とし、「この会場は開けません」とする。1週間を過ぎたときは 410 とし、「1週間を過ぎた会場は開けません」とする。
 
 ### 6.11 H-12 問題の追加 / H-13 問題の更新 / H-22 問題1件の読み出し
 
@@ -184,11 +184,11 @@ H-12 と H-13 の要求は、`type`、`text`、`choices`、`correct`、画像、
 
 ### 6.12 H-14 例の閲覧 / H-15 テンプレート一覧 / H-16 テンプレート投入
 
-本リリースのみ。H-14 と H-15 は静的データを返す。会場へは書かない。H-14 の成功 200 は `samples` とする。各件は `type`、`text`、`choices`、`correct`、`images` とする。`images` の各件は静的データの場所とする。例の画像は H-18 の対象外とする。H-15 の成功 200 は `templates` とする。各件は `templateId` と `name` とする。H-16 の要求は `templateId` とする。成功 200。成功時は `numbers` に、入れた問題番号の一覧を返す。問題番号は、その時点の登録順の続きとする。入れた問題は、そのあと H-13 で編集できる。画像があるときは、R2 と会場係が揃うまで成功を返さない。本番開始後は 409 とし、「本番開始後は使えません」とする。
+本リリースのみ。H-14 と H-15 は静的データを返す。会場へは書かない。持ち主でないとき、または会場が無いときは 403 とする。本番開始後は 409 とし、「本番開始後は使えません」とする。H-14 の成功 200 は `samples` とする。各件は `type`、`text`、`choices`、`correct`、`images` とする。`images` の各件は `src` とし、静的データの場所とする。例の画像は H-18 の対象外とする。H-15 の成功 200 は `templates` とする。各件は `templateId` と `name` とする。H-16 の要求は `templateId` とする。成功 200。成功時は `numbers` に、入れた問題番号の一覧を返す。問題番号は、その時点の登録順の続きとする。入れた問題は、そのあと H-13 で編集できる。画像があるときは、R2 と会場係が揃うまで成功を返さない。本番開始後は 409 とし、「本番開始後は使えません」とする。
 
 ### 6.13 H-17 進行の最初の読み出し
 
-S-20（司会・投影画面） の開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`images` の各件は `index` と `caption` とする。`questionRankings` と `overallRankings` の各件は `rank`、`displayName`、`score` とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
+S-20（司会・投影画面） の開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。MVP では `showIntermediate` と `showTutorial` を偽とする。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`questionOpen`、`sampleOpen`、`minigameOpen`、`minigameWaiting` では `question` を返す。会場問題の `images` の各件は `index` と `caption` とする。見本出題中の `images` の各件は `src` とし、静的データの場所とする。`questionRankings` の各件は `rank`、`displayName`、`score` とし、`score` はその問題の得点とする。`overallRankings` の各件は `rank`、`displayName`、`score` とし、`score` は合計点とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
 
 `progress` の第一案は次のとおり。
 
@@ -229,7 +229,7 @@ URL で会場が分かる場合も、合言葉を確かめる。合言葉違い�
 
 ### 6.17 H-21 会場終了後の読み出し
 
-成功 200。`ended`、`retainUntil`、本リリースでは `xlsx` を返す。`retainUntil` は日本時間。本リリースの `xlsx` は、帳票 DES-003-X の3シートに必要な値とする。`xlsx.summary` の各件は `rank`、`displayName`、`totalScore`、`correctCount` とする。`xlsx.questions` の各件は `number`、`type`、`text`、`choices`、`correct`、`progress`、`imageCount` とする。`xlsx.questions[].progress` は `asked` または `skipped` とする。`xlsx.answers` の各件は `number`、`displayName`、`choice`、`result`、`correctOrder`、`score` とする。`result` は `correct`、`incorrect`、`unanswered` とする。未回答の `choice` と、不正解・未回答の `correctOrder` は空とする。スキップした問題は `xlsx.answers` に行を作らない。各問得点と合計点は、四捨五入前の値とする。表示と xlsx の丸めは画面が行う。含めないものは、主催者のメールアドレス、合言葉、画像本体、見本問題とその回答・得点とする。xlsx の生成場所は DD-L（ファイル処理詳細） とする。第一候補はブラウザ側である。1週間を過ぎたときは 410 とし、「保存期間を過ぎたため、この会場は開けません」とする。会場終了前は 409 とする。
+成功 200。`ended`、`retainUntil`、本リリースでは `xlsx` を返す。`retainUntil` は日本時間の `YYYY-MM-DD` とする。本リリースの `xlsx` は、帳票 DES-003-X の3シートに必要な値とする。`xlsx.summary` の各件は `rank`、`displayName`、`totalScore`、`correctCount` とする。`xlsx.questions` の各件は `number`、`type`、`text`、`choices`、`correct`、`progress`、`imageCount` とする。`xlsx.questions[].progress` は `asked` または `skipped` とする。`xlsx.answers` の各件は `number`、`displayName`、`choice`、`result`、`correctOrder`、`score` とする。`result` は `correct`、`incorrect`、`unanswered` とする。未回答の `choice` と、不正解・未回答の `correctOrder` は空とする。スキップした問題は `xlsx.answers` に行を作らない。各問得点と合計点は、四捨五入前の値とする。表示と xlsx の丸めは画面が行う。含めないものは、主催者のメールアドレス、合言葉、画像本体、見本問題とその回答・得点とする。xlsx の生成場所は DD-L（ファイル処理詳細） とする。第一候補はブラウザ側である。1週間を過ぎたときは 410 とし、「保存期間を過ぎたため、この会場は開けません」とする。会場終了前は 409 とする。
 
 ## 7. 図
 
