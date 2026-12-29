@@ -26,6 +26,7 @@
 | DD-D（HTTP API 仕様） セルフレビュー 5 | [reviews/release-1-http-api-review-5.md](./reviews/release-1-http-api-review-5.md) | 記録 |
 | DD-D（HTTP API 仕様） セルフレビュー 6 | [reviews/release-1-http-api-review-6.md](./reviews/release-1-http-api-review-6.md) | 記録 |
 | DD-D（HTTP API 仕様） セルフレビュー 7 | [reviews/release-1-http-api-review-7.md](./reviews/release-1-http-api-review-7.md) | 記録 |
+| DD-D（HTTP API 仕様） セルフレビュー 8 | [reviews/release-1-http-api-review-8.md](./reviews/release-1-http-api-review-8.md) | 記録。全観点 OK |
 | DD-C（画面処理詳細） セルフレビュー 1 | [reviews/release-1-screen-processing-review-1.md](./reviews/release-1-screen-processing-review-1.md) | 記録 |
 | DD-C（画面処理詳細） セルフレビュー 2 | [reviews/release-1-screen-processing-review-2.md](./reviews/release-1-screen-processing-review-2.md) | 記録 |
 | DD-C（画面処理詳細） セルフレビュー 3 | [reviews/release-1-screen-processing-review-3.md](./reviews/release-1-screen-processing-review-3.md) | 記録 |
@@ -52,4 +53,4 @@
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
-詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。DD-A（詳細設計書）、DD-B（モジュール分割）、DD-C（画面処理詳細） は承認 1.0 である。いまは DD-D（HTTP API 仕様）の草案である。セルフレビュー 7 の修正まで入っている。実装には進まない。
+詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。DD-A（詳細設計書）、DD-B（モジュール分割）、DD-C（画面処理詳細） は承認 1.0 である。いまは DD-D（HTTP API 仕様）の草案である。セルフレビュー 8 で全観点 OK である。承認待ち。実装には進まない。
