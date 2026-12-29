@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-014 |
-| 版 | 0.3 |
+| 版 | 0.4 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
 | 更新日 | 2026-12-29 |
@@ -56,7 +56,7 @@ D1 と会場 Durable Object の保存は、どちらも SQLite とする。第�
 | 参加者入口識別子 | 第一案は推測しにくい 22 文字以上の URL 安全な文字列。全体で一意 |
 | 合言葉 | 空白除去後の文字列をそのまま持つ。大文字小文字も、全角半角も区別する |
 | 表示名 | 空白除去後の文字列をそのまま持つ。大文字小文字も、全角半角も区別する |
-| メールアドレス | 空白除去後、比べるときは大文字小文字を区別しない。保存は入力のままとしてよい。一意は小文字化した値で守る |
+| メールアドレス | 空白除去後、比べるときは大文字小文字を区別しない。保存は入力のままとしてよい。一意は小文字化した値で守る。第一案は、全体を小文字にする |
 | 問題番号 | 会場内の登録順。1 から始める |
 | 画像の並び | 1 から始める |
 
@@ -141,6 +141,8 @@ DO-16（合言葉の一意の実装） を本資料で確定する。削除前�
 
 `status` の第一案は、準備中なら `preparing`、進行中なら `inProgress`、終了後1週間以内なら `endedWithinWeek` とする。DD-D（HTTP API 仕様） の H-09（イベント一覧） と同じ値とする。「終了」は持たない。一覧は、`delete_at` を過ぎた行を含めない。定期処理の前でも出さない。過ぎた行は定期処理で消す。H-21（会場終了後の読み出し） の `retainUntil` は、`delete_at` の日本時間の日付とする。
 
+開始時に D1 の `status` を `inProgress` にする。終了時に `endedWithinWeek` にし、`ended_at` と `delete_at` を入れる。`delete_at` は終了の1週間後とする。
+
 MVP では `show_intermediate` と `show_tutorial` を `0` とする。
 
 ### 5.4 運用記録
@@ -179,7 +181,11 @@ CREATE TABLE progress (
 );
 ```
 
-`progress` の値は、DD-D（HTTP API 仕様） の H-17（進行の最初の読み出し） と同じとする。作成直後は `beforeStart` とする。問題を追加したときと、テンプレートを入れたときに `question_count` を更新する。状態の遷移の細部は DD-G（状態遷移） とする。
+`progress` の値は、DD-D（HTTP API 仕様） の H-17（進行の最初の読み出し） と同じとする。作成直後は `beforeStart` とする。`question_count` は `0`。`tutorial_finished` と `final_shown` は `0`。中間発表とチュートリアルの有無は、会場索引と同じ値とする。問題を追加したときと、テンプレートを入れたときに `question_count` を更新する。状態の遷移の細部は DD-G（状態遷移） とする。
+
+H-17（進行の最初の読み出し） の `participantCount` は参加者の件数とする。`unansweredCount` は、その時点の参加者数から、いまの問題の回答数を引く。保存はしない。
+
+Hibernation の添付は役割と表示名だけとする。進行と回答の正は会場の保存とする。細部は DD-E（WebSocket 電文仕様） とする。
 
 ### 6.2 問題
 
@@ -202,7 +208,7 @@ CREATE TABLE questions (
 );
 ```
 
-`type` の第一案は `choice`、`image`、`minigame` とする。MVP は `choice` と `image` とする。4択と画像の `correct` は 1〜4 とする。ミニゲームの `correct` は、司会者が入れるまで空でよい。問題追加時は `skipped` と `cutoff` を `0` とする。Release 1 では、問題の削除と並べ替えは持たない。追加の問題番号は、その会場の登録順の次とする。
+`type` の第一案は `choice`、`image`、`minigame` とする。MVP は `choice` と `image` とする。4択と画像の `correct` は 1〜4 とし、追加時必須とする。ミニゲームの4人分の名前も追加時必須とする。ミニゲームの `correct` は、司会者が入れるまで空でよい。問題追加時は `skipped` と `cutoff` を `0` とする。Release 1 では、問題の削除と並べ替えは持たない。追加の問題番号は、その会場の登録順の次とする。スキップした問題は、回答行も得点も作らない。ミニゲームは、司会者が正解を入れるまで得点を確定しない。
 
 見本問題は会場の登録問題に含めない。本リリースの静的データとする。持ち方は DD-N（URL と公開） とする。
 
@@ -218,9 +224,9 @@ CREATE TABLE question_images (
 );
 ```
 
-`image_index` は 1〜4 とする。R2 のキーの第一案は `venues/{venueId}/questions/{number}/{index}` とする。拡張子は形式に合わせる。公開 URL にはしない。本体の読み出しは DD-L（ファイル処理詳細） とする。見本の画像は静的データとし、この表の対象外とする。
+`image_index` は 1〜4 とする。R2 のキーの第一案は `venues/{venueId}/questions/{number}/{index}` とする。拡張子は形式に合わせる。公開 URL にはしない。本体の読み出しは DD-L（ファイル処理詳細） とする。見本の画像は静的データとし、この表の対象外とする。見出しは2枚以上のとき任意とする。1枚のときは持たなくてよい。
 
-画像の更新では、残す画像の並びを 1 から振り直し、新しい画像をそのあとに続ける。合計は4枚までとする。並びを振り直したときは、R2 のキーも新しい並びに合わせる。
+画像の更新では、残す画像の相対順を保ち、1 から振り直し、新しい画像をそのあとに続ける。合計は4枚までとする。並びを振り直したときは、R2 のキーも新しい並びに合わせる。
 
 ### 6.4 参加者
 
@@ -256,7 +262,7 @@ CREATE TABLE totals (
 );
 ```
 
-本番の `question_key` は問題番号の文字列とする。見本は `sample` とする。未回答は行を作らない。一度きりは主キーで守る。`result` は締切後に `correct` または `incorrect` とする。正解のとき `correct_order` を持つ。同着は同じ値とする。`score` と `total_score` は四捨五入前の値とする。第一案は十進の文字列とする。`REAL` にはしない。書き方は、四捨五入前の十進を、末尾の余分な 0 を付けずに書く。整数なら小数点を付けない。和も同じ書き方とする。見本の得点は `totals` に足さない。押下時刻の型と同着判定は DD-I（得点確定の実装） とする。上の時刻の `TEXT` は第一案である。
+本番の `question_key` は、その会場の問題番号の文字列とする。見本は `sample` とする。未回答は行を作らない。一度きりは主キーで守る。締切前の `result` と `score` は空でよい。締切後は必須とする。`result` は締切後に `correct` または `incorrect` とする。不正解は `score` を `0` とする。正解のとき `correct_order` を持つ。同着は同じ値とする。`score` と `total_score` は四捨五入前の値とする。第一案は十進の文字列とする。`REAL` にはしない。書き方は、四捨五入前の十進を、末尾の余分な 0 を付けずに書く。整数なら小数点を付けない。和も同じ書き方とする。見本の得点は `totals` に足さない。押下時刻の型と同着判定は DD-I（得点確定の実装） とする。上の時刻の `TEXT` は第一案である。
 
 参加時に `totals` を `0` で作る。締切後、中間発表、最終結果のときに、見本を除く各問得点の和で更新する。開始後に入った人も、参加時に `0` とする。
 
@@ -270,10 +276,18 @@ M-08（画像保存） が本体を持つ。キーは第6.3節とする。参加
 
 第一案は次のとおり。
 
+```sql
+CREATE TABLE schema_migrations (
+  version INTEGER PRIMARY KEY,
+  applied_at TEXT NOT NULL
+);
+```
+
 1. D1 は、番号付きの SQL を順に当てる。最初の番号で第5章の表を作る
-2. 会場 Durable Object は、保存にスキーマ版を持つ。起動時に、足りない表を足す
-3. 適用済みの番号は戻さない。列の意味を変えるときは、新しい番号を足す
-4. 実装前の草案段階では、まだデータベースを作らない
+2. D1 の適用済み番号は、第一案として表 `schema_migrations` に持つ
+3. 会場 Durable Object は、保存にスキーマ版を持つ。第一案はキー `schema_version` とする。起動時に、足りない表を足す
+4. 適用済みの番号は戻さない。列の意味を変えるときは、新しい番号を足す
+5. 実装前の草案段階では、まだデータベースを作らない
 
 作成と削除が途中で失敗したときの取り消しは DD-O（障害時の実装） とする。残りは定期処理で拾う。細部は DD-M（定期処理と運用詳細） とする。
 
@@ -293,6 +307,9 @@ erDiagram
   VENUE_DO ||--o{ PARTICIPANTS : joins
   PARTICIPANTS ||--o{ ANSWERS : submits
   PARTICIPANTS ||--o| TOTALS : has
+  MAIL_DAYS {
+    string japan_date
+  }
   HOSTS {
     string host_id
   }
@@ -304,7 +321,7 @@ erDiagram
   }
 ```
 
-D1 の `VENUES`（会場索引） は一覧と索引である。当日の正は会場 Durable Object である。`HOSTS` は主催者、`HOST_SESSIONS` はログイン状態、`CONFIRM_TOKENS` は確認、`RESET_TOKENS` は再設定、`PROGRESS` は進行、`QUESTIONS` は問題、`QUESTION_IMAGES` は画像の場所、`R2_OBJECT` は画像本体、`PARTICIPANTS` は参加者、`ANSWERS` は回答、`TOTALS` は合計点である。
+D1 の `VENUES`（会場索引） は一覧と索引である。当日の正は会場 Durable Object である。`HOSTS` は主催者、`HOST_SESSIONS` はログイン状態、`CONFIRM_TOKENS` は確認、`RESET_TOKENS` は再設定、`MAIL_DAYS` は運用記録、`PROGRESS` は進行、`QUESTIONS` は問題、`QUESTION_IMAGES` は画像の場所、`R2_OBJECT` は画像本体、`PARTICIPANTS` は参加者、`ANSWERS` は回答、`TOTALS` は合計点である。
 
 ```mermaid
 flowchart LR
