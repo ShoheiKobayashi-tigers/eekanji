@@ -118,6 +118,7 @@
 | 001 | 2026-12-28 | プルリクエスト #67 の承認 | [001-pr-67-approval.md](./2026-12-28/001-pr-67-approval.md) |
 | 001 | 2026-12-29 | DD-C 承認のマージと DD-D 着手 | [001-detailed-design-d-start.md](./2026-12-29/001-detailed-design-d-start.md) |
 | 002 | 2026-12-29 | DD-D 草案のプルリクエスト | [002-detailed-design-d-pr.md](./2026-12-29/002-detailed-design-d-pr.md) |
+| 003 | 2026-12-29 | プルリクエスト #69 の承認 | [003-pr-69-approval.md](./2026-12-29/003-pr-69-approval.md) |
 
 ## 書き方
 
