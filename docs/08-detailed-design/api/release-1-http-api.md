@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-012 |
-| 版 | 0.6 |
+| 版 | 0.7 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
 | 更新日 | 2026-12-29 |
@@ -184,11 +184,11 @@ H-12 と H-13 の要求は、`type`、`text`、`choices`、`correct`、画像、
 
 ### 6.12 H-14 例の閲覧 / H-15 テンプレート一覧 / H-16 テンプレート投入
 
-本リリースのみ。H-14 と H-15 は静的データを返す。会場へは書かない。持ち主でないとき、または会場が無いときは 403 とする。本番開始後は 409 とし、「本番開始後は使えません」とする。H-14 の成功 200 は `samples` とする。各件は `type`、`text`、`choices`、`correct`、`images` とする。`images` の各件は `src` とし、静的データの場所とする。例の画像は H-18 の対象外とする。H-15 の成功 200 は `templates` とする。各件は `templateId` と `name` とする。H-16 の要求は `templateId` とする。成功 200。成功時は `numbers` に、入れた問題番号の一覧を返す。問題番号は、その時点の登録順の続きとする。入れた問題は、そのあと H-13 で編集できる。画像があるときは、R2 と会場係が揃うまで成功を返さない。本番開始後は 409 とし、「本番開始後は使えません」とする。
+本リリースのみ。H-14 と H-15 は静的データを返す。会場へは書かない。持ち主でないとき、または会場が無いときは 403 とする。本番開始後は 409 とし、「本番開始後は使えません」とする。H-14 の成功 200 は `samples` とする。各件は `type`、`text`、`choices`、`correct`、`images` とする。`images` の各件は `src` とし、静的データの場所とする。例の画像は H-18 の対象外とする。H-15 の成功 200 は `templates` とする。各件は `templateId` と `name` とする。H-16 の要求は `templateId` とする。成功 200。成功時は `numbers` に、入れた問題番号の一覧を返す。問題番号は、その時点の登録順の続きとする。無い `templateId` は 404 とする。入れた問題は、そのあと H-13 で編集できる。画像があるときは、R2 と会場係が揃うまで成功を返さない。本番開始後は 409 とし、「本番開始後は使えません」とする。
 
 ### 6.13 H-17 進行の最初の読み出し
 
-S-20（司会・投影画面） の開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。MVP では `showIntermediate` と `showTutorial` を偽とする。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`questionOpen`、`sampleOpen`、`minigameOpen`、`minigameWaiting` では `question` を返す。会場問題の `images` の各件は `index` と `caption` とする。見本出題中の `images` の各件は `src` とし、静的データの場所とする。`questionRankings` の各件は `rank`、`displayName`、`score` とし、`score` はその問題の得点とする。`overallRankings` の各件は `rank`、`displayName`、`score` とし、`score` は合計点とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
+S-20（司会・投影画面） を最初に開くときと、開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。MVP では `showIntermediate` と `showTutorial` を偽とする。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`questionOpen`、`sampleOpen`、`minigameOpen`、`minigameWaiting` では `question` を返す。会場問題の `images` の各件は `index` と `caption` とする。見本出題中の `images` の各件は `src` とし、静的データの場所とする。`questionRankings` の各件は `rank`、`displayName`、`score` とし、`score` はその問題の得点とする。`overallRankings` の各件は `rank`、`displayName`、`score` とし、`score` は合計点とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
 
 `progress` の第一案は次のとおり。
 
@@ -225,11 +225,11 @@ URL で会場が分かる場合も、合言葉を確かめる。合言葉違い�
 
 ### 6.16 H-20 再入室
 
-要求は `passphrase` と `displayName` とする。組が会場にあれば 200。成功時は `displayName` を返す。回答と得点は残す。組が無いとき、または会場が無いときは 403 とし、「参加できません。合言葉と表示名を確かめてください」とする。会場終了後は 410 とする。成功後に S-22（参加者回答） が WebSocket でつながる。
+要求は `passphrase` と `displayName` とする。組が会場にあれば 200。成功時は `displayName` を返す。回答と得点は残す。組が無いとき、または会場が無いときは 403 とし、「参加できません。合言葉と表示名を確かめてください」とする。会場終了後は 410 とし、「この会場は終了しました」とする。成功後に S-22（参加者回答） が WebSocket でつながる。
 
 ### 6.17 H-21 会場終了後の読み出し
 
-成功 200。`ended`、`retainUntil`、本リリースでは `xlsx` を返す。`retainUntil` は日本時間の `YYYY-MM-DD` とする。本リリースの `xlsx` は、帳票 DES-003-X の3シートに必要な値とする。`xlsx.summary` の各件は `rank`、`displayName`、`totalScore`、`correctCount` とする。`xlsx.questions` の各件は `number`、`type`、`text`、`choices`、`correct`、`progress`、`imageCount` とする。`xlsx.questions[].progress` は `asked` または `skipped` とする。`xlsx.answers` の各件は `number`、`displayName`、`choice`、`result`、`correctOrder`、`score` とする。`result` は `correct`、`incorrect`、`unanswered` とする。未回答の `choice` と、不正解・未回答の `correctOrder` は空とする。スキップした問題は `xlsx.answers` に行を作らない。各問得点と合計点は、四捨五入前の値とする。表示と xlsx の丸めは画面が行う。含めないものは、主催者のメールアドレス、合言葉、画像本体、見本問題とその回答・得点とする。xlsx の生成場所は DD-L（ファイル処理詳細） とする。第一候補はブラウザ側である。1週間を過ぎたときは 410 とし、「保存期間を過ぎたため、この会場は開けません」とする。会場終了前は 409 とする。
+成功 200。`ended`、`retainUntil`、本リリースでは `xlsx` を返す。成功時の `ended` は真とする。`retainUntil` は日本時間の `YYYY-MM-DD` とする。本リリースの `xlsx` は、帳票 DES-003-X の3シートに必要な値とする。`xlsx.summary` の各件は `rank`、`displayName`、`totalScore`、`correctCount` とする。`xlsx.questions` の各件は `number`、`type`、`text`、`choices`、`correct`、`progress`、`imageCount` とする。`xlsx.questions[].progress` は `asked` または `skipped` とする。`xlsx.answers` の各件は `number`、`displayName`、`choice`、`result`、`correctOrder`、`score` とする。`result` は `correct`、`incorrect`、`unanswered` とする。未回答の `choice` と、不正解・未回答の `correctOrder` は空とする。スキップした問題は `xlsx.answers` に行を作らない。各問得点と合計点は、四捨五入前の値とする。表示と xlsx の丸めは画面が行う。含めないものは、主催者のメールアドレス、合言葉、画像本体、見本問題とその回答・得点とする。xlsx の生成場所は DD-L（ファイル処理詳細） とする。第一候補はブラウザ側である。1週間を過ぎたときは 410 とし、「保存期間を過ぎたため、この会場は開けません」とする。会場終了前は 409 とする。
 
 ## 7. 図
 
@@ -298,6 +298,8 @@ MVP でも、H-01〜H-13、H-17〜H-22 を持つ。MVP では H-14〜H-16、送�
 | メール送信失敗時も残す | 第6.1節、第6.6節 |
 | 比べ方と未確認ログイン | 第3章、第6.1節、第6.3節、第6.4節 |
 | 合計は四捨五入前の値を足す | 第6.13節、第6.17節 |
+| 一覧の状態 | 第6.8節、第6.10節 |
+| チュートリアルと中間発表の有無 | 第6.9節、第6.10節、第6.13節 |
 
 ## 10. 未決
 
