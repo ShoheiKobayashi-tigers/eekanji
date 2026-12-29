@@ -121,6 +121,7 @@
 | 003 | 2026-12-29 | プルリクエスト #69 の承認 | [003-pr-69-approval.md](./2026-12-29/003-pr-69-approval.md) |
 | 004 | 2026-12-29 | DD-D 承認のマージと DD-E 着手 | [004-detailed-design-e-start.md](./2026-12-29/004-detailed-design-e-start.md) |
 | 005 | 2026-12-29 | DD-E 草案のプルリクエスト | [005-detailed-design-e-pr.md](./2026-12-29/005-detailed-design-e-pr.md) |
+| 006 | 2026-12-29 | プルリクエスト #71 の承認 | [006-pr-71-approval.md](./2026-12-29/006-pr-71-approval.md) |
 
 ## 書き方
 
