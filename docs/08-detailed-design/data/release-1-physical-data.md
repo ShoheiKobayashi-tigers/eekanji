@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-014 |
-| 版 | 0.1 |
+| 版 | 0.2 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
 | 更新日 | 2026-12-29 |
@@ -44,14 +44,14 @@
 
 ## 3. 共通
 
-D1 と会場 Durable Object の保存は、どちらも SQLite とする。文字コードは UTF-8 とする。真偽は `INTEGER` の `0` と `1` とする。日時のうち、予定日は日本時間の `YYYY-MM-DD`、開始時刻は日本時間の `HH:MM` とする。終了日時、削除予定、参加日時、回答の時刻は、持ち方を後続成果物へ送るもの以外は、日本時間として読める文字列とする。第一案は `YYYY-MM-DDTHH:MM:SS+09:00` とする。押下時刻とサーバ到着時刻の持ち方は DD-I（得点確定の実装） とする。
+D1 と会場 Durable Object の保存は、どちらも SQLite とする。第一案は、接続のたびに外部キーを有効にする。文字コードは UTF-8 とする。真偽は `INTEGER` の `0` と `1` とする。日時のうち、予定日は日本時間の `YYYY-MM-DD`、開始時刻は日本時間の `HH:MM` とする。終了日時、削除予定、参加日時、回答の時刻は、持ち方を後続成果物へ送るもの以外は、日本時間として読める文字列とする。第一案は `YYYY-MM-DDTHH:MM:SS+09:00` とする。押下時刻とサーバ到着時刻の持ち方は DD-I（得点確定の実装） とする。
 
 表名、列名、識別子の文字種は第一案である。意味は変えない。
 
 | 項目 | 扱い |
 | --- | --- |
 | 主催者識別子 | 第一案は UUID。D1 の主キー |
-| 会場識別子 | 第一案は UUID。D1 の主キー。Durable Object の名前にも使う |
+| 会場識別子 | 第一案は UUID。D1 の主キー。会場 Durable Object の名前にも使う |
 | 主催者用識別子 | 第一案は推測しにくい 22 文字以上の URL 安全な文字列。全体で一意 |
 | 参加者入口識別子 | 第一案は推測しにくい 22 文字以上の URL 安全な文字列。全体で一意 |
 | 合言葉 | 空白除去後の文字列をそのまま持つ。大文字小文字も、全角半角も区別する |
@@ -92,33 +92,33 @@ CREATE TABLE hosts (
 ```sql
 CREATE TABLE confirm_tokens (
   token_hash TEXT PRIMARY KEY,
-  host_id TEXT NOT NULL,
+  host_id TEXT NOT NULL REFERENCES hosts (host_id),
   expires_at TEXT NOT NULL,
   used INTEGER NOT NULL
 );
 
 CREATE TABLE reset_tokens (
   token_hash TEXT PRIMARY KEY,
-  host_id TEXT NOT NULL,
+  host_id TEXT NOT NULL REFERENCES hosts (host_id),
   expires_at TEXT NOT NULL,
   used INTEGER NOT NULL
 );
 
 CREATE TABLE host_sessions (
   session_id TEXT PRIMARY KEY,
-  host_id TEXT NOT NULL,
+  host_id TEXT NOT NULL REFERENCES hosts (host_id),
   expires_at TEXT NOT NULL
 );
 ```
 
-トークンは照合値だけを持つ。期限とログイン状態の持ち方は DD-H（認証とログイン状態） とする。索引は `host_id` に置く。
+トークンは照合値だけを持つ。期限とログイン状態の持ち方は DD-H（認証とログイン状態） とする。索引は `host_id` に置く。第一案は、D1 で外部キーを使う。主催者を消す操作は Release 1 では持たない。
 
 ### 5.3 会場索引
 
 ```sql
 CREATE TABLE venues (
   venue_id TEXT PRIMARY KEY,
-  host_id TEXT NOT NULL,
+  host_id TEXT NOT NULL REFERENCES hosts (host_id),
   event_name TEXT NOT NULL,
   passphrase TEXT NOT NULL UNIQUE,
   scheduled_date TEXT NOT NULL,
@@ -139,7 +139,7 @@ CREATE INDEX venues_delete_at ON venues (delete_at);
 
 DO-16（合言葉の一意の実装） を本資料で確定する。削除前の会場が行として残っているあいだ、`passphrase` の UNIQUE で一意とする。1週間後に行を消したあと、同じ合言葉を使える。比べ方は第3章と同じとする。
 
-`status` の第一案は、準備中なら `preparing`、進行中なら `inProgress`、終了後1週間以内なら `endedWithinWeek` とする。DD-D（HTTP API 仕様） の H-09（イベント一覧） と同じ値とする。「終了」は持たない。一覧は、終了後1週間を過ぎた会場を含めない。過ぎた行は定期処理で消す。
+`status` の第一案は、準備中なら `preparing`、進行中なら `inProgress`、終了後1週間以内なら `endedWithinWeek` とする。DD-D（HTTP API 仕様） の H-09（イベント一覧） と同じ値とする。「終了」は持たない。一覧は、`delete_at` を過ぎた行を含めない。定期処理の前でも出さない。過ぎた行は定期処理で消す。
 
 MVP では `show_intermediate` と `show_tutorial` を `0` とする。
 
@@ -155,11 +155,11 @@ CREATE TABLE mail_days (
 );
 ```
 
-対象日は日本時間とする。日付が変わったあとの扱いは DD-M（定期処理と運用詳細） とする。MVP ではこの表を使わなくてよい。
+対象日は日本時間とする。日付が変わったあとの扱いは DD-M（定期処理と運用詳細） とする。MVP ではこの表を作らなくてよい。
 
 ## 6. 会場 Durable Object
 
-M-07（会場係） が、会場ごとに1つの Durable Object を持つ。中の保存は SQLite とする。他会場の状態は持たない。主催者のメールアドレスは持たない。画像本体は持たない。
+M-07（会場係） が、会場ごとに1つの Durable Object を持つ。名前は会場識別子とする。中の保存は SQLite とする。他会場の状態は持たない。主催者のメールアドレスは持たない。画像本体は持たない。第一案は、会場内 SQLite でも外部キーを使う。
 
 ### 6.1 進行
 
@@ -210,7 +210,7 @@ CREATE TABLE questions (
 
 ```sql
 CREATE TABLE question_images (
-  question_number INTEGER NOT NULL,
+  question_number INTEGER NOT NULL REFERENCES questions (number),
   image_index INTEGER NOT NULL,
   caption TEXT,
   r2_key TEXT NOT NULL UNIQUE,
@@ -219,6 +219,8 @@ CREATE TABLE question_images (
 ```
 
 `image_index` は 1〜4 とする。R2 のキーの第一案は `venues/{venueId}/questions/{number}/{index}` とする。拡張子は形式に合わせる。公開 URL にはしない。本体の読み出しは DD-L（ファイル処理詳細） とする。見本の画像は静的データとし、この表の対象外とする。
+
+画像の更新では、残す画像の並びを 1 から振り直し、新しい画像をそのあとに続ける。合計は4枚までとする。並びを振り直したときは、R2 のキーも新しい並びに合わせる。
 
 ### 6.4 参加者
 
@@ -236,25 +238,27 @@ CREATE TABLE participants (
 
 ```sql
 CREATE TABLE answers (
-  display_name TEXT NOT NULL,
+  display_name TEXT NOT NULL REFERENCES participants (display_name),
   question_key TEXT NOT NULL,
   choice INTEGER NOT NULL,
   pressed_at TEXT NOT NULL,
   arrived_at TEXT NOT NULL,
   result TEXT,
   correct_order INTEGER,
-  score REAL,
+  score TEXT,
   is_sample INTEGER NOT NULL,
   PRIMARY KEY (display_name, question_key)
 );
 
 CREATE TABLE totals (
-  display_name TEXT PRIMARY KEY,
-  total_score REAL NOT NULL
+  display_name TEXT PRIMARY KEY REFERENCES participants (display_name),
+  total_score TEXT NOT NULL
 );
 ```
 
-本番の `question_key` は問題番号の文字列とする。見本は `sample` とする。未回答は行を作らない。一度きりは主キーで守る。`result` は締切後に `correct` または `incorrect` とする。正解のとき `correct_order` を持つ。同着は同じ値とする。`score` と `total_score` は四捨五入前の値とする。見本の得点は `totals` に足さない。押下時刻の型と同着判定は DD-I（得点確定の実装） とする。上の `TEXT` は第一案である。
+本番の `question_key` は問題番号の文字列とする。見本は `sample` とする。未回答は行を作らない。一度きりは主キーで守る。`result` は締切後に `correct` または `incorrect` とする。正解のとき `correct_order` を持つ。同着は同じ値とする。`score` と `total_score` は四捨五入前の値とする。第一案は十進の文字列とする。`REAL` にはしない。見本の得点は `totals` に足さない。押下時刻の型と同着判定は DD-I（得点確定の実装） とする。上の時刻の `TEXT` は第一案である。
+
+参加時に `totals` を `0` で作る。締切後、中間発表、最終結果のときに、見本を除く各問得点の和で更新する。開始後に入った人も、参加時に `0` とする。
 
 順位、未回答数、正解数は列として持たない。
 
@@ -289,9 +293,18 @@ erDiagram
   VENUE_DO ||--o{ PARTICIPANTS : joins
   PARTICIPANTS ||--o{ ANSWERS : submits
   PARTICIPANTS ||--o| TOTALS : has
+  HOSTS {
+    string host_id
+  }
+  VENUES {
+    string venue_id
+  }
+  VENUE_DO {
+    string venue_id
+  }
 ```
 
-D1 の `VENUES` は一覧と索引である。当日の正は会場 Durable Object である。
+D1 の `VENUES`（会場索引） は一覧と索引である。当日の正は会場 Durable Object である。`HOSTS` は主催者、`HOST_SESSIONS` はログイン状態、`CONFIRM_TOKENS` は確認、`RESET_TOKENS` は再設定、`PROGRESS` は進行、`QUESTIONS` は問題、`QUESTION_IMAGES` は画像の場所、`R2_OBJECT` は画像本体、`PARTICIPANTS` は参加者、`ANSWERS` は回答、`TOTALS` は合計点である。
 
 ```mermaid
 flowchart LR
@@ -303,7 +316,7 @@ flowchart LR
 
 ## 10. MVP と本リリースの差
 
-MVP でも、主催者、会場索引、問題、画像の場所、参加者、回答、進行、得点を持つ。MVP では、見本回答、ミニゲームの列、スキップ、運用記録を使わなくてよい。表と列は、Release 1 として最初から持ってよい。MVP では本リリース専用の値を偽または空とする。
+MVP でも、主催者、会場索引、問題、画像の場所、参加者、回答、進行、得点を持つ。MVP では、見本回答、ミニゲームの列、スキップ、運用記録を使わなくてよい。会場内の表と列は、Release 1 として最初から持ってよい。MVP では本リリース専用の値を偽または空とする。運用記録の表は、MVP では作らなくてよい。
 
 ## 11. 要件との対応
 
