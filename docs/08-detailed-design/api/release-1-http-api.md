@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-012 |
-| 版 | 0.4 |
+| 版 | 0.5 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
 | 更新日 | 2026-12-29 |
@@ -97,7 +97,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 | H-02 | 確認リンク | `GET /api/confirm` | 確認後 S-04（ログイン） | 不要。トークンが要る |
 | H-03 | 確認メールの再送 | `POST /api/confirm/resend` | S-03（確認待ち） | 未確認のログイン状態が要る。持ち方は DD-H（認証とログイン状態） |
 | H-04 | ログイン | `POST /api/login` | S-04（ログイン） | 不要 |
-| H-05 | ログアウト | `POST /api/logout` | S-07（イベント一覧） | 必要 |
+| H-05 | ログアウト | `POST /api/logout` | S-07（イベント一覧）、S-03（確認待ち） からログイン画面へ戻るとき | 必要 |
 | H-06 | 再設定依頼 | `POST /api/reset` | S-05（パスワード再設定依頼） | 不要 |
 | H-07 | 再設定リンク | `GET /api/reset/open` | S-06（パスワード再設定） | 不要。トークンが要る |
 | H-08 | パスワード再設定 | `POST /api/reset/complete` | S-06（パスワード再設定） | 不要。トークンが要る |
@@ -148,7 +148,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 
 ### 6.5 H-05 ログアウト
 
-ログイン状態を消す。成功 204。そのあと画面は S-01（主催者トップ） へ戻る。
+ログイン状態を消す。成功 204。S-07（イベント一覧） からのときは、そのあと画面は S-01（主催者トップ） へ戻る。S-03（確認待ち） からログイン画面へ戻るときも、H-05 を呼ぶ。
 
 ### 6.6 H-06 再設定依頼
 
@@ -160,7 +160,7 @@ H-07 の要求はトークンとする。成功したら S-06（パスワード�
 
 ### 6.8 H-09 イベント一覧
 
-成功 200。`events` を返す。0件なら空の配列とする。ログイン中の主催者の会場だけを返す。終了後1週間を過ぎた会場は含めない。各件は `hostId`、`eventName`、`scheduledDate`、`startTime`、`status` とする。`status` は `preparing`、`inProgress`、`endedWithinWeek` とする。画面の文言は準備中、進行中、終了後1週間以内とする。「終了」は使わない。未確認なら 403 とし、「確認が終わるまで使えません」とする。
+成功 200。`events` を返す。0件なら空の配列とする。ログイン中の主催者の会場だけを返す。終了後1週間を過ぎた会場は含めない。各件は `hostId`、`eventName`、`scheduledDate`、`startTime`、`status` とする。`status` は、開始前なら `preparing`、開始後で終了前なら `inProgress`、終了後1週間以内なら `endedWithinWeek` とする。画面の文言は準備中、進行中、終了後1週間以内とする。「終了」は使わない。未確認なら 403 とし、「確認が終わるまで使えません」とする。
 
 ### 6.9 H-10 会場作成
 
@@ -174,7 +174,7 @@ H-07 の要求はトークンとする。成功したら S-06（パスワード�
 
 ### 6.10 H-11 イベント管理の読み出し
 
-成功 200。`hostId`、`joinId`、`passphrase`、`eventName`、`scheduledDate`、`startTime`、`expectedAttendance`、`questions`、`questionCount`、`status` を返す。`status` は H-09 と同じ値とする。画面は識別子から URL を組み立てる。URL の文字列は DD-N（URL と公開） とする。`questions` の各件は `number`、`type`、`text` とする。画像本体は含めない。持ち主でないとき、または会場が無いときは 403 とし、「この会場は開けません」とする。1週間を過ぎたときは 410 とし、「1週間を過ぎた会場は開けません」とする。
+成功 200。`hostId`、`joinId`、`passphrase`、`eventName`、`scheduledDate`、`startTime`、`expectedAttendance`、`questions`、`questionCount`、`status` を返す。`status` は H-09 と同じ値とする。終了後1週間以内も 200 とし、`status` は `endedWithinWeek` とする。画面は識別子から URL を組み立てる。URL の文字列は DD-N（URL と公開） とする。`questions` の各件は `number`、`type`、`text` とする。画像本体は含めない。持ち主でないとき、または会場が無いときは 403 とし、「この会場は開けません」とする。1週間を過ぎたときは 410 とし、「1週間を過ぎた会場は開けません」とする。
 
 ### 6.11 H-12 問題の追加 / H-13 問題の更新 / H-22 問題1件の読み出し
 
@@ -184,11 +184,31 @@ H-12 と H-13 の要求は、`type`、`text`、`choices`、`correct`、画像、
 
 ### 6.12 H-14 例の閲覧 / H-15 テンプレート一覧 / H-16 テンプレート投入
 
-本リリースのみ。H-14 と H-15 は静的データを返す。会場へは書かない。H-14 の成功 200 は `samples` とする。各件は、種別、問題文、選択肢、正解、画像の有無とする。H-15 の成功 200 は `templates` とする。各件は `templateId` と `name` とする。H-16 の要求は `templateId` とする。成功 200。成功時は `numbers` に、入れた問題番号の一覧を返す。問題番号は、その時点の登録順の続きとする。入れた問題は、そのあと H-13 で編集できる。画像があるときは、R2 と会場係が揃うまで成功を返さない。本番開始後は 409 とし、「本番開始後は使えません」とする。
+本リリースのみ。H-14 と H-15 は静的データを返す。会場へは書かない。H-14 の成功 200 は `samples` とする。各件は `type`、`text`、`choices`、`correct`、`images` とする。`images` の各件は静的データの場所とする。例の画像は H-18 の対象外とする。H-15 の成功 200 は `templates` とする。各件は `templateId` と `name` とする。H-16 の要求は `templateId` とする。成功 200。成功時は `numbers` に、入れた問題番号の一覧を返す。問題番号は、その時点の登録順の続きとする。入れた問題は、そのあと H-13 で編集できる。画像があるときは、R2 と会場係が揃うまで成功を返さない。本番開始後は 409 とし、「本番開始後は使えません」とする。
 
 ### 6.13 H-17 進行の最初の読み出し
 
-S-20（司会・投影画面） の開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、いま出してよい問題、画像の場所、締切後なら正解と `rankings` を返す。`progress` は、DD-C（画面処理詳細） 第6.11節の状態名を返す。`rankings` の各件は `rank`、`displayName`、`score` とする。締切後の各問得点と合計点は、四捨五入前の値とする。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
+S-20（司会・投影画面） の開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`images` の各件は `index` と `caption` とする。`questionRankings` と `overallRankings` の各件は `rank`、`displayName`、`score` とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
+
+`progress` の第一案は次のとおり。
+
+| `progress` | DD-C（画面処理詳細） の状態 |
+| --- | --- |
+| `beforeStart` | 開始前 |
+| `tutorialIntro` | チュートリアル説明 |
+| `sampleOpen` | 見本出題中 |
+| `sampleRanking` | 見本ランキング |
+| `sampleRankingDone` | 見本ランキング後 |
+| `beforeQuestion` | 出題前 |
+| `intermediate` | 中間発表中 |
+| `questionOpen` | 出題中 |
+| `minigameOpen` | ミニゲーム出題中 |
+| `minigameWaiting` | ミニゲーム正解待ち |
+| `questionRanking` | 各問ランキング |
+| `beforeFinal` | 最終結果前 |
+| `afterFinal` | 最終結果後 |
+
+MVP では `tutorialIntro`、`sampleOpen`、`sampleRanking`、`sampleRankingDone`、`intermediate`、`minigameOpen`、`minigameWaiting` を返さない。
 
 ### 6.14 H-18 画像の読み出し
 
@@ -209,7 +229,7 @@ URL で会場が分かる場合も、合言葉を確かめる。合言葉違い�
 
 ### 6.17 H-21 会場終了後の読み出し
 
-成功 200。`ended`、`retainUntil`、本リリースでは `xlsx` を返す。`retainUntil` は日本時間。本リリースの `xlsx` は、帳票 DES-003-X の3シートに必要な値とする。全体集計は順位、表示名、合計点、正解数とする。各問題は問題番号、種別、問題文、選択肢、正解、進行、画像枚数とする。各問題の結果は問題番号、表示名、選択、正誤、正解順、得点とする。各問得点と合計点は、四捨五入前の値とする。表示と xlsx の丸めは画面が行う。含めないものは、主催者のメールアドレス、合言葉、画像本体、見本問題とその回答・得点とする。xlsx の生成場所は DD-L（ファイル処理詳細） とする。第一候補はブラウザ側である。1週間を過ぎたときは 410 とし、「保存期間を過ぎたため、この会場は開けません」とする。会場終了前は 409 とする。
+成功 200。`ended`、`retainUntil`、本リリースでは `xlsx` を返す。`retainUntil` は日本時間。本リリースの `xlsx` は、帳票 DES-003-X の3シートに必要な値とする。`xlsx.summary` の各件は `rank`、`displayName`、`totalScore`、`correctCount` とする。`xlsx.questions` の各件は `number`、`type`、`text`、`choices`、`correct`、`progress`、`imageCount` とする。`xlsx.questions[].progress` は `asked` または `skipped` とする。`xlsx.answers` の各件は `number`、`displayName`、`choice`、`result`、`correctOrder`、`score` とする。`result` は `correct`、`incorrect`、`unanswered` とする。未回答の `choice` と、不正解・未回答の `correctOrder` は空とする。スキップした問題は `xlsx.answers` に行を作らない。各問得点と合計点は、四捨五入前の値とする。表示と xlsx の丸めは画面が行う。含めないものは、主催者のメールアドレス、合言葉、画像本体、見本問題とその回答・得点とする。xlsx の生成場所は DD-L（ファイル処理詳細） とする。第一候補はブラウザ側である。1週間を過ぎたときは 410 とし、「保存期間を過ぎたため、この会場は開けません」とする。会場終了前は 409 とする。
 
 ## 7. 図
 
