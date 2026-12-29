@@ -26,6 +26,7 @@
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 3 | [reviews/release-1-detailed-design-g-s-review-3.md](./reviews/release-1-detailed-design-g-s-review-3.md) | 記録 |
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 4 | [reviews/release-1-detailed-design-g-s-review-4.md](./reviews/release-1-detailed-design-g-s-review-4.md) | 記録 |
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 5 | [reviews/release-1-detailed-design-g-s-review-5.md](./reviews/release-1-detailed-design-g-s-review-5.md) | 記録 |
+| DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 6 | [reviews/release-1-detailed-design-g-s-review-6.md](./reviews/release-1-detailed-design-g-s-review-6.md) | 記録 |
 | Release 1 状態遷移 | [state/release-1-state-transition.md](./state/release-1-state-transition.md) | 草案 0.2 |
 | Release 1 認証とログイン状態 | [auth/release-1-auth.md](./auth/release-1-auth.md) | 草案 0.3 |
 | Release 1 得点確定の実装 | [score/release-1-score.md](./score/release-1-score.md) | 草案 0.3 |
