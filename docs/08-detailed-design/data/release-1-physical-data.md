@@ -1,0 +1,333 @@
+# Release 1 物理データ設計
+
+| 項目 | 内容 |
+| --- | --- |
+| 文書ID | DES-014 |
+| 版 | 0.1 |
+| 状態 | 草案 |
+| 作成日 | 2026-12-29 |
+| 更新日 | 2026-12-29 |
+| 親文書 | `docs/08-detailed-design/release-1-detailed-design.md` |
+| Issue | [#48 物理データ設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/48) |
+| 対象 | Release 1 クイズアプリ。MVP を含む |
+
+本資料は、詳細設計の成果物 DD-F（物理データ設計） および C-01（設計書）、C-02（図） である。物理型、索引、SQL、Durable Object 内の持ち方、識別子、マイグレーションを固定する。データ設計 DO-01（物理型、索引、SQL、Durable Object 内の持ち方）、DO-02（識別子の形式）、DO-16（合言葉の一意の実装） を受け取る。画面の文字数は DD-C（画面処理詳細）、HTTP の項目は DD-D（HTTP API 仕様）、電文は DD-E（WebSocket 電文仕様）、状態の実装は DD-G（状態遷移）、パスワード照合値とトークンとログイン状態の持ち方は DD-H（認証とログイン状態）、押下時刻の持ち方と同着判定は DD-I（得点確定の実装）、画像の非公開読み出しは DD-L（ファイル処理詳細）、送信通数の日付切り替えは DD-M（定期処理と運用詳細）、URL の文字列は DD-N（URL と公開）、作成と削除の取り消しは DD-O（障害時の実装） を正とする。実装は、詳細設計の承認後に行う。
+
+## 1. 目的
+
+実装者が、どの置き場にどの型で何を残し、一意と寿命をどう守るかを判断できるようにする。論理の意味は、承認済みのデータ設計を正とする。
+
+詳細設計で変えないもの:
+
+- 長く残すデータは D1。当日の正は会場ごとの Durable Object。画像本体は R2
+- 表示名は会場の外へ複製しない
+- 合言葉は削除前の会場どうしで重複しない
+- 会場終了後1週間で、会場データと画像を消す。主催者アカウントは残す
+- 未回答数、正解数、順位は保存しない。参加者と回答と得点から出す
+- 見本問題の回答と得点は、本番の合計にも xlsx の本番結果にも入れない
+
+## 2. 入力
+
+- 詳細設計書 DES-009 版 1.0。承認済み
+- モジュール分割 DES-010 版 1.0。承認済み
+- 画面処理詳細 DES-011 版 1.0。承認済み
+- HTTP API 仕様 DES-012 版 1.0。承認済み
+- WebSocket 電文仕様 DES-013 版 1.0。承認済み
+- 詳細設計の成果物リスト DES-008 版 1.0。承認済み
+- 画面設計 DES-003 版 2.1 と補完成果物。承認済み
+- データ設計 DES-005 版 2.1 と補完成果物。承認済み
+- 構成設計 DES-006 版 1.1 と補完成果物。承認済み
+- 外部IF設計 DES-007 版 1.1 と補完成果物。承認済み
+- 要件定義 REQ-001 版 3.1。承認済み
+- ユースケース REQ-004 版 3.1。承認済み
+- 配点 REQ-002 版 3.1。承認済み
+
+## 3. 共通
+
+D1 と会場 Durable Object の保存は、どちらも SQLite とする。文字コードは UTF-8 とする。真偽は `INTEGER` の `0` と `1` とする。日時のうち、予定日は日本時間の `YYYY-MM-DD`、開始時刻は日本時間の `HH:MM` とする。終了日時、削除予定、参加日時、回答の時刻は、持ち方を後続成果物へ送るもの以外は、日本時間として読める文字列とする。第一案は `YYYY-MM-DDTHH:MM:SS+09:00` とする。押下時刻とサーバ到着時刻の持ち方は DD-I（得点確定の実装） とする。
+
+表名、列名、識別子の文字種は第一案である。意味は変えない。
+
+| 項目 | 扱い |
+| --- | --- |
+| 主催者識別子 | 第一案は UUID。D1 の主キー |
+| 会場識別子 | 第一案は UUID。D1 の主キー。Durable Object の名前にも使う |
+| 主催者用識別子 | 第一案は推測しにくい 22 文字以上の URL 安全な文字列。全体で一意 |
+| 参加者入口識別子 | 第一案は推測しにくい 22 文字以上の URL 安全な文字列。全体で一意 |
+| 合言葉 | 空白除去後の文字列をそのまま持つ。大文字小文字も、全角半角も区別する |
+| 表示名 | 空白除去後の文字列をそのまま持つ。大文字小文字も、全角半角も区別する |
+| メールアドレス | 空白除去後、比べるときは大文字小文字を区別しない。保存は入力のままとしてよい。一意は小文字化した値で守る |
+| 問題番号 | 会場内の登録順。1 から始める |
+| 画像の並び | 1 から始める |
+
+文字数は DD-C（画面処理詳細） の承認済みの値を使う。物理列は、その上限を超える値を受けない。
+
+## 4. 識別子
+
+DO-02（識別子の形式） を本資料で確定する。第一案は第3章のとおり。主催者用識別子と参加者入口識別子は、会場識別子とは別に持つ。URL の文字列は DD-N（URL と公開） で確定する。
+
+合言葉から会場を探すときは、D1 の会場索引を合言葉で読む。参加者入口 URL で会場が分かる場合も、合言葉を確かめる。
+
+## 5. D1
+
+M-06（D1 保存） が持つ。当日の回答の正にはしない。
+
+### 5.1 主催者
+
+```sql
+CREATE TABLE hosts (
+  host_id TEXT PRIMARY KEY,
+  email TEXT NOT NULL,
+  email_normalized TEXT NOT NULL UNIQUE,
+  password_hash TEXT NOT NULL,
+  confirmed INTEGER NOT NULL,
+  created_at TEXT NOT NULL
+);
+```
+
+`password_hash` の方式は DD-H（認証とログイン状態） とする。パスワードそのものは持たない。
+
+### 5.2 確認、再設定、ログイン状態
+
+```sql
+CREATE TABLE confirm_tokens (
+  token_hash TEXT PRIMARY KEY,
+  host_id TEXT NOT NULL,
+  expires_at TEXT NOT NULL,
+  used INTEGER NOT NULL
+);
+
+CREATE TABLE reset_tokens (
+  token_hash TEXT PRIMARY KEY,
+  host_id TEXT NOT NULL,
+  expires_at TEXT NOT NULL,
+  used INTEGER NOT NULL
+);
+
+CREATE TABLE host_sessions (
+  session_id TEXT PRIMARY KEY,
+  host_id TEXT NOT NULL,
+  expires_at TEXT NOT NULL
+);
+```
+
+トークンは照合値だけを持つ。期限とログイン状態の持ち方は DD-H（認証とログイン状態） とする。索引は `host_id` に置く。
+
+### 5.3 会場索引
+
+```sql
+CREATE TABLE venues (
+  venue_id TEXT PRIMARY KEY,
+  host_id TEXT NOT NULL,
+  event_name TEXT NOT NULL,
+  passphrase TEXT NOT NULL UNIQUE,
+  scheduled_date TEXT NOT NULL,
+  start_time TEXT NOT NULL,
+  expected_attendance INTEGER NOT NULL,
+  host_public_id TEXT NOT NULL UNIQUE,
+  join_public_id TEXT NOT NULL UNIQUE,
+  status TEXT NOT NULL,
+  show_intermediate INTEGER NOT NULL,
+  show_tutorial INTEGER NOT NULL,
+  ended_at TEXT,
+  delete_at TEXT
+);
+
+CREATE INDEX venues_host_id ON venues (host_id);
+CREATE INDEX venues_delete_at ON venues (delete_at);
+```
+
+DO-16（合言葉の一意の実装） を本資料で確定する。削除前の会場が行として残っているあいだ、`passphrase` の UNIQUE で一意とする。1週間後に行を消したあと、同じ合言葉を使える。比べ方は第3章と同じとする。
+
+`status` の第一案は、準備中なら `preparing`、進行中なら `inProgress`、終了後1週間以内なら `endedWithinWeek` とする。DD-D（HTTP API 仕様） の H-09（イベント一覧） と同じ値とする。「終了」は持たない。一覧は、終了後1週間を過ぎた会場を含めない。過ぎた行は定期処理で消す。
+
+MVP では `show_intermediate` と `show_tutorial` を `0` とする。
+
+### 5.4 運用記録
+
+本リリース。利用者画面には出さない。
+
+```sql
+CREATE TABLE mail_days (
+  japan_date TEXT PRIMARY KEY,
+  user_send_count INTEGER NOT NULL,
+  limit_alerted INTEGER NOT NULL
+);
+```
+
+対象日は日本時間とする。日付が変わったあとの扱いは DD-M（定期処理と運用詳細） とする。MVP ではこの表を使わなくてよい。
+
+## 6. 会場 Durable Object
+
+M-07（会場係） が、会場ごとに1つの Durable Object を持つ。中の保存は SQLite とする。他会場の状態は持たない。主催者のメールアドレスは持たない。画像本体は持たない。
+
+### 6.1 進行
+
+```sql
+CREATE TABLE progress (
+  id INTEGER PRIMARY KEY CHECK (id = 1),
+  event_name TEXT NOT NULL,
+  progress TEXT NOT NULL,
+  question_number INTEGER,
+  question_count INTEGER NOT NULL,
+  show_intermediate INTEGER NOT NULL,
+  show_tutorial INTEGER NOT NULL,
+  tutorial_finished INTEGER NOT NULL,
+  final_shown INTEGER NOT NULL,
+  started_at TEXT,
+  ended_at TEXT
+);
+```
+
+`progress` の値は、DD-D（HTTP API 仕様） の H-17（進行の最初の読み出し） と同じとする。作成直後は `beforeStart` とする。状態の遷移の細部は DD-G（状態遷移） とする。
+
+### 6.2 問題
+
+```sql
+CREATE TABLE questions (
+  number INTEGER PRIMARY KEY,
+  type TEXT NOT NULL,
+  text TEXT NOT NULL,
+  choice1 TEXT NOT NULL,
+  choice2 TEXT NOT NULL,
+  choice3 TEXT NOT NULL,
+  choice4 TEXT NOT NULL,
+  correct INTEGER,
+  minigame_name1 TEXT,
+  minigame_name2 TEXT,
+  minigame_name3 TEXT,
+  minigame_name4 TEXT,
+  skipped INTEGER NOT NULL,
+  cutoff INTEGER NOT NULL
+);
+```
+
+`type` の第一案は `choice`、`image`、`minigame` とする。MVP は `choice` と `image` とする。4択と画像の `correct` は 1〜4 とする。ミニゲームの `correct` は、司会者が入れるまで空でよい。Release 1 では、問題の削除と並べ替えは持たない。追加の問題番号は、その会場の登録順の次とする。
+
+見本問題は会場の登録問題に含めない。本リリースの静的データとする。持ち方は DD-N（URL と公開） とする。
+
+### 6.3 画像の場所
+
+```sql
+CREATE TABLE question_images (
+  question_number INTEGER NOT NULL,
+  image_index INTEGER NOT NULL,
+  caption TEXT,
+  r2_key TEXT NOT NULL UNIQUE,
+  PRIMARY KEY (question_number, image_index)
+);
+```
+
+`image_index` は 1〜4 とする。R2 のキーの第一案は `venues/{venueId}/questions/{number}/{index}` とする。拡張子は形式に合わせる。公開 URL にはしない。本体の読み出しは DD-L（ファイル処理詳細） とする。見本の画像は静的データとし、この表の対象外とする。
+
+### 6.4 参加者
+
+```sql
+CREATE TABLE participants (
+  display_name TEXT PRIMARY KEY,
+  joined_at TEXT NOT NULL,
+  last_rejoined_at TEXT
+);
+```
+
+表示名は会場内で一意とする。201人目以降も行を足せる。表示名は個人情報として扱う。
+
+### 6.5 回答と得点
+
+```sql
+CREATE TABLE answers (
+  display_name TEXT NOT NULL,
+  question_key TEXT NOT NULL,
+  choice INTEGER NOT NULL,
+  pressed_at TEXT NOT NULL,
+  arrived_at TEXT NOT NULL,
+  result TEXT,
+  correct_order INTEGER,
+  score REAL,
+  is_sample INTEGER NOT NULL,
+  PRIMARY KEY (display_name, question_key)
+);
+
+CREATE TABLE totals (
+  display_name TEXT PRIMARY KEY,
+  total_score REAL NOT NULL
+);
+```
+
+本番の `question_key` は問題番号の文字列とする。見本は `sample` とする。未回答は行を作らない。一度きりは主キーで守る。`result` は締切後に `correct` または `incorrect` とする。正解のとき `correct_order` を持つ。同着は同じ値とする。`score` と `total_score` は四捨五入前の値とする。見本の得点は `totals` に足さない。押下時刻の型と同着判定は DD-I（得点確定の実装） とする。上の `TEXT` は第一案である。
+
+順位、未回答数、正解数は列として持たない。
+
+## 7. R2
+
+M-08（画像保存） が本体を持つ。キーは第6.3節とする。参加者からの読み出しは受けない。会場削除時に、その会場のキーを消す。問題から外した画像をいつ消すかは DD-L（ファイル処理詳細） とする。会場削除時までに消す。
+
+## 8. マイグレーション
+
+第一案は次のとおり。
+
+1. D1 は、番号付きの SQL を順に当てる。最初の番号で第5章の表を作る
+2. 会場 Durable Object は、保存にスキーマ版を持つ。起動時に、足りない表を足す
+3. 適用済みの番号は戻さない。列の意味を変えるときは、新しい番号を足す
+4. 実装前の草案段階では、まだデータベースを作らない
+
+作成と削除が途中で失敗したときの取り消しは DD-O（障害時の実装） とする。残りは定期処理で拾う。細部は DD-M（定期処理と運用詳細） とする。
+
+## 9. 図
+
+```mermaid
+erDiagram
+  HOSTS ||--o{ VENUES : owns
+  HOSTS ||--o{ HOST_SESSIONS : has
+  HOSTS ||--o{ CONFIRM_TOKENS : has
+  HOSTS ||--o{ RESET_TOKENS : has
+  VENUES ||--|| VENUE_DO : "live truth"
+  VENUE_DO ||--|| PROGRESS : tracks
+  VENUE_DO ||--o{ QUESTIONS : contains
+  QUESTIONS ||--o{ QUESTION_IMAGES : has
+  QUESTION_IMAGES ||--|| R2_OBJECT : stores
+  VENUE_DO ||--o{ PARTICIPANTS : joins
+  PARTICIPANTS ||--o{ ANSWERS : submits
+  PARTICIPANTS ||--o| TOTALS : has
+```
+
+D1 の `VENUES` は一覧と索引である。当日の正は会場 Durable Object である。
+
+```mermaid
+flowchart LR
+  Worker[M-04（Workers 受け口）] --> D1[M-06（D1 保存）]
+  Worker --> Venue[M-07（会場係）]
+  Worker --> R2[M-08（画像保存）]
+  Venue --> Sql[会場内 SQLite]
+```
+
+## 10. MVP と本リリースの差
+
+MVP でも、主催者、会場索引、問題、画像の場所、参加者、回答、進行、得点を持つ。MVP では、見本回答、ミニゲームの列、スキップ、運用記録を使わなくてよい。表と列は、Release 1 として最初から持ってよい。MVP では本リリース専用の値を偽または空とする。
+
+## 11. 要件との対応
+
+本資料が満たす対応は次のとおりである。全体の対応は DD-Q（要件トレーサ） に置く。
+
+| 要件 | 本資料での扱い |
+| --- | --- |
+| 長く残すデータは D1 | 第5章 |
+| 当日の正は会場 Durable Object | 第6章 |
+| 画像本体は R2 | 第7章 |
+| 合言葉は削除前の会場で一意 | 第5.3節。DO-16（合言葉の一意の実装） |
+| 表示名は会場内で一意 | 第6.4節 |
+| 回答は一度きり | 第6.5節 |
+| 識別子の形式 | 第3章、第4章。DO-02（識別子の形式） |
+| 物理型、索引、SQL | 第5章〜第8章。DO-01（物理型、索引、SQL、Durable Object 内の持ち方） |
+| 会場終了後1週間で消す | 第5.3節、第7章、第8章 |
+
+## 12. 未決
+
+本資料の未決は無い。表名、列名、識別子の文字種は第一案であり、実装で文字列を変えてよい。変えてはいけないのは、置き場の分け方、一意の範囲、当日の正、1週間後に会場データを消すことである。パスワード照合値とトークンとログイン状態は DD-H（認証とログイン状態）、押下時刻と同着は DD-I（得点確定の実装）、画像の読み出しは DD-L（ファイル処理詳細）、送信通数の日付は DD-M（定期処理と運用詳細）、URL は DD-N（URL と公開） で確定する。全体の未決は DD-S（未決一覧） に置く。
+
+## 13. 次の作業
+
+1. 本資料は草案のまま、セルフレビューを続ける
+2. 観点をクリアするまで、プルリクエストは作らない。観点をクリアしたら作る。マージは開発者が行う
+3. 次の成果物は DD-G（状態遷移）とする。前の成果物の承認後に進むかは、開発者の指示を待つ
+4. 実装には進まない
