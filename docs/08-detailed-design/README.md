@@ -20,7 +20,8 @@
 | Release 1 画面処理詳細 | [screen/release-1-screen-processing.md](./screen/release-1-screen-processing.md) | 承認 1.0 |
 | Release 1 HTTP API 仕様 | [api/release-1-http-api.md](./api/release-1-http-api.md) | 承認 1.0 |
 | Release 1 WebSocket 電文仕様 | [api/release-1-websocket.md](./api/release-1-websocket.md) | 承認 1.0 |
-| Release 1 物理データ設計 | [data/release-1-physical-data.md](./data/release-1-physical-data.md) | 草案 0.10 |
+| Release 1 物理データ設計 | [data/release-1-physical-data.md](./data/release-1-physical-data.md) | 草案 0.11 |
+| DD-F（物理データ設計） セルフレビュー 10 | [reviews/release-1-physical-data-review-10.md](./reviews/release-1-physical-data-review-10.md) | 記録 |
 | DD-F（物理データ設計） セルフレビュー 9 | [reviews/release-1-physical-data-review-9.md](./reviews/release-1-physical-data-review-9.md) | 記録。全観点 OK |
 | DD-F（物理データ設計） セルフレビュー 8 | [reviews/release-1-physical-data-review-8.md](./reviews/release-1-physical-data-review-8.md) | 記録 |
 | DD-F（物理データ設計） セルフレビュー 7 | [reviews/release-1-physical-data-review-7.md](./reviews/release-1-physical-data-review-7.md) | 記録 |

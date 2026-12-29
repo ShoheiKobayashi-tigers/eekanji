@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-014 |
-| 版 | 0.10 |
+| 版 | 0.11 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-29 |
 | 更新日 | 2026-12-29 |
@@ -133,6 +133,10 @@ CREATE TABLE host_sessions (
   host_id TEXT NOT NULL REFERENCES hosts (host_id),
   expires_at TEXT NOT NULL
 );
+
+CREATE INDEX confirm_tokens_host_id ON confirm_tokens (host_id);
+CREATE INDEX reset_tokens_host_id ON reset_tokens (host_id);
+CREATE INDEX host_sessions_host_id ON host_sessions (host_id);
 ```
 
 確認 `confirm_tokens`（確認）:
@@ -160,6 +164,12 @@ CREATE TABLE host_sessions (
 | `session_id` | ログイン状態の識別子 | `TEXT` | 必須 | 主キー | 持ち方は DD-H（認証とログイン状態） |
 | `host_id` | 主催者識別子 | `TEXT` | 必須 | 外部キー。索引 | どの主催者か |
 | `expires_at` | 期限 | `TEXT` | 必須 | - | 持ち方は DD-H（認証とログイン状態） |
+
+| 索引 | 列 | 意味 |
+| --- | --- | --- |
+| `confirm_tokens_host_id` | `host_id` | 主催者の確認トークンを読む |
+| `reset_tokens_host_id` | `host_id` | 主催者の再設定トークンを読む |
+| `host_sessions_host_id` | `host_id` | 主催者のログイン状態を読む |
 
 トークンは照合値だけを持つ。期限とログイン状態の持ち方は DD-H（認証とログイン状態） とする。索引は `host_id` に置く。第一案は、D1 で外部キーを使う。主催者を消す操作は Release 1 では持たない。ログアウトしたら、そのログイン状態の行を消す。
 
@@ -420,6 +430,11 @@ CREATE TABLE totals (
 
 M-08（画像保存） が本体を持つ。キーは第6.3節とする。参加者からの読み出しは受けない。会場削除時に、その会場のキーを消す。会場削除時は、会場 Durable Object の保存を消し、その Durable Object を残さない。問題から外した画像をいつ消すかは DD-L（ファイル処理詳細） とする。会場削除時までに消す。
 
+| 項目 | 論理名 | 持ち方 | 必須 | 意味 |
+| --- | --- | --- | --- | --- |
+| キー | R2 の場所 | 第一案は `venues/{venueId}/questions/{number}/{index}` と拡張子 | 必須 | 会場、問題番号、並びに対応する |
+| 本体 | 画像本体 | JPEG、PNG、WebP。1枚あたり 5 MB まで | 画像があるとき必須 | 参加者からは読めない。公開 URL にはしない |
+
 ## 8. マイグレーション
 
 第一案は次のとおり。
@@ -510,7 +525,7 @@ MVP でも、主催者、会場索引、問題、画像の場所、参加者、�
 | 見本の得点は本番の合計に入れない | 第6.5節 |
 | 四捨五入前の得点を残す | 第6.5節 |
 | 識別子の形式 | 第3章、第4章。DO-02（識別子の形式） |
-| 物理型、索引、SQL | 第5章〜第8章。DO-01（物理型、索引、SQL、Durable Object 内の持ち方） |
+| 物理型、索引、SQL | 第5章〜第8章。DO-01（物理型、索引、SQL、Durable Object 内の持ち方）。各表は DDL と定義表を持つ |
 | 会場終了後1週間で消す | 第5.3節、第7章、第8章 |
 
 ## 12. 未決
