@@ -200,3 +200,4 @@
 | D-194 | 2026-12-29 | 採用 | DD-C（画面処理詳細）の承認記録はプルリクエスト #68 で `main` に入った。DD-D（HTTP API 仕様）に着手する | 開発者の言葉「mainにマージしました。DD-Dに着手してください。」原文は `docs/04-ai-log/2026-12-29/001-detailed-design-d-start.md` | `docs/08-detailed-design/api/release-1-http-api.md` |
 | D-195 | 2026-12-29 | 採用 | DD-D（HTTP API 仕様）を承認する。版は 1.0。次の成果物は DD-E（WebSocket 電文仕様）とする。着手は開発者の指示を待つ | 開発者の言葉「承認しました。」原文は `docs/04-ai-log/2026-12-29/003-pr-69-approval.md` | `docs/08-detailed-design/api/release-1-http-api.md` |
 | D-196 | 2026-12-29 | 採用 | DD-D（HTTP API 仕様）の承認記録はプルリクエスト #70 で `main` に入った。DD-E（WebSocket 電文仕様）に着手する | 開発者の言葉「承認しました。次工程に着手してください。」原文は `docs/04-ai-log/2026-12-29/004-detailed-design-e-start.md` | `docs/08-detailed-design/api/release-1-websocket.md` |
+| D-197 | 2026-12-29 | 採用 | DD-E（WebSocket 電文仕様）を承認する。版は 1.0。次の成果物は DD-F（物理データ設計）とする。着手は開発者の指示を待つ | 開発者の言葉「#71を承認しクローズしました。」原文は `docs/04-ai-log/2026-12-29/006-pr-71-approval.md` | `docs/08-detailed-design/api/release-1-websocket.md` |
