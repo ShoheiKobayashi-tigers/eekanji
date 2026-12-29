@@ -25,14 +25,15 @@
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 2 | [reviews/release-1-detailed-design-g-s-review-2.md](./reviews/release-1-detailed-design-g-s-review-2.md) | 記録 |
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 3 | [reviews/release-1-detailed-design-g-s-review-3.md](./reviews/release-1-detailed-design-g-s-review-3.md) | 記録 |
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 4 | [reviews/release-1-detailed-design-g-s-review-4.md](./reviews/release-1-detailed-design-g-s-review-4.md) | 記録 |
+| DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 5 | [reviews/release-1-detailed-design-g-s-review-5.md](./reviews/release-1-detailed-design-g-s-review-5.md) | 記録 |
 | Release 1 状態遷移 | [state/release-1-state-transition.md](./state/release-1-state-transition.md) | 草案 0.2 |
 | Release 1 認証とログイン状態 | [auth/release-1-auth.md](./auth/release-1-auth.md) | 草案 0.3 |
 | Release 1 得点確定の実装 | [score/release-1-score.md](./score/release-1-score.md) | 草案 0.3 |
 | Release 1 エラー処理とエラー記録 | [error/release-1-error-handling.md](./error/release-1-error-handling.md) | 草案 0.1 |
 | Release 1 メール本文 | [mail/release-1-mail-body.md](./mail/release-1-mail-body.md) | 草案 0.1 |
-| Release 1 ファイル処理詳細 | [file/release-1-file-processing.md](./file/release-1-file-processing.md) | 草案 0.2 |
+| Release 1 ファイル処理詳細 | [file/release-1-file-processing.md](./file/release-1-file-processing.md) | 草案 0.3 |
 | Release 1 定期処理と運用詳細 | [ops/release-1-ops.md](./ops/release-1-ops.md) | 草案 0.5 |
-| Release 1 URL と公開 | [publish/release-1-url-publish.md](./publish/release-1-url-publish.md) | 草案 0.3 |
+| Release 1 URL と公開 | [publish/release-1-url-publish.md](./publish/release-1-url-publish.md) | 草案 0.4 |
 | Release 1 障害時の実装 | [failure/release-1-failure-handling.md](./failure/release-1-failure-handling.md) | 草案 0.5 |
 | Release 1 非機能の測り方 | [nfr/release-1-nfr-measure.md](./nfr/release-1-nfr-measure.md) | 草案 0.1 |
 | Release 1 詳細設計の要件トレーサ | [release-1-detailed-design-trace.md](./release-1-detailed-design-trace.md) | 草案 0.1 |
