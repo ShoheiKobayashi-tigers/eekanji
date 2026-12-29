@@ -125,6 +125,7 @@
 | 007 | 2026-12-29 | DD-E 承認のマージと DD-F 着手 | [007-detailed-design-f-start.md](./2026-12-29/007-detailed-design-f-start.md) |
 | 008 | 2026-12-29 | DD-F 草案のプルリクエスト | [008-detailed-design-f-pr.md](./2026-12-29/008-detailed-design-f-pr.md) |
 | 009 | 2026-12-29 | プルリクエスト #73 のコメント | [009-pr-73-comment.md](./2026-12-29/009-pr-73-comment.md) |
+| 001 | 2026-12-30 | プルリクエスト #73 の承認 | [001-pr-73-approval.md](./2026-12-30/001-pr-73-approval.md) |
 
 ## 書き方
 

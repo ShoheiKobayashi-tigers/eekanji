@@ -3,8 +3,8 @@
 | 項目 | 内容 |
 | --- | --- |
 | 工程 | 4 詳細設計 |
-| 状態 | 着手。成果物一覧は承認。DD-A（詳細設計書）、DD-B（モジュール分割）、DD-C（画面処理詳細）、DD-D（HTTP API 仕様）、DD-E（WebSocket 電文仕様） は承認。DD-F（物理データ設計） は草案 |
-| 更新日 | 2026-12-29 |
+| 状態 | 着手。成果物一覧は承認。DD-A（詳細設計書）、DD-B（モジュール分割）、DD-C（画面処理詳細）、DD-D（HTTP API 仕様）、DD-E（WebSocket 電文仕様）、DD-F（物理データ設計） は承認。DD-G（状態遷移） は着手指示待ち |
+| 更新日 | 2026-12-30 |
 
 本ディレクトリは、Release 1 の詳細設計文書を置く。実装は、詳細設計の承認後に行う。
 
@@ -20,7 +20,7 @@
 | Release 1 画面処理詳細 | [screen/release-1-screen-processing.md](./screen/release-1-screen-processing.md) | 承認 1.0 |
 | Release 1 HTTP API 仕様 | [api/release-1-http-api.md](./api/release-1-http-api.md) | 承認 1.0 |
 | Release 1 WebSocket 電文仕様 | [api/release-1-websocket.md](./api/release-1-websocket.md) | 承認 1.0 |
-| Release 1 物理データ設計 | [data/release-1-physical-data.md](./data/release-1-physical-data.md) | 草案 0.12 |
+| Release 1 物理データ設計 | [data/release-1-physical-data.md](./data/release-1-physical-data.md) | 承認 1.0 |
 | DD-F（物理データ設計） セルフレビュー 12 | [reviews/release-1-physical-data-review-12.md](./reviews/release-1-physical-data-review-12.md) | 記録。全観点 OK |
 | DD-F（物理データ設計） セルフレビュー 11 | [reviews/release-1-physical-data-review-11.md](./reviews/release-1-physical-data-review-11.md) | 記録 |
 | DD-F（物理データ設計） セルフレビュー 10 | [reviews/release-1-physical-data-review-10.md](./reviews/release-1-physical-data-review-10.md) | 記録 |
@@ -75,4 +75,4 @@
 
 親 Issue は [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) である。成果物ごとの sub-issue は #43〜#61 であり、成果物リストを正とする。
 
-詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。DD-A（詳細設計書）、DD-B（モジュール分割）、DD-C（画面処理詳細）、DD-D（HTTP API 仕様）、DD-E（WebSocket 電文仕様） は承認 1.0 である。いまは DD-F（物理データ設計）の草案であり、承認待ちである。実装には進まない。
+詳細設計時の進め方は `docs/00-process/cursor-autonomy-rules-detailed-design.md` に従う。DD-A（詳細設計書）、DD-B（モジュール分割）、DD-C（画面処理詳細）、DD-D（HTTP API 仕様）、DD-E（WebSocket 電文仕様）、DD-F（物理データ設計） は承認 1.0 である。次の成果物は DD-G（状態遷移）とする。着手は開発者の指示を待つ。実装には進まない。
