@@ -127,6 +127,7 @@
 | 009 | 2026-12-29 | プルリクエスト #73 のコメント | [009-pr-73-comment.md](./2026-12-29/009-pr-73-comment.md) |
 | 001 | 2026-12-30 | プルリクエスト #73 の承認 | [001-pr-73-approval.md](./2026-12-30/001-pr-73-approval.md) |
 | 002 | 2026-12-30 | DD-G 以降のまとめ作成 | [002-detailed-design-g-batch-start.md](./2026-12-30/002-detailed-design-g-batch-start.md) |
+| 003 | 2026-12-30 | DD-G 以降の草案プルリクエスト | [003-detailed-design-g-s-pr.md](./2026-12-30/003-detailed-design-g-s-pr.md) |
 
 ## 書き方
 
