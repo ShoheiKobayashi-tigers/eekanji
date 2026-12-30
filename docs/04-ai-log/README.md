@@ -129,6 +129,7 @@
 | 002 | 2026-12-30 | DD-G 以降のまとめ作成 | [002-detailed-design-g-batch-start.md](./2026-12-30/002-detailed-design-g-batch-start.md) |
 | 003 | 2026-12-30 | DD-G 以降の草案プルリクエスト | [003-detailed-design-g-s-pr.md](./2026-12-30/003-detailed-design-g-s-pr.md) |
 | 004 | 2026-12-30 | プルリクエスト #75 の承認 | [004-pr-75-approval.md](./2026-12-30/004-pr-75-approval.md) |
+| 005 | 2026-12-30 | DD-G 以降の修正版プルリクエスト | [005-detailed-design-g-s-revised-pr.md](./2026-12-30/005-detailed-design-g-s-revised-pr.md) |
 
 ## 書き方
 
