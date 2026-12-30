@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-015 |
-| 版 | 0.6 |
+| 版 | 0.7 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-30 |
 | 更新日 | 2026-12-30 |
@@ -115,7 +115,7 @@
 
 ## 5. 主催者へ返す内容
 
-H-17（進行の最初の読み出し） と `hostState` は同じ内容とする。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial` は常に返す。開始前の `questionNumber` は空とする。それ以外の項目は、次の表にあるものだけに値を入れ、ほかは空とする。
+H-17（進行の最初の読み出し） と `hostState` は同じ内容とする。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial` は常に返す。開始前の `questionNumber` は空とする。それ以外の項目は、次の表にあるものだけに値を入れ、ほかは空とする。空は JSON の `null` で表す。
 
 | `progress` | 追加で入れる項目 |
 | --- | --- |
@@ -176,7 +176,7 @@ Hibernation から起きたあとに同じ接続へ返すときは、接続の�
 | 4 | `choice` が 1〜4 の整数でない。`choice` か `pressedAt` が無い。`pressedAt` の形式が違う | 1から4のどれかを選んでください |
 | 5 | `pressedAt` が出題時刻より前、またはサーバ到着時刻より後。DD-I（得点確定の実装） | 回答を受け付けられませんでした。もう一度押してください |
 
-順 5 で受けなかったとき、会場係は `reject` のあとに、いまの `participantState` を返す。参加者は未回答のままなので、もう一度押せる。
+順 4 と順 5 で受けなかったとき、会場係は `reject` のあとに、いまの `participantState` を返す。参加者は未回答のままなので、もう一度押せる。
 
 ## 7. 図
 

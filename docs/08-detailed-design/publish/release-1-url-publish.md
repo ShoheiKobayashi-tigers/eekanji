@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-022 |
-| 版 | 0.5 |
+| 版 | 0.6 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-30 |
 | 更新日 | 2026-12-30 |
@@ -97,14 +97,14 @@ HTTP は DD-D（HTTP API 仕様） 第5章の第一案を、WebSocket は DD-E�
 | 参加者の回答 | `GET /api/join/{joinId}/ws` |
 | 静的データの画像。本リリース | `GET /api/host/{hostId}/static/{name}` |
 
-`/api/` で始まる要求だけを Workers が先に処理する。それ以外は Static Assets が画面を返す。画面の応答には `Referrer-Policy: no-referrer` を付ける。
+`/api/` と `/private/` で始まる要求を Workers が先に処理する。`/private/` への直接の要求には 404 を返す。それ以外は Static Assets が画面を返す。応答には `Referrer-Policy: same-origin` を付ける。外部へ URL を渡さず、同じ公開先への `Origin` は保つためである。
 
 ## 6. 見本を参加者から読めなくする
 
 EO-17（見本を参加者から読めなくする実装） と AO-15（見本問題と見本画像の持ち方） を本資料で確定する。本リリースで扱う。
 
-1. 見本問題、例、テンプレートの定義と画像は、`src/static/private/` に置き、Workers のプログラムに同梱する
-2. Static Assets の公開ディレクトリにも、ブラウザ向けのプログラムにも含めない
+1. 見本問題、例、テンプレートの定義は `src/static/private/` に置き、Workers のプログラムに同梱する。ブラウザ向けのプログラムには含めない
+2. 画像は Static Assets の `/private/` に置く。Workers のプログラムの大きさの上限に収めるためである。この場所は Workers の中からだけ読める
 3. 見本問題は全会場で共通の1問とする。項目は `type`、`text`、`choices`、`correct`、`images` とする
 4. M-07（会場係） が M-11（静的データ） から見本を読み、主催者へだけ返す
 5. 画像の `src` は `/api/host/{hostId}/static/{name}` とする。M-04（Workers 受け口） が、H-18（画像の読み出し） と同じ条件で確かめてから返す。`{name}` は同梱した一覧にあるものだけを受ける
@@ -123,7 +123,7 @@ flowchart TB
   Manage --> Play["/host/{hostId}/play"]
   Manage --> After["/host/{hostId}/after"]
   JoinUrl["/join/{joinId}"] --> JoinPlay["/join/{joinId}/play"]
-  Private[Workers に同梱した見本] --> Play
+  Private[Workers 経由でだけ読める見本] --> Play
 ```
 
 ## 8. MVP と本リリースの差
