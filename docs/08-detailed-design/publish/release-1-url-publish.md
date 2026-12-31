@@ -3,10 +3,10 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-022 |
-| 版 | 0.6 |
+| 版 | 0.7 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-30 |
-| 更新日 | 2026-12-30 |
+| 更新日 | 2026-12-31 |
 | 親文書 | `docs/08-detailed-design/release-1-detailed-design.md` |
 | Issue | [#56 URL と公開](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/56) |
 | 対象 | Release 1 クイズアプリ。MVP を含む |
@@ -107,7 +107,7 @@ EO-17（見本を参加者から読めなくする実装） と AO-15（見本�
 2. 画像は Static Assets の `/private/` に置く。Workers のプログラムの大きさの上限に収めるためである。この場所は Workers の中からだけ読める
 3. 見本問題は全会場で共通の1問とする。項目は `type`、`text`、`choices`、`correct`、`images` とする
 4. M-07（会場係） が M-11（静的データ） から見本を読み、主催者へだけ返す
-5. 画像の `src` は `/api/host/{hostId}/static/{name}` とする。M-04（Workers 受け口） が、H-18（画像の読み出し） と同じ条件で確かめてから返す。`{name}` は同梱した一覧にあるものだけを受ける
+5. 画像の `src` は `/api/host/{hostId}/static/{name}` とする。M-04（Workers 受け口） が、H-18（画像の読み出し） と同じ条件で確かめてから返す。`{name}` は、同梱した見本、例、テンプレートの定義が参照する画像名だけを受ける。一覧に無い名前は 404 とする
 6. テンプレートの画像は、投入時に M-04（Workers 受け口） が読み、会場の R2 へ写す
 
 見本、例、テンプレートの具体的な文面と画像は、本リリースの実装時に用意する。

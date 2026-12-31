@@ -3,10 +3,10 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-027 |
-| 版 | 0.4 |
+| 版 | 0.5 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-30 |
-| 更新日 | 2026-12-30 |
+| 更新日 | 2026-12-31 |
 | 親文書 | `docs/08-detailed-design/release-1-detailed-design.md` |
 | Issue | [#61 未決一覧](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/61) |
 | 対象 | Release 1 クイズアプリ。MVP を含む |
@@ -47,13 +47,13 @@ MVP の見た目は、Web で操作できることとする。
 
 | 補ったもの | 関係する承認済み成果物 | 定めた成果物 |
 | --- | --- | --- |
-| `tutorialFinished`、`canShowIntermediate`、範囲外の押下時刻の拒否理由 | DD-D（HTTP API 仕様）、DD-E（WebSocket 電文仕様） | DD-G（状態遷移） 5・6.2 |
+| `tutorialFinished`、`canShowIntermediate`、範囲外の押下時刻の拒否理由、拒否のあとの `participantState`、終了コード `4000` | DD-D（HTTP API 仕様）、DD-E（WebSocket 電文仕様） | DD-G（状態遷移） 5・6.2 |
 | リンク失敗時の HTML の 400 応答、`Origin` の確認 | DD-D（HTTP API 仕様） | DD-H（認証とログイン状態） 6・7 |
 | `serverTime`、`opened_at` | DD-E（WebSocket 電文仕様）、DD-F（物理データ設計） | DD-I（得点確定の実装） 3 |
-| R2 のキーの `{saveId}`、同時保存の 409 | DD-D（HTTP API 仕様）、DD-F（物理データ設計） | DD-L（ファイル処理詳細） 4・5 |
+| R2 のキーの `{saveId}`、同時保存の 409、5 MB を 5,242,880 バイトとすること | DD-C（画面処理詳細）、DD-D（HTTP API 仕様）、DD-F（物理データ設計） | DD-L（ファイル処理詳細） 3〜5 |
 | `pending_mails` | DD-F（物理データ設計） | DD-M（定期処理と運用詳細） 6 |
 | 静的データの画像の道筋 | DD-D（HTTP API 仕様） | DD-N（URL と公開） 5・6 |
-| `venue_creations`、`venue_sync_seqs`、`participant_keys`、会場係のキー値 | DD-F（物理データ設計） | DD-O（障害時の実装） 3・6 |
+| `venue_creations`、`venue_sync_seqs`、`participant_keys`、会場係のキー値、参加成功時の Cookie、終了コード `4000`・`4001`・`4002` | DD-D（HTTP API 仕様）、DD-E（WebSocket 電文仕様）、DD-F（物理データ設計） | DD-O（障害時の実装） 3・6 |
 | 会場係から D1 への同期用の呼び出し | DD-B（モジュール分割） | DD-O（障害時の実装） 5.1 |
 
 ## 5. 開発者判断が残るもの
