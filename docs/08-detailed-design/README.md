@@ -31,17 +31,18 @@
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 8 | [reviews/release-1-detailed-design-g-s-review-8.md](./reviews/release-1-detailed-design-g-s-review-8.md) | 記録。のちに見落としが判明 |
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 9 | [reviews/release-1-detailed-design-g-s-review-9.md](./reviews/release-1-detailed-design-g-s-review-9.md) | 記録 |
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 10 | [reviews/release-1-detailed-design-g-s-review-10.md](./reviews/release-1-detailed-design-g-s-review-10.md) | 記録 |
-| DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 11 | [reviews/release-1-detailed-design-g-s-review-11.md](./reviews/release-1-detailed-design-g-s-review-11.md) | 記録。全観点 OK |
+| DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 11 | [reviews/release-1-detailed-design-g-s-review-11.md](./reviews/release-1-detailed-design-g-s-review-11.md) | 記録。のちに見落としが判明 |
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 12 | [reviews/release-1-detailed-design-g-s-review-12.md](./reviews/release-1-detailed-design-g-s-review-12.md) | 記録 |
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 13 | [reviews/release-1-detailed-design-g-s-review-13.md](./reviews/release-1-detailed-design-g-s-review-13.md) | 記録 |
+| DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 14 | [reviews/release-1-detailed-design-g-s-review-14.md](./reviews/release-1-detailed-design-g-s-review-14.md) | 記録 |
 | Release 1 状態遷移 | [state/release-1-state-transition.md](./state/release-1-state-transition.md) | 草案 0.9 |
 | Release 1 認証とログイン状態 | [auth/release-1-auth.md](./auth/release-1-auth.md) | 草案 0.5 |
 | Release 1 得点確定の実装 | [score/release-1-score.md](./score/release-1-score.md) | 草案 0.7 |
-| Release 1 エラー処理とエラー記録 | [error/release-1-error-handling.md](./error/release-1-error-handling.md) | 草案 0.3 |
+| Release 1 エラー処理とエラー記録 | [error/release-1-error-handling.md](./error/release-1-error-handling.md) | 草案 0.4 |
 | Release 1 メール本文 | [mail/release-1-mail-body.md](./mail/release-1-mail-body.md) | 草案 0.3 |
 | Release 1 ファイル処理詳細 | [file/release-1-file-processing.md](./file/release-1-file-processing.md) | 草案 0.6 |
 | Release 1 定期処理と運用詳細 | [ops/release-1-ops.md](./ops/release-1-ops.md) | 草案 0.9 |
-| Release 1 URL と公開 | [publish/release-1-url-publish.md](./publish/release-1-url-publish.md) | 草案 0.8 |
+| Release 1 URL と公開 | [publish/release-1-url-publish.md](./publish/release-1-url-publish.md) | 草案 0.9 |
 | Release 1 障害時の実装 | [failure/release-1-failure-handling.md](./failure/release-1-failure-handling.md) | 草案 0.10 |
 | Release 1 非機能の測り方 | [nfr/release-1-nfr-measure.md](./nfr/release-1-nfr-measure.md) | 草案 0.4 |
 | Release 1 詳細設計の要件トレーサ | [release-1-detailed-design-trace.md](./release-1-detailed-design-trace.md) | 草案 0.2 |
