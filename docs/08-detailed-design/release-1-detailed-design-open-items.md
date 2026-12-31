@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-027 |
-| 版 | 0.5 |
+| 版 | 0.6 |
 | 状態 | 草案 |
 | 作成日 | 2026-12-30 |
 | 更新日 | 2026-12-31 |
@@ -48,7 +48,7 @@ MVP の見た目は、Web で操作できることとする。
 | 補ったもの | 関係する承認済み成果物 | 定めた成果物 |
 | --- | --- | --- |
 | `tutorialFinished`、`canShowIntermediate`、範囲外の押下時刻の拒否理由、拒否のあとの `participantState`、終了コード `4000` | DD-D（HTTP API 仕様）、DD-E（WebSocket 電文仕様） | DD-G（状態遷移） 5・6.2 |
-| リンク失敗時の HTML の 400 応答、`Origin` の確認 | DD-D（HTTP API 仕様） | DD-H（認証とログイン状態） 6・7 |
+| リンク失敗時の HTML の 400 応答、`Origin` の確認、照合用 Durable Object | DD-B（モジュール分割）、DD-D（HTTP API 仕様） | DD-H（認証とログイン状態） 4・6・7 |
 | `serverTime`、`opened_at` | DD-E（WebSocket 電文仕様）、DD-F（物理データ設計） | DD-I（得点確定の実装） 3 |
 | R2 のキーの `{saveId}`、同時保存の 409、5 MB を 5,242,880 バイトとすること | DD-C（画面処理詳細）、DD-D（HTTP API 仕様）、DD-F（物理データ設計） | DD-L（ファイル処理詳細） 3〜5 |
 | `pending_mails` | DD-F（物理データ設計） | DD-M（定期処理と運用詳細） 6 |
