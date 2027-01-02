@@ -5,7 +5,7 @@
 | 文書ID | LOG-2027-01-02-003 |
 | 日付 | 2027-01-02 |
 | 工程 | 4 詳細設計 |
-| 状態 | 記録中。全体レビュー 1 の指摘を反映済み。実装には未着手 |
+| 状態 | 記録中。全体レビュー 2 の指摘を反映済み。実装には未着手 |
 
 ## 1. ユーザープロンプト（原文）
 
@@ -63,18 +63,21 @@
 
 - `docs/04-ai-log/2027-01-02/003-detailed-design-overall-review.md`
 - `docs/08-detailed-design/reviews/release-1-detailed-design-overall-review-1.md`
-- 全体レビュー 1 の推奨案で直した詳細設計成果物。版は 1.1、状態は草案
+- `docs/08-detailed-design/reviews/release-1-detailed-design-overall-review-2.md`
+- 全体レビュー 1 と 2 の推奨案で直した詳細設計成果物。版は 1.1、状態は草案
 - `docs/08-detailed-design/README.md`、`docs/README.md`、`docs/04-ai-log/README.md`
 - `docs/05-decisions/decision-log.md` の D-202、D-203
 - `docs/00-process/waterfall.md`、`docs/00-process/cursor-autonomy-rules.md` の現在地
 
-全体レビュー 1 の判定は、重は無い。中は DR1-01（得点の受け渡し形式）、DR1-02（マイグレーションと後続の表）、DR1-03（画面の合計の出し方）。軽は DR1-04〜DR1-10。推奨案で直した。直した成果物は承認済みに戻していない。
+全体レビュー 1 の判定は、重は無い。中は DR1-01（得点の受け渡し形式）、DR1-02（マイグレーションと後続の表）、DR1-03（画面の合計の出し方）。軽は DR1-04〜DR1-10。推奨案で直した。
+
+全体レビュー 2 の判定は、重は無い。中は DR2-01（最終結果前の順位）、DR2-02（接続失敗の出し方）、DR2-03（終了コード）。軽は DR2-04〜DR2-13。推奨案で直した。直した成果物は承認済みに戻していない。
 
 ## 6. 未決事項
 
 - 全体レビューで直した成果物の再承認
 - 実装への着手指示
-- 全体レビュー 2 以降。3回連続で全観点 OK になるまで回す
+- 全体レビュー 3 以降。3回連続で全観点 OK になるまで回す
 
 ## 7. 開発者の思想へ反映した内容
 

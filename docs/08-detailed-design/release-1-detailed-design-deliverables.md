@@ -12,7 +12,7 @@
 | Issue | [#15 詳細設計](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/15) |
 | 原文 | `docs/04-ai-log/2026-12-25/088-detailed-design-deliverables.md` |
 
-本資料は、詳細設計で作る成果物である。2026-12-25、開発者が詳細設計へ移り、成果物一覧と成果物ごとの sub-issue を求めた。2026-12-26、開発者が承認した。原文は `docs/04-ai-log/2026-12-26/002-detailed-design-deliverables-approval.md`。
+本資料は、詳細設計で作る成果物である。2026-12-25、開発者が詳細設計へ移り、成果物一覧と成果物ごとの sub-issue を求めた。前版は承認済みである。原文は `docs/04-ai-log/2026-12-26/002-detailed-design-deliverables-approval.md`。いまは全体レビュー中の草案 1.1 である。再承認は開発者が行う。
 
 基本設計の反省どおり、着手前に成果物を固定する。設計書1本だけでは承認しない。
 
@@ -92,7 +92,7 @@ Release 1 では、次を詳細設計の成果物とする。
 | DD-R（テスト観点対応表） | テスト観点対応表 | 必須 | [#60](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/60) | `docs/08-detailed-design/release-1-test-viewpoints.md` | 実装単位とテスト観点の対応 | waterfall の完了目安 |
 | DD-S（未決一覧） | 未決一覧 | 必須 | [#61](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/61) | `docs/08-detailed-design/release-1-detailed-design-open-items.md` | 実装へ送るものと、開発者判断が残るもの | C-05（未決一覧） |
 
-パスワード規則の第一案は 8 文字以上である。画像枚数の第一案は1問あたり4枚までである。xlsx 生成場所の第一候補はブラウザ側である。公開ホスト名の第一案は Cloudflare の公開先である。これらは詳細設計で確定する。
+パスワード規則は 8 文字以上である。画像枚数は1問あたり4枚までである。xlsx 生成場所はブラウザ側である。公開ホスト名は Cloudflare の公開先である。これらは詳細設計で確定した。
 
 ## 5. 進め方
 
@@ -104,6 +104,6 @@ Release 1 では、次を詳細設計の成果物とする。
 
 ## 6. 次の作業
 
-1. 版 1.1 は草案である。全体レビュー 1 の DR1-06（次の作業） を反映した
+1. 版 1.1 は草案である。全体レビュー 1 と全体レビュー 2 の指摘を反映した
 2. 再承認は開発者が行う
 3. 実装には進まない

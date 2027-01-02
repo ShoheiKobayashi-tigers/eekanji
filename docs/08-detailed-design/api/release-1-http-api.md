@@ -12,7 +12,7 @@
 | Issue | [#46 HTTP API 仕様](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/46) |
 | 対象 | Release 1 クイズアプリ。MVP を含む |
 
-本資料は、詳細設計の成果物 DD-D（HTTP API 仕様） および C-01（設計書）、C-02（図） である。HTTP のリクエスト項目、応答、ステータスコードを固定する。外部IF設計 EO-01（リクエスト項目）、EO-02（ステータスコード） を受け取る。画面の入力チェックは DD-C（画面処理詳細）、電文は DD-E（WebSocket 電文仕様）、ログイン状態の持ち方は DD-H（認証とログイン状態）、画像の非公開読み出しの細部は DD-L（ファイル処理詳細）、URL の具体的な文字列は DD-N（URL と公開）、エラー処理は DD-J（エラー処理とエラー記録） を正とする。2026-12-29、開発者が承認した。原文は `docs/04-ai-log/2026-12-29/003-pr-69-approval.md`。実装は、詳細設計の承認後に行う。
+本資料は、詳細設計の成果物 DD-D（HTTP API 仕様） および C-01（設計書）、C-02（図） である。HTTP のリクエスト項目、応答、ステータスコードを固定する。外部IF設計 EO-01（リクエスト項目）、EO-02（ステータスコード） を受け取る。画面の入力チェックは DD-C（画面処理詳細）、電文は DD-E（WebSocket 電文仕様）、ログイン状態の持ち方は DD-H（認証とログイン状態）、画像の非公開読み出しの細部は DD-L（ファイル処理詳細）、URL の具体的な文字列は DD-N（URL と公開）、エラー処理は DD-J（エラー処理とエラー記録） を正とする。前版は承認済みである。原文は `docs/04-ai-log/2026-12-29/003-pr-69-approval.md`。いまは全体レビュー中の草案 1.1 である。再承認は開発者が行う。実装は、詳細設計の承認後に行う。
 
 ## 1. 目的
 
@@ -49,7 +49,7 @@
 | 項目 | 扱い |
 | --- | --- |
 | 前後の空白 | DD-C（画面処理詳細） と同じ。除いてから確かめる |
-| 文字数と形式 | DD-C（画面処理詳細） の承認済みの値を使う |
+| 文字数と形式 | DD-C（画面処理詳細） の値を使う |
 | メールの比べ方 | 前後空白を除いたあと、大文字小文字を区別しない |
 | 表示名と合言葉の比べ方 | 空白除去後の完全一致とする。大文字小文字も、全角半角も区別する |
 | 日時 | `scheduledDate` は `YYYY-MM-DD`、`startTime` は `HH:MM` とする。どちらも日本時間 |
@@ -63,7 +63,7 @@
 | 得点 | 各問得点と合計点は、DD-F（物理データ設計） の分数の文字列とする。JSON の数値へ落とさない。例は `"0"`、`"10"`、`"35/3"` |
 | Cookie | アカウント作成、ログイン、参加、再入室の成功時に Cookie を付ける。主催者は DD-H（認証とログイン状態）、参加者は DD-O（障害時の実装） |
 
-失敗時の本文は、次の形とする。
+失敗時の本文は、次の形とする。H-02（確認リンク） と H-07（再設定リンク） の 400 は、この形にしない。本文は DD-H（認証とログイン状態） の HTML とする。
 
 ```json
 { "reason": "理由" }
@@ -90,7 +90,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 | 415 | 画像の形式が JPEG、PNG、WebP ではない |
 | 500 | 想定外。作成途中の失敗を含む。細部は DD-J（エラー処理とエラー記録） と DD-O（障害時の実装） |
 
-確認リンクと再設定リンクを開いた成功は、画面へ進める。第一案は 302 とする。期限切れや使用済みは 400 とし、理由を返す。
+確認リンクと再設定リンクを開いた成功は、画面へ進める。第一案は 302 とする。期限切れや使用済みは 400 とする。本文は DD-H（認証とログイン状態） の HTML とする。
 
 ## 5. 操作の一覧
 
@@ -134,7 +134,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 
 ### 6.2 H-02 確認リンク
 
-要求はトークンとする。形式は DD-H（認証とログイン状態） と DD-N（URL と公開） を正とする。成功したら確認済みにし、トークンを使用済みにする。自動ログインはしない。成功時は S-04（ログイン） へ進める。失敗時は 400 とする。
+要求はトークンとする。形式は DD-H（認証とログイン状態） と DD-N（URL と公開） を正とする。成功したら確認済みにし、トークンを使用済みにする。自動ログインはしない。成功時は S-04（ログイン） へ進める。失敗時は 400 とする。本文は DD-H（認証とログイン状態） の HTML とする。
 
 ### 6.3 H-03 確認メールの再送
 
@@ -151,7 +151,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 
 ### 6.5 H-05 ログアウト
 
-ログイン状態を消す。成功 204。S-07（イベント一覧） からのときは、そのあと画面は S-01（主催者トップ） へ戻る。S-03（確認待ち） からログイン画面へ戻るときも、H-05 を呼ぶ。
+ログイン状態を消す。成功 204。成功時は `Max-Age=0` で主催者 Cookie を消す。持ち方は DD-H（認証とログイン状態） とする。S-07（イベント一覧） からのときは、そのあと画面は S-01（主催者トップ） へ戻る。S-03（確認待ち） からログイン画面へ戻るときも、H-05 を呼ぶ。
 
 ### 6.6 H-06 再設定依頼
 
@@ -159,11 +159,11 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 
 ### 6.7 H-07 再設定リンク / H-08 パスワード再設定
 
-H-07 の要求はトークンとする。成功したら S-06（パスワード再設定） へ進める。H-08 の要求は `token`、`password`、`passwordConfirm` とする。成功 200。成功時は本文を空にしてよい。成功したら照合値を更新し、トークンを使用済みにする。画面は S-04（ログイン） へ進む。不一致は 400 とする。
+H-07 の要求はトークンとする。成功したら S-06（パスワード再設定） へ進める。失敗時は 400 とする。本文は DD-H（認証とログイン状態） の HTML とする。H-08 の要求は `token`、`password`、`passwordConfirm` とする。成功 200。成功時は本文を空にしてよい。成功したら照合値を更新し、トークンを使用済みにする。画面は S-04（ログイン） へ進む。不一致は 400 とする。H-08 の失敗本文は通常の `{ "reason": "..." }` とする。
 
 ### 6.8 H-09 イベント一覧
 
-成功 200。`events` を返す。0件なら空の配列とする。ログイン中の主催者の会場だけを返す。終了後1週間を過ぎた会場は含めない。各件は `hostId`、`eventName`、`scheduledDate`、`startTime`、`status` とする。`status` は、開始前なら `preparing`、開始後で終了前なら `inProgress`、終了後1週間以内なら `endedWithinWeek` とする。画面の文言は準備中、進行中、終了後1週間以内とする。「終了」は使わない。未確認なら 403 とし、「確認が終わるまで使えません」とする。
+成功 200。`events` を返す。0件なら空の配列とする。ログイン中の主催者の会場だけを返す。終了後1週間を過ぎた会場は含めない。`venue_creations` に行がある会場も含めない。扱いは DD-O（障害時の実装） とする。各件は `hostId`、`eventName`、`scheduledDate`、`startTime`、`status` とする。`status` は、開始前なら `preparing`、開始後で終了前なら `inProgress`、終了後1週間以内なら `endedWithinWeek` とする。画面の文言は準備中、進行中、終了後1週間以内とする。「終了」は使わない。未確認なら 403 とし、「確認が終わるまで使えません」とする。
 
 ### 6.9 H-10 会場作成
 
@@ -191,7 +191,7 @@ H-12 と H-13 の要求は、`type`、`text`、`choices`、`correct`、画像、
 
 ### 6.13 H-17 進行の最初の読み出し
 
-S-20（司会・投影画面） を最初に開くときと、開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。本リリースでは `tutorialFinished` と `canShowIntermediate` も返す。意味は DD-G（状態遷移） 第5章とする。MVP では `showIntermediate` と `showTutorial` を偽とし、`tutorialFinished` と `canShowIntermediate` は返さない。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`questionOpen`、`sampleOpen`、`minigameOpen`、`minigameWaiting` では `question` を返す。会場問題の `images` の各件は `index` と `caption` とする。見本出題中の `images` の各件は `src` とし、静的データの場所とする。`questionRankings` の各件は `rank`、`displayName`、`score` とし、`score` はその問題の得点とする。`overallRankings` の各件は `rank`、`displayName`、`score` とし、`score` は合計点とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。書き方は分数の文字列とし、JSON の数値へ落とさない。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
+S-20（司会・投影画面） を最初に開くときと、開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。`beforeFinal` で最後の問題を出題したあとも、`question`、`correct`、`questionRankings` を返す。最後をスキップした `beforeFinal` では、これらを返さない。本リリースでは `tutorialFinished` と `canShowIntermediate` も返す。意味は DD-G（状態遷移） 第5章とする。MVP では `showIntermediate` と `showTutorial` を偽とし、`tutorialFinished` と `canShowIntermediate` は返さない。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`questionOpen`、`sampleOpen`、`minigameOpen`、`minigameWaiting` では `question` を返す。ランキング中と、最後の問題を出題したあとの `beforeFinal` でも `question` を返す。会場問題の `images` の各件は `index` と `caption` とする。見本出題中の `images` の各件は `src` とし、静的データの場所とする。`questionRankings` の各件は `rank`、`displayName`、`score` とし、`score` はその問題の得点とする。`overallRankings` の各件は `rank`、`displayName`、`score` とし、`score` は合計点とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。書き方は分数の文字列とし、JSON の数値へ落とさない。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
 
 `progress` の第一案は次のとおり。
 
@@ -232,7 +232,7 @@ URL で会場が分かる場合も、合言葉を確かめる。合言葉違い�
 
 ### 6.17 H-21 会場終了後の読み出し
 
-成功 200。`ended`、`retainUntil`、本リリースでは `xlsx` を返す。成功時の `ended` は真とする。`retainUntil` は日本時間の `YYYY-MM-DD` とする。本リリースの `xlsx` は、帳票 DES-003-X の3シートに必要な値とする。`xlsx.summary` の各件は `rank`、`displayName`、`totalScore`、`correctCount` とする。`xlsx.questions` の各件は `number`、`type`、`text`、`choices`、`correct`、`progress`、`imageCount` とする。`xlsx.questions[].progress` は `asked` または `skipped` とする。`xlsx.answers` の各件は `number`、`displayName`、`choice`、`result`、`correctOrder`、`score` とする。`result` は `correct`、`incorrect`、`unanswered` とする。未回答の `choice` と、不正解・未回答の `correctOrder` は空とする。スキップした問題は `xlsx.answers` に行を作らない。各問得点と合計点は、四捨五入前の値とする。書き方は分数の文字列とし、JSON の数値へ落とさない。表示と xlsx の丸めは画面が行う。含めないものは、主催者のメールアドレス、合言葉、画像本体、見本問題とその回答・得点とする。xlsx の生成場所は DD-L（ファイル処理詳細） とする。第一候補はブラウザ側である。1週間を過ぎたときは 410 とし、「保存期間を過ぎたため、この会場は開けません」とする。会場終了前は 409 とする。
+成功 200。`ended`、`retainUntil`、本リリースでは `xlsx` を返す。成功時の `ended` は真とする。`retainUntil` は日本時間の `YYYY-MM-DD` とする。本リリースの `xlsx` は、帳票 DES-003-X の3シートに必要な値とする。`xlsx.summary` の各件は `rank`、`displayName`、`totalScore`、`correctCount` とする。`xlsx.questions` の各件は `number`、`type`、`text`、`choices`、`correct`、`progress`、`imageCount` とする。`xlsx.questions[].progress` は `asked` または `skipped` とする。`xlsx.answers` の各件は `number`、`displayName`、`choice`、`result`、`correctOrder`、`score` とする。`result` は `correct`、`incorrect`、`unanswered` とする。未回答の `choice` と、不正解・未回答の `correctOrder` は空とする。未回答と不正解の `score` は `"0"` とする。スキップした問題は `xlsx.answers` に行を作らない。各問得点と合計点は、四捨五入前の値とする。書き方は分数の文字列とし、JSON の数値へ落とさない。表示と xlsx の丸めは画面が行う。含めないものは、主催者のメールアドレス、合言葉、画像本体、見本問題とその回答・得点とする。xlsx の生成場所は DD-L（ファイル処理詳細） とする。第一候補はブラウザ側である。1週間を過ぎたときは 410 とし、「保存期間を過ぎたため、この会場は開けません」とする。会場終了前は 409 とする。
 
 ## 7. 図
 
@@ -306,10 +306,10 @@ MVP でも、H-01〜H-13、H-17〜H-22 を持つ。MVP では H-14〜H-16、送�
 
 ## 10. 未決
 
-本資料の未決は無い。道筋と項目名の第一案は、本資料の承認で意味を確定した。文字列は DD-N（URL と公開） と実装で変えてよい。変えてはいけないのは、操作の分け方、必須項目、成功と失敗の意味、ステータスコードの使い分けである。ログイン状態の持ち方は DD-H（認証とログイン状態）、エラー記録は DD-J（エラー処理とエラー記録） で確定する。全体の未決は DD-S（未決一覧） に置く。
+本資料の未決は無い。道筋と項目名の第一案は、前版の承認で意味を確定した。文字列は DD-N（URL と公開） と実装で変えてよい。変えてはいけないのは、操作の分け方、必須項目、成功と失敗の意味、ステータスコードの使い分けである。ログイン状態の持ち方は DD-H（認証とログイン状態）、エラー記録は DD-J（エラー処理とエラー記録） で確定した。全体の未決は DD-S（未決一覧） に置く。
 
 ## 11. 次の作業
 
-1. 版 1.1 は草案である。全体レビュー 1 の DR1-01（得点の受け渡し形式）、DR1-04（HTTP の Cookie）、DR1-05（進行の補完項目）、DR1-06（次の作業） を反映した
+1. 版 1.1 は草案である。全体レビュー 1 と全体レビュー 2 の指摘を反映した
 2. 再承認は開発者が行う
 3. 実装には進まない
