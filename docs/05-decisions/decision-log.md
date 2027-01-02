@@ -205,3 +205,5 @@
 | D-199 | 2026-12-29 | 採用 | DD-F（物理データ設計） には、DDL に加えてテーブル定義を表の形で残す | 開発者のプルリクエスト #73 コメント。原文は `docs/04-ai-log/2026-12-29/009-pr-73-comment.md` | `docs/08-detailed-design/data/release-1-physical-data.md` |
 | D-200 | 2026-12-30 | 採用 | DD-F（物理データ設計）を承認する。版は 1.0。次の成果物は DD-G（状態遷移）とする。着手は開発者の指示を待つ | 開発者の言葉「プルリクエストを承認しました。」原文は `docs/04-ai-log/2026-12-30/001-pr-73-approval.md` | `docs/08-detailed-design/data/release-1-physical-data.md` |
 | D-201 | 2026-12-30 | 採用 | DD-G（状態遷移）以降はまとめて草案してよい。開発者の意思決定が特に重要な局面では止めてよい | 開発者の言葉「DD-G以降はまとめて作成してOK。その代わり、途中で開発者の意思決定が特に重要な局面がきたら止めてもOK。」原文は `docs/04-ai-log/2026-12-30/002-detailed-design-g-batch-start.md` | `docs/08-detailed-design/` |
+| D-202 | 2027-01-02 | 採用 | DD-G（状態遷移）〜DD-S（未決一覧）を承認する。版は 1.0。実装の着手は開発者の指示を待つ | 開発者の言葉「承認しました。」原文は `docs/04-ai-log/2027-01-02/002-pr-76-approval.md` | `docs/08-detailed-design/` |
+| D-203 | 2027-01-02 | 採用 | 詳細設計全体のセルフレビューを行う。実装前の観点を整理し直し、3回連続で全観点 OK になるまで回す。重さ「重」が出たら止める。中と軽は推奨案で直す | 開発者の言葉。原文は `docs/04-ai-log/2027-01-02/003-detailed-design-overall-review.md` | `docs/08-detailed-design/reviews/` |

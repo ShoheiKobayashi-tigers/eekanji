@@ -3,11 +3,11 @@
 | 項目 | 内容 |
 | --- | --- |
 | 文書ID | DES-012 |
-| 版 | 1.0 |
-| 状態 | 承認 |
+| 版 | 1.1 |
+| 状態 | 草案 |
 | 作成日 | 2026-12-29 |
-| 更新日 | 2026-12-29 |
-| 前版 | 版 0.8。草案 |
+| 更新日 | 2027-01-02 |
+| 前版 | 版 1.0。2026-12-29 承認 |
 | 親文書 | `docs/08-detailed-design/release-1-detailed-design.md` |
 | Issue | [#46 HTTP API 仕様](https://github.com/ShoheiKobayashi-tigers/eekanji/issues/46) |
 | 対象 | Release 1 クイズアプリ。MVP を含む |
@@ -30,10 +30,10 @@
 
 ## 2. 入力
 
-- 詳細設計書 DES-009 版 1.0。承認済み
-- モジュール分割 DES-010 版 1.0。承認済み
-- 画面処理詳細 DES-011 版 1.0。承認済み
-- 詳細設計の成果物リスト DES-008 版 1.0。承認済み
+- 詳細設計書 DES-009 版 1.1。草案。全体レビュー中
+- モジュール分割 DES-010 版 1.1。草案。全体レビュー中
+- 画面処理詳細 DES-011 版 1.1。草案。全体レビュー中
+- 詳細設計の成果物リスト DES-008 版 1.1。草案。全体レビュー中
 - 画面設計 DES-003 版 2.1 と補完成果物。承認済み
 - データ設計 DES-005 版 2.1 と補完成果物。承認済み
 - 構成設計 DES-006 版 1.1 と補完成果物。承認済み
@@ -60,6 +60,8 @@
 | 持ち主 | ログインしていても、持ち主でない会場は受けない。無い会場も、主催者向けでは 403 とする |
 | 道筋 | 第一案である。具体的な文字列は DD-N（URL と公開） で確定する |
 | 項目名 | 第一案である。意味は変えない |
+| 得点 | 各問得点と合計点は、DD-F（物理データ設計） の分数の文字列とする。JSON の数値へ落とさない。例は `"0"`、`"10"`、`"35/3"` |
+| Cookie | アカウント作成、ログイン、参加、再入室の成功時に Cookie を付ける。主催者は DD-H（認証とログイン状態）、参加者は DD-O（障害時の実装） |
 
 失敗時の本文は、次の形とする。
 
@@ -128,7 +130,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 | 要求 | `email`、`password`、`passwordConfirm` | すべて必須 |
 | 成功 201 | `email`、`mailSent`、`mailDelayed` | 成功時。`mailDelayed` は本リリース |
 
-成功したら、未確認のログイン状態を作る。画面は S-03（確認待ち） へ進む。持ち方は DD-H（認証とログイン状態） とする。D1 への保存が成功したあとにメール送信が失敗しても、201 を返す。アカウントは残す。作成失敗としてはやり直させない。メールアドレスが既にあるときは 409 とし、`reason` は「このメールアドレスは使えません」とする。登録済みかどうかは言い切らない。パスワード不一致は 400 とし、「パスワードが一致しません」とする。パスワード規則は DD-H（認証とログイン状態） を正とする。本リリースで利用者向け送信が止まっているときは、201 のまま `mailSent` を偽、`mailDelayed` を真とする。画面は「2〜3 日以内に送ります」と出す。
+成功したら、未確認のログイン状態を作り、成功応答へ Cookie を付ける。画面は S-03（確認待ち） へ進む。持ち方は DD-H（認証とログイン状態） とする。D1 への保存が成功したあとにメール送信が失敗しても、201 を返す。アカウントは残す。作成失敗としてはやり直させない。メールアドレスが既にあるときは 409 とし、`reason` は「このメールアドレスは使えません」とする。登録済みかどうかは言い切らない。パスワード不一致は 400 とし、「パスワードが一致しません」とする。パスワード規則は DD-H（認証とログイン状態） を正とする。本リリースで利用者向け送信が止まっているときは、201 のまま `mailSent` を偽、`mailDelayed` を真とする。画面は「2〜3 日以内に送ります」と出す。
 
 ### 6.2 H-02 確認リンク
 
@@ -145,7 +147,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 | 要求 | `email`、`password` | すべて必須 |
 | 成功 200 | `confirmed` | 成功時 |
 
-照合に失敗したら 401 とし、「メールアドレスまたはパスワードを確かめてください」とする。成功したら、未確認でもログイン状態を作る。成功かつ未確認なら 200 のまま `confirmed` を偽とし、画面は S-03（確認待ち） を出す。成功かつ確認済みなら `confirmed` を真とする。持ち方は DD-H（認証とログイン状態） とする。
+照合に失敗したら 401 とし、「メールアドレスまたはパスワードを確かめてください」とする。成功したら、未確認でもログイン状態を作り、成功応答へ Cookie を付ける。成功かつ未確認なら 200 のまま `confirmed` を偽とし、画面は S-03（確認待ち） を出す。成功かつ確認済みなら `confirmed` を真とする。持ち方は DD-H（認証とログイン状態） とする。
 
 ### 6.5 H-05 ログアウト
 
@@ -189,7 +191,7 @@ H-12 と H-13 の要求は、`type`、`text`、`choices`、`correct`、画像、
 
 ### 6.13 H-17 進行の最初の読み出し
 
-S-20（司会・投影画面） を最初に開くときと、開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。MVP では `showIntermediate` と `showTutorial` を偽とする。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`questionOpen`、`sampleOpen`、`minigameOpen`、`minigameWaiting` では `question` を返す。会場問題の `images` の各件は `index` と `caption` とする。見本出題中の `images` の各件は `src` とし、静的データの場所とする。`questionRankings` の各件は `rank`、`displayName`、`score` とし、`score` はその問題の得点とする。`overallRankings` の各件は `rank`、`displayName`、`score` とし、`score` は合計点とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
+S-20（司会・投影画面） を最初に開くときと、開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。本リリースでは `tutorialFinished` と `canShowIntermediate` も返す。意味は DD-G（状態遷移） 第5章とする。MVP では `showIntermediate` と `showTutorial` を偽とし、`tutorialFinished` と `canShowIntermediate` は返さない。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`questionOpen`、`sampleOpen`、`minigameOpen`、`minigameWaiting` では `question` を返す。会場問題の `images` の各件は `index` と `caption` とする。見本出題中の `images` の各件は `src` とし、静的データの場所とする。`questionRankings` の各件は `rank`、`displayName`、`score` とし、`score` はその問題の得点とする。`overallRankings` の各件は `rank`、`displayName`、`score` とし、`score` は合計点とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。書き方は分数の文字列とし、JSON の数値へ落とさない。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
 
 `progress` の第一案は次のとおり。
 
@@ -222,15 +224,15 @@ MVP では `tutorialIntro`、`sampleOpen`、`sampleRanking`、`sampleRankingDone
 | 要求 | `passphrase`、`displayName` | すべて必須 |
 | 成功 200 | `displayName` | 成功時 |
 
-URL で会場が分かる場合も、合言葉を確かめる。合言葉違いは 403 とし、「合言葉を確かめてください」とする。会場が無いときも、同じ 403 と同じ文言とする。表示名の重複は 409 とし、「別の表示名を入れてください」とする。会場終了後は 410 とし、「この会場は終了しました」とする。201人目以降も受け付ける。開始前も開始後も受け付ける。成功後に S-22（参加者回答） が WebSocket でつながる。開始待ちか、いま答えられるかは、そのあと WebSocket で届く。参加識別の実装は DD-O（障害時の実装） とする。
+URL で会場が分かる場合も、合言葉を確かめる。合言葉違いは 403 とし、「合言葉を確かめてください」とする。会場が無いときも、同じ 403 と同じ文言とする。表示名の重複は 409 とし、「別の表示名を入れてください」とする。会場終了後は 410 とし、「この会場は終了しました」とする。201人目以降も受け付ける。開始前も開始後も受け付ける。成功応答へ参加者用 Cookie を付ける。鍵の平文は JSON の本文に入れない。成功後に S-22（参加者回答） が WebSocket でつながる。開始待ちか、いま答えられるかは、そのあと WebSocket で届く。参加識別の実装は DD-O（障害時の実装） とする。
 
 ### 6.16 H-20 再入室
 
-要求は `passphrase` と `displayName` とする。組が会場にあれば 200。成功時は `displayName` を返す。回答と得点は残す。組が無いとき、または会場が無いときは 403 とし、「参加できません。合言葉と表示名を確かめてください」とする。会場終了後は 410 とし、「この会場は終了しました」とする。成功後に S-22（参加者回答） が WebSocket でつながる。
+要求は `passphrase` と `displayName` とする。組が会場にあれば 200。成功時は `displayName` を返す。成功応答へ参加者用 Cookie を付ける。鍵の平文は JSON の本文に入れない。回答と得点は残す。組が無いとき、または会場が無いときは 403 とし、「参加できません。合言葉と表示名を確かめてください」とする。会場終了後は 410 とし、「この会場は終了しました」とする。成功後に S-22（参加者回答） が WebSocket でつながる。
 
 ### 6.17 H-21 会場終了後の読み出し
 
-成功 200。`ended`、`retainUntil`、本リリースでは `xlsx` を返す。成功時の `ended` は真とする。`retainUntil` は日本時間の `YYYY-MM-DD` とする。本リリースの `xlsx` は、帳票 DES-003-X の3シートに必要な値とする。`xlsx.summary` の各件は `rank`、`displayName`、`totalScore`、`correctCount` とする。`xlsx.questions` の各件は `number`、`type`、`text`、`choices`、`correct`、`progress`、`imageCount` とする。`xlsx.questions[].progress` は `asked` または `skipped` とする。`xlsx.answers` の各件は `number`、`displayName`、`choice`、`result`、`correctOrder`、`score` とする。`result` は `correct`、`incorrect`、`unanswered` とする。未回答の `choice` と、不正解・未回答の `correctOrder` は空とする。スキップした問題は `xlsx.answers` に行を作らない。各問得点と合計点は、四捨五入前の値とする。表示と xlsx の丸めは画面が行う。含めないものは、主催者のメールアドレス、合言葉、画像本体、見本問題とその回答・得点とする。xlsx の生成場所は DD-L（ファイル処理詳細） とする。第一候補はブラウザ側である。1週間を過ぎたときは 410 とし、「保存期間を過ぎたため、この会場は開けません」とする。会場終了前は 409 とする。
+成功 200。`ended`、`retainUntil`、本リリースでは `xlsx` を返す。成功時の `ended` は真とする。`retainUntil` は日本時間の `YYYY-MM-DD` とする。本リリースの `xlsx` は、帳票 DES-003-X の3シートに必要な値とする。`xlsx.summary` の各件は `rank`、`displayName`、`totalScore`、`correctCount` とする。`xlsx.questions` の各件は `number`、`type`、`text`、`choices`、`correct`、`progress`、`imageCount` とする。`xlsx.questions[].progress` は `asked` または `skipped` とする。`xlsx.answers` の各件は `number`、`displayName`、`choice`、`result`、`correctOrder`、`score` とする。`result` は `correct`、`incorrect`、`unanswered` とする。未回答の `choice` と、不正解・未回答の `correctOrder` は空とする。スキップした問題は `xlsx.answers` に行を作らない。各問得点と合計点は、四捨五入前の値とする。書き方は分数の文字列とし、JSON の数値へ落とさない。表示と xlsx の丸めは画面が行う。含めないものは、主催者のメールアドレス、合言葉、画像本体、見本問題とその回答・得点とする。xlsx の生成場所は DD-L（ファイル処理詳細） とする。第一候補はブラウザ側である。1週間を過ぎたときは 410 とし、「保存期間を過ぎたため、この会場は開けません」とする。会場終了前は 409 とする。
 
 ## 7. 図
 
@@ -308,6 +310,6 @@ MVP でも、H-01〜H-13、H-17〜H-22 を持つ。MVP では H-14〜H-16、送�
 
 ## 11. 次の作業
 
-1. 版 1.0 は承認済みである
-2. 次の成果物は DD-E（WebSocket 電文仕様）とする。着手は開発者の指示を待つ
+1. 版 1.1 は草案である。全体レビュー 1 の DR1-01（得点の受け渡し形式）、DR1-04（HTTP の Cookie）、DR1-05（進行の補完項目）、DR1-06（次の作業） を反映した
+2. 再承認は開発者が行う
 3. 実装には進まない
