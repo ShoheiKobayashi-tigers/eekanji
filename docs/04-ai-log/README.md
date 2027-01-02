@@ -132,6 +132,7 @@
 | 005 | 2026-12-30 | DD-G 以降の修正版プルリクエスト | [005-detailed-design-g-s-revised-pr.md](./2026-12-30/005-detailed-design-g-s-revised-pr.md) |
 | 001 | 2026-12-31 | プルリクエスト #76 のコメント | [001-pr-76-comment.md](./2026-12-31/001-pr-76-comment.md) |
 | 001 | 2027-01-02 | プルリクエスト #76 の再コメント | [001-pr-76-comment-rerun.md](./2027-01-02/001-pr-76-comment-rerun.md) |
+| 002 | 2027-01-02 | プルリクエスト #76 の承認 | [002-pr-76-approval.md](./2027-01-02/002-pr-76-approval.md) |
 
 ## 書き方
 

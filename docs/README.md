@@ -4,11 +4,11 @@
 
 ## 現在地
 
-- 工程: Release 1 詳細設計。成果物一覧は承認済み。親 Issue #15
+- 工程: Release 1 詳細設計は承認済み。実装の着手は開発者の指示を待つ。親 Issue #15
 - 当面の到達点: Release 1 クイズアプリ本リリース（2027/2/28）
 - 中間マイルストーン: MVP を利用者に公開（2027/1/14）
 - 次の期限: Release 2 出欠管理・受付（2027/6/30）、結婚式・二次会（2027/8/29）
-- 次工程: DD-F（物理データ設計）は承認 1.0。DD-G（状態遷移）〜DD-S（未決一覧）は草案。承認待ち
+- 次工程: 詳細設計は承認 1.0。実装の着手は開発者の指示を待つ
 - 追跡: [GitHub マイルストーン](https://github.com/ShoheiKobayashi-tigers/eekanji/milestones) と [Issue](https://github.com/ShoheiKobayashi-tigers/eekanji/issues)
 
 ## 読む順
