@@ -58,7 +58,7 @@
 | 未確認ログイン | 未確認でもログイン状態は作る。会場作成、一覧、問題編集、進行、終了後の読み出しは 403 とする |
 | 確認済み | 確認が終わるまで、会場作成と進行の HTTP は受けない |
 | 持ち主 | ログインしていても、持ち主でない会場は受けない。無い会場も、主催者向けでは 403 とする |
-| 道筋 | 第一案である。具体的な文字列は DD-N（URL と公開） で確定する |
+| 道筋 | 第一案である。具体的な文字列は DD-N（URL と公開） で確定した |
 | 項目名 | 第一案である。意味は変えない |
 | 得点 | 各問得点と合計点は、DD-F（物理データ設計） の分数の文字列とする。JSON の数値へ落とさない。例は `"0"`、`"10"`、`"35/3"` |
 | Cookie | アカウント作成、ログイン、参加、再入室の成功時に Cookie を付ける。主催者は DD-H（認証とログイン状態）、参加者は DD-O（障害時の実装） |
@@ -134,7 +134,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 
 ### 6.2 H-02 確認リンク
 
-要求はトークンとする。形式は DD-H（認証とログイン状態） と DD-N（URL と公開） を正とする。成功したら確認済みにし、トークンを使用済みにする。自動ログインはしない。成功時は S-04（ログイン） へ進める。失敗時は 400 とする。本文は DD-H（認証とログイン状態） の HTML とする。
+要求はトークンとする。形式は DD-H（認証とログイン状態） と DD-N（URL と公開） を正とする。成功したら確認済みにし、トークンを使用済みにする。その主催者のログイン状態を消し、`Max-Age=0` で Cookie を消す。自動ログインはしない。成功時は S-04（ログイン） へ進める。失敗時は 400 とする。本文は DD-H（認証とログイン状態） の HTML とする。
 
 ### 6.3 H-03 確認メールの再送
 
@@ -159,7 +159,7 @@ EO-02（ステータスコード） を本資料で確定する。第一案は�
 
 ### 6.7 H-07 再設定リンク / H-08 パスワード再設定
 
-H-07 の要求はトークンとする。成功したら S-06（パスワード再設定） へ進める。失敗時は 400 とする。本文は DD-H（認証とログイン状態） の HTML とする。H-08 の要求は `token`、`password`、`passwordConfirm` とする。成功 200。成功時は本文を空にしてよい。成功したら照合値を更新し、トークンを使用済みにする。画面は S-04（ログイン） へ進む。不一致は 400 とする。H-08 の失敗本文は通常の `{ "reason": "..." }` とする。
+H-07 の要求はトークンとする。成功したら S-06（パスワード再設定） へ進める。失敗時は 400 とする。本文は DD-H（認証とログイン状態） の HTML とする。H-08 の要求は `token`、`password`、`passwordConfirm` とする。成功 200。成功時は本文を空にしてよい。成功したら照合値を更新し、トークンを使用済みにする。その主催者のログイン状態を消し、`Max-Age=0` で Cookie を消す。画面は S-04（ログイン） へ進む。不一致は 400 とする。H-08 の失敗本文は通常の `{ "reason": "..." }` とする。
 
 ### 6.8 H-09 イベント一覧
 
@@ -191,7 +191,7 @@ H-12 と H-13 の要求は、`type`、`text`、`choices`、`correct`、画像、
 
 ### 6.13 H-17 進行の最初の読み出し
 
-S-20（司会・投影画面） を最初に開くときと、開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。`beforeFinal` で最後の問題を出題したあとも、`question`、`correct`、`questionRankings` を返す。最後をスキップした `beforeFinal` では、これらを返さない。本リリースでは `tutorialFinished` と `canShowIntermediate` も返す。意味は DD-G（状態遷移） 第5章とする。MVP では `showIntermediate` と `showTutorial` を偽とし、`tutorialFinished` と `canShowIntermediate` は返さない。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`questionOpen`、`sampleOpen`、`minigameOpen`、`minigameWaiting` では `question` を返す。ランキング中と、最後の問題を出題したあとの `beforeFinal` でも `question` を返す。会場問題の `images` の各件は `index` と `caption` とする。見本出題中の `images` の各件は `src` とし、静的データの場所とする。`questionRankings` の各件は `rank`、`displayName`、`score` とし、`score` はその問題の得点とする。`overallRankings` の各件は `rank`、`displayName`、`score` とし、`score` は合計点とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。書き方は分数の文字列とし、JSON の数値へ落とさない。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。
+S-20（司会・投影画面） を最初に開くときと、開き直しの最初に使ってよい。成功 200。`eventName`、`progress`、`questionNumber`、`participantCount`、`questionCount`、`unansweredCount`、`showIntermediate`、`showTutorial`、`question`、締切後なら `correct`、各問と見本のランキングなら `questionRankings`、中間発表と最終結果なら `overallRankings` を返す。ミニゲーム正解待ちでは `correct` を返さない。`beforeFinal` で最後の問題を出題したあとも、`question`、`correct`、`questionRankings` を返す。最後をスキップした `beforeFinal` では、これらを返さない。本リリースでは `tutorialFinished` と `canShowIntermediate` も返す。意味は DD-G（状態遷移） 第5章とする。MVP では `showIntermediate` と `showTutorial` を偽とし、`tutorialFinished` と `canShowIntermediate` は返さない。`question` は、いま出してよいときだけ入れる。中身は `type`、`text`、`choices`、`images`、本リリースの `minigameNames` とする。出題前など、問題を出さない状態では空とする。`questionOpen`、`sampleOpen`、`minigameOpen`、`minigameWaiting` では `question` を返す。ランキング中と、最後の問題を出題したあとの `beforeFinal` でも `question` を返す。会場問題の `images` の各件は `index` と `caption` とする。見本出題中の `images` の各件は `src` とし、静的データの場所とする。`questionRankings` の各件は `rank`、`displayName`、`score` とし、`score` はその問題の得点とする。`overallRankings` の各件は `rank`、`displayName`、`score` とし、`score` は合計点とする。正解者0人のときは `questionRankings` を空とし、`correct` は返す。締切後の各問得点と合計点は、四捨五入前の値とする。書き方は分数の文字列とし、JSON の数値へ落とさない。表示の丸めは画面が行う。本リリースでは、見本出題中と見本ランキングの位置も含める。見本出題中の画像は静的データとし、H-18 の対象外とする。この読み出しのあとの更新は WebSocket を正とする。会場終了後は 410 とし、「会場終了後は進行用に開けません」とする。1週間を過ぎたときは 410 とし、「1週間を過ぎた会場は開けません」とする。
 
 `progress` の第一案は次のとおり。
 
@@ -310,6 +310,6 @@ MVP でも、H-01〜H-13、H-17〜H-22 を持つ。MVP では H-14〜H-16、送�
 
 ## 11. 次の作業
 
-1. 版 1.1 は草案である。全体レビュー 1 と全体レビュー 2 の指摘を反映した
+1. 版 1.1 は草案である。全体レビュー 1 から 3 の指摘を反映した
 2. 再承認は開発者が行う
 3. 実装には進まない
