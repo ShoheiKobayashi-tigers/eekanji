@@ -38,6 +38,7 @@
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 15 | [reviews/release-1-detailed-design-g-s-review-15.md](./reviews/release-1-detailed-design-g-s-review-15.md) | 記録 |
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 16 | [reviews/release-1-detailed-design-g-s-review-16.md](./reviews/release-1-detailed-design-g-s-review-16.md) | 記録。のちに見落としが判明 |
 | DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 17 | [reviews/release-1-detailed-design-g-s-review-17.md](./reviews/release-1-detailed-design-g-s-review-17.md) | 記録 |
+| DD-G（状態遷移）〜DD-S（未決一覧） セルフレビュー 18 | [reviews/release-1-detailed-design-g-s-review-18.md](./reviews/release-1-detailed-design-g-s-review-18.md) | 記録 |
 | Release 1 状態遷移 | [state/release-1-state-transition.md](./state/release-1-state-transition.md) | 草案 0.9 |
 | Release 1 認証とログイン状態 | [auth/release-1-auth.md](./auth/release-1-auth.md) | 草案 0.6 |
 | Release 1 得点確定の実装 | [score/release-1-score.md](./score/release-1-score.md) | 草案 0.7 |
@@ -49,7 +50,7 @@
 | Release 1 障害時の実装 | [failure/release-1-failure-handling.md](./failure/release-1-failure-handling.md) | 草案 0.12 |
 | Release 1 非機能の測り方 | [nfr/release-1-nfr-measure.md](./nfr/release-1-nfr-measure.md) | 草案 0.5 |
 | Release 1 詳細設計の要件トレーサ | [release-1-detailed-design-trace.md](./release-1-detailed-design-trace.md) | 草案 0.2 |
-| Release 1 テスト観点対応表 | [release-1-test-viewpoints.md](./release-1-test-viewpoints.md) | 草案 0.6 |
+| Release 1 テスト観点対応表 | [release-1-test-viewpoints.md](./release-1-test-viewpoints.md) | 草案 0.7 |
 | Release 1 詳細設計の未決一覧 | [release-1-detailed-design-open-items.md](./release-1-detailed-design-open-items.md) | 草案 0.6 |
 | DD-F（物理データ設計） セルフレビュー 12 | [reviews/release-1-physical-data-review-12.md](./reviews/release-1-physical-data-review-12.md) | 記録。全観点 OK |
 | DD-F（物理データ設計） セルフレビュー 11 | [reviews/release-1-physical-data-review-11.md](./reviews/release-1-physical-data-review-11.md) | 記録 |
